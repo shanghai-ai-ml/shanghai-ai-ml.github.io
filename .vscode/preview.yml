@@ -1,0 +1,5 @@
+# Safe mode keeps the Sass cache out of the working tree.
+safe: true
+whitelist:
+  - jekyll-paginate
+  - jekyll-sitemap

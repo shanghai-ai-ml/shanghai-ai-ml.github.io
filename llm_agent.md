@@ -7,6 +7,8 @@ alternate_url: /zh/ai-agent/
 ---
 
 ## Overview
+
+See our current [AI Agents](/ai-agents/) research direction. This page preserves the earlier overview of LLM-based agents.
 In this project, we leverage natural Language as an interface for LLMs to connect numerous AI models for solving complicated AI tasks! We introduce a collaborative system that consists of **an LLM as the controller** and **numerous expert models as collaborative executors** (e.g., from HuggingFace Hub). The workflow of our system consists of four stages:
 + **Task Planning**: Using ChatGPT to analyze the requests of users to understand their intention, and disassemble them into possible solvable tasks.
 + **Model Selection**: To solve the planned tasks, ChatGPT selects expert models hosted on Hugging Face based on their descriptions.

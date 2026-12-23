@@ -1,45 +1,26 @@
+# MSRA Shanghai AI/ML Group
 
-## About
+The [research website](https://ai-ml.cn) covers Brain-Computer Interface, Brain-Inspired AI, and AI Agents. Both languages use the same research and project data in `_data/research.yml`. Each research and project page declares its language, `area` ID, permalink, and alternate-language URL in front matter. Keep these links paired when adding pages.
 
 <p align="center">
-  <img src="./img/pictures/a.jpg" alt="office" width="325" style="margin-right: 1px;">
-  <img src="./img/pictures/b.png" alt="view from inside" width="350" style="margin-right: 1px;">
-  <img src="./img/pictures/c.jpg" alt="view from outside" width="290"style="margin-right: 1px;">
-    <img src="./img/pictures/d.jpg" alt="view from outside" width="387">
+  <img src="./img/pictures/a.jpg" alt="Office" width="325">
+  <img src="./img/pictures/b.png" alt="View from inside" width="350">
+  <img src="./img/pictures/c.jpg" alt="View from outside" width="290">
+  <img src="./img/pictures/d.jpg" alt="Building exterior" width="387">
 </p>
 
-The MSRA Shanghai AI/ML Group focuses on machine learning and its applications. More specifically, we are interested to the following directions.
+The publication list in `pub.md` is shared by both languages. Add space-separated `data-areas` values to a publication's `<li>` to classify it (untagged entries remain under Other research). Use `data-selected="true"` for featured papers, `data-project` for a local project slug, and `data-code` when an official code URL is available.
 
-### AI and brain
+## Preview in VS Code on Windows
 
-We are interested in the interdisciplinary study of AI and the brain, with the goal of using AI to enhance our understanding of the brain and applying these insights to improve both AI and brain health.
+1. Install [Ruby+Devkit 3.3 (x64)](https://rubyinstaller.org/downloads/) once. Add Ruby to PATH, finish the MSYS2 setup with `ridk install`, and restart VS Code.
+2. Open the repository folder in VS Code. In **Run and Debug**, select **Preview website in VS Code** and press **F5**. The first run installs the preview gems into a user-local cache. The integrated browser opens after Jekyll is ready.
+3. Edit and save files to rebuild and refresh the browser. The Chinese home page is at [127.0.0.1:4000/zh/](http://127.0.0.1:4000/zh/).
 
-- **Brain-inspired AI**: This includes spiking neural networks, brain-inspired neural network architectures, and brain-inspired algorithms, among other areas.
-- **Brain-computer interfaces**: Our focus is on understanding EEG signals and developing non-invasive EEG-based BCI applications.
-- **Embodied AI**: Our aim is to develop new techniques that enable agents to behave flexibly in complex environments with open-ended goals.
+Use **Ctrl+Shift+B** to start just the server. Open [127.0.0.1:4000](http://127.0.0.1:4000/) in the integrated browser, or in your regular browser. To stop the server, press **Ctrl+C** in its task terminal or run **Tasks: Terminate Task**. Stopping the browser debug session alone does not stop the task.
 
-### AI and Healthcare
-
-We are interested in applying cutting-edge machine learning techniques to real-world healthcare problems, aiming to use AI to enhance the productivity of doctors and medical researchers.
-
-- **AI-aided speech therapy**: We propose deep learning-based algorithms to detect and estimate hypernasality in patients with cleft lip and palate.
-- **AI-based drug discovery**: We develop new drug combination algorithms for more effective cancer treatments and design innovative diffusion algorithms for flexible molecule generation.
-- **Medical image analysis**: We aim to improve the performance of ultrasound localization microscopy in medical ultrasound videos and develop effective pretraining and finetuning techniques for medical image foundation models.
-
-### AI and Knowledge Discovery
-
-We are focused on explainable machine learning to help people better understand AI models and to enhance human learning by unveiling the hidden knowledge within today's advanced AI systems.
-
-- **Explainable machine learning**: We propose new techniques for understanding time series models, graph neural networks, and computer vision models.
-- **AI-aided knowledge discovery and learning**: We leverage cutting-edge AI models to facilitate human learning and to discover new knowledge from AI models.
-
-### AI and LLM Agents
-
-We are interested in leveraging LLM-based agents to solve real-world problems.
-
-- **Task automation**: We developed one of the first frameworks to utilize large language models (LLMs) for automating the solution of various tasks via connecting AI models.
-- **Task planning**: We explore the limits of LLMs in task planning and propose new algorithms to enhance their task planning capabilities.
-- **Benchmarks and datasets**: We released TaskBench, one of the largest datasets for task automation and planning problems.
+The preview writes to a dedicated folder under `%TEMP%` and does not overwrite the checked-in site snapshot or change GitHub Pages settings.
 
 ## License
-Released under [MIT License](license.md).
+
+Released under the [MIT License](license.md).

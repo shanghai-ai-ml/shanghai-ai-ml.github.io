@@ -1,0 +1,23 @@
+---
+layout: page
+---
+{% if page.lang == "zh-CN" %}{% assign prefix = "/zh" %}{% else %}{% assign prefix = "" %}{% endif %}
+<h1>{{ page.title }}</h1>
+{% if prefix == "" %}
+  <p>The MSRA Shanghai AI/ML Group studies how to decode the brain, learn from its computational principles, and build intelligent agents for real-world tasks.</p>
+{% else %}
+  <p>MSRA 上海 AI/ML 组研究如何解码大脑、从大脑的计算原理汲取灵感，并面向真实任务构建智能体。</p>
+{% endif %}
+{% for area in site.data.research %}
+  <h2><a href="{{ prefix }}/{{ area.id }}/">{{ area[page.lang].title }}</a></h2>
+  <p>{{ area[page.lang].summary }}</p>
+{% endfor %}
+{% if prefix == "" %}
+  <h2>Earlier Research</h2>
+  <p>Explore our earlier work in <a href="/ai_health">AI and Healthcare</a>, <a href="/ai_knowledge">AI and Knowledge Discovery</a>, and the <a href="/ai_brain">original AI and Brain overview</a>.</p>
+  <p><a href="/#join">Join Us</a></p>
+{% else %}
+  <h2>往期研究</h2>
+  <p>查看我们在<a href="/zh/ai-health/">AI 与医疗健康</a>、<a href="/zh/ai-knowledge/">AI 与知识发现</a>方向的往期成果，以及<a href="/zh/ai-brain/">原 AI 与脑科学概览</a>。</p>
+  <p><a href="/zh/#join">加入我们</a></p>
+{% endif %}

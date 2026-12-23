@@ -1,0 +1,12 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Preview website in VS Code",
+      "type": "editor-browser",
+      "request": "launch",
+      "preLaunchTask": "Jekyll: Serve preview",
+      "url": "http://127.0.0.1:4000/"
+    }
+  ]
+}

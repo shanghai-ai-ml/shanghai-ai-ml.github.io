@@ -1,0 +1,14 @@
+<ul class="news-list">
+  {% for post in include.posts %}
+    {% if page.lang == "zh-CN" %}
+      {% assign post_title = post.title_zh | default: post.header | default: post.title %}
+      {% assign post_url = post.alternate_url | default: post.url %}
+      {% assign display_date = post.date | date: "%Y年%m月%d日" %}
+    {% else %}
+      {% assign post_title = post.header | default: post.title %}
+      {% assign post_url = post.url %}
+      {% assign display_date = post.date | date: "%Y-%m-%d" %}
+    {% endif %}
+    <li><time datetime="{{ post.date | date_to_xmlschema }}">{{ display_date }}</time> <a href="{{ post_url }}">{{ post_title | escape }}</a></li>
+  {% endfor %}
+</ul>

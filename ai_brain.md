@@ -8,6 +8,8 @@ alternate_url: /zh/ai-brain/
 
 ## Overview
 
+Our current research is organized into [Brain-Computer Interface](/bci/) and [Brain-Inspired AI](/brain-inspired-ai/). This page preserves the earlier combined overview.
+
 We work on the interdisciplinary research between AI and the brain, with the goal of using AI to enhance our understanding of the brain and applying these insights to improve both AI and brain health.
 
 

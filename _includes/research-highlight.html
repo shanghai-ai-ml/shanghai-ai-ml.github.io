@@ -1,0 +1,12 @@
+{% assign highlight = include.area.project %}
+<article class="research-highlight">
+  <img src="{{ include.area.image }}" alt="" loading="lazy">
+  <div>
+    <p class="research-eyebrow">{{ highlight.venue }}</p>
+    <h3><a href="{{ include.prefix }}/projects/{{ highlight.id }}/">{{ highlight.name }}</a></h3>
+    <p>{{ include.area[include.lang].project_summary }}</p>
+    <a href="{{ highlight.paper }}">{% if include.prefix == "" %}Paper{% else %}论文{% endif %}</a>
+    {% if highlight.code %} · <a href="{{ highlight.code }}">{% if include.prefix == "" %}Code{% else %}代码{% endif %}</a>{% endif %}
+    · <a href="{{ include.prefix }}/projects/{{ highlight.id }}/">{% if include.prefix == "" %}Project{% else %}项目{% endif %}</a>
+  </div>
+</article>

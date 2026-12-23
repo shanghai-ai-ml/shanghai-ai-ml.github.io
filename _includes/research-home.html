@@ -1,0 +1,55 @@
+{% assign home_lang = page.lang | default: site.lang %}
+{% if home_lang == "zh-CN" %}
+  {% assign home_prefix = "/zh" %}{% assign pub_url = "/zh/publications/" %}
+{% else %}
+  {% assign home_prefix = "" %}{% assign pub_url = "/pub" %}
+{% endif %}
+<div class="research-home">
+  <section class="research-hero" aria-labelledby="home-title">
+    <p class="research-eyebrow">{% if home_prefix == "" %}Microsoft Research Asia · Shanghai{% else %}微软亚洲研究院 · 上海{% endif %}</p>
+    <h1 id="home-title">{% if home_prefix == "" %}From Brain to Intelligence{% else %}从大脑到智能{% endif %}</h1>
+    <p>{% if home_prefix == "" %}We explore how to decode the brain, learn from its computational principles, and build intelligent agents that interact with the world.{% else %}我们研究如何解码大脑、从大脑的计算原理汲取灵感，并构建能与真实世界交互的智能体。{% endif %}</p>
+    <div class="research-actions">
+      <a class="research-button" href="#research">{% if home_prefix == "" %}Explore Research{% else %}探索研究方向{% endif %}</a>
+      <a class="research-button secondary" href="{{ pub_url }}">{% if home_prefix == "" %}Publications{% else %}查看论文{% endif %}</a>
+    </div>
+  </section>
+
+  <section id="research" class="research-section">
+    <h2>{% if home_prefix == "" %}Research Areas{% else %}研究方向{% endif %}</h2>
+    <div class="research-grid">
+      {% for area in site.data.research %}
+      {% assign copy = area[home_lang] %}
+      <a class="research-card {{ area.id }}" href="{{ home_prefix }}/{{ area.id }}/">
+        <img src="{{ area.image }}" alt="" loading="lazy">
+        <div>
+          <p class="research-eyebrow">{{ copy.tagline }}</p>
+          <h3>{{ copy.title }}</h3>
+          <p>{{ copy.summary }}</p>
+          <span class="research-card-link">{% if home_prefix == "" %}Learn more{% else %}了解更多{% endif %} <span aria-hidden="true">→</span></span>
+        </div>
+      </a>
+      {% endfor %}
+    </div>
+  </section>
+
+  <section class="research-section research-band">
+    <h2>{% if home_prefix == "" %}Research Highlights{% else %}代表性研究{% endif %}</h2>
+    {% for area in site.data.research %}
+      {% include research-highlight.html area=area lang=home_lang prefix=home_prefix %}
+    {% endfor %}
+  </section>
+
+  <section class="research-section">
+    <h2>{% if home_prefix == "" %}Latest News{% else %}最新动态{% endif %}</h2>
+    {% assign latest = site.posts | slice: 0, 6 %}
+    {% include news-list.html posts=latest %}
+    <a href="{{ home_prefix }}/news/">{% if home_prefix == "" %}All News{% else %}全部动态{% endif %} →</a>
+  </section>
+
+  <section class="research-section research-band" id="join">
+    <h2>{% if home_prefix == "" %}Join Us{% else %}加入我们{% endif %}</h2>
+    <p>{% if home_prefix == "" %}Interested in research, internships, or collaboration? Contact our team to learn about current opportunities.{% else %}欢迎对科研、实习或合作感兴趣的同学和研究人员联系我们，了解当前机会。{% endif %}</p>
+    <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>
+  </section>
+</div>

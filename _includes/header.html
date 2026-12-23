@@ -1,20 +1,18 @@
-<header id="header" class="parent justify-spaceBetween">
-  <div class="inner w100 relative">
-    <span class="f-left">  
+<header id="header" class="parent justify-spaceBetween site-research-header">
+  <div class="inner w100 research-header">
+    <span class="research-brand">
       {% assign current_lang = page.lang | default: site.lang %}
       <a href="{% if current_lang == 'zh-CN' %}/zh/{% else %}/{% endif %}">
-        <h2>
-          <span>MSRA</span> {% if current_lang == 'zh-CN' %}上海 AI/ML 组{% else %}Shanghai AI/ML{% endif %}
-        </h2>
+        MSRA {% if current_lang == 'zh-CN' %}上海 AI/ML 组{% else %}Shanghai AI/ML{% endif %}
       </a>
     </span>
-    <span id="nav-links" class="absolute right bottom">
+    <nav id="nav-links" aria-label="{% if current_lang == 'zh-CN' %}主导航{% else %}Main navigation{% endif %}">
       {% include navigation.html %}
       
       <!-- Nav links -->
 	    {% include link.html %}
 
-    </span>
+    </nav>
   </div>
 </header>
 

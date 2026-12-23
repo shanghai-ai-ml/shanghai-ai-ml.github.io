@@ -1,6 +1,6 @@
 ---
-layout: page
-title: Publication
+layout: publications
+title: Publications
 description: This page lists all of our publications.
 lang: en
 alternate_url: /zh/publications/
@@ -11,14 +11,14 @@ alternate_url: /zh/publications/
 ### 2027
 <ul style="padding-left:10px">
                     <!-- ICLR 2027 -->
-                    <li><a href="https://openreview.net/pdf?id=7Hlf4ThBes">
+                    <li data-areas="bci" data-selected="true"><a href="https://openreview.net/pdf?id=7Hlf4ThBes">
                         Visualizing the Invisible: Generative Visual Grounding Empowers Universal EEG Understanding in MLLMs
                     </a>
                         <br>Jun-Yu Pan, Enze Zhang, Bao-liang Lu, Wei-Long Zheng, Dongsheng Li, Yansen Wang.
                         <br>The Fifteenth International Conference on Learning Representations <a>(ICLR)</a>. 2027
                         <br />
                     </li>
-                    <li><a href="https://openreview.net/pdf?id=GHdqwWT2Rp">
+                    <li data-areas="bci"><a href="https://openreview.net/pdf?id=GHdqwWT2Rp">
                         From Static Descriptions to State Dynamics: Multi-Scale Pretraining for EEG Transfer
                     </a>
                         <br>Jun-Yu Pan, Ruicheng Yin, Yansen Wang, Bao-liang Lu, Dongsheng Li, Wei-Long Zheng.
@@ -32,7 +32,7 @@ alternate_url: /zh/publications/
                         <br>The Fifteenth International Conference on Learning Representations <a>(ICLR)</a>. 2027
                         <br />
                     </li>
-                    <li><a href="https://openreview.net/pdf?id=q4e7geBr2y">
+                    <li data-areas="ai-agents"><a href="https://openreview.net/pdf?id=q4e7geBr2y">
                         Safety Alignment for Agents via Hindsight and Foresight Distillation Tree
                     </a>
                         <br>JianKui Zhou, Mingzhe Han, Dongsheng Li, Hansu Gu, Peng Zhang, Jing Yao, Xiaoyuan Yi, Jiahao Liu, Ning Gu, Zheng Wen, Tun Lu.
@@ -51,14 +51,14 @@ alternate_url: /zh/publications/
 ### 2026
 <ul style="padding-left:10px">
                     <!-- NeurIPS 2026 -->
-                    <li><a href="https://openreview.net/pdf?id=8sh5hzkCxK">
+                    <li data-areas="ai-agents"><a href="https://openreview.net/pdf?id=8sh5hzkCxK">
                         What are Key Factors for Updates in RL for LLM Reasoning?
                     </a>
                         <br>Peidong Wang, Demi Ruohan Wang, Xufang Luo, Jiahang Xu, Xiaocui Yang, Shi Feng, Yuqing Yang, Dongsheng Li.
                         <br>The Fortieth Conference on Neural Information Processing Systems <a>(NeurIPS)</a>. 2026
                         <br />
                     </li>
-                    <li><a href="https://openreview.net/pdf?id=fPPlV9ktuR">
+                    <li data-areas="ai-agents"><a href="https://openreview.net/pdf?id=fPPlV9ktuR">
                         Rebellious Student: Reversing Teacher Signals for Reasoning Exploration with Self-Distilled RLVR
                     </a>
                         <br>Jeonghye Kim, Jiwon Jeon, Dongsheng Li, Yuqing Yang.
@@ -66,14 +66,14 @@ alternate_url: /zh/publications/
                         <br />
                     </li>
 					<!-- EMNLP 2026 -->
-					<li><a href="https://arxiv.org/abs/2606.09426">
+					<li data-areas="ai-agents" data-selected="true" data-project="weavebench"><a href="https://arxiv.org/abs/2606.09426">
 						WeaveBench: A Long-Horizon, Real-World Benchmark for Computer-Use Agents with Hybrid Interfaces
 					</a>
                         <br>Wanli Li, Bowen Zhou, Yunyao Yu, Zhou Xu, Yifan Yang, Dongsheng Li, Caihua Shan.
                         <br>The 2026 Conference on Empirical Methods in Natural Language Processing <a>(EMNLP)</a>. 2026
                         <br />
                     </li>
-					<li><a href="https://openreview.net/forum?id=gC1m98w7cq">
+					<li data-areas="ai-agents" data-selected="true"><a href="https://openreview.net/forum?id=gC1m98w7cq">
 						MedCUA-Bench: A Screenshot-Only Benchmark for Clinical Computer-Use Agents
 					</a>
                         <br>Jia Yu, Zilong Wang, Xinyang Jiang, Dongsheng Li, Shuo Wang.
@@ -81,7 +81,7 @@ alternate_url: /zh/publications/
                         <br />
                     </li>
 					<!-- COLM 2026 -->
-					<li><a href="https://openreview.net/forum?id=Az7guis46K">
+					<li data-areas="ai-agents"><a href="https://openreview.net/forum?id=Az7guis46K">
 						Why Does Self-Distillation (Sometimes) Degrade the Reasoning Capability of LLMs?
 					</a>
                         <br>Jeonghye Kim, Xufang Luo, Minbeom Kim, Sangmook Lee, Dohyung Kim, Jiwon Jeon, Dongsheng Li, Yuqing Yang.
@@ -89,28 +89,28 @@ alternate_url: /zh/publications/
                         <br />
                     </li>
 					<!-- ICML 2026 -->
-					<li><a href="https://openreview.net/forum?id=tLW4Tc7Zn9">
+					<li data-areas="ai-agents"><a href="https://openreview.net/forum?id=tLW4Tc7Zn9">
 						Improving Diffusion Planners by Self-Supervised Action Gating with Energies
 					</a>
                         <br>Yuan Lu, Dongqi Han, Yansen Wang, Dongsheng Li.
                         <br>The Forty-third International Conference on Machine Learning <a>(ICML)</a>. 2026
                         <br />
                     </li>
-					<li><a href="https://openreview.net/forum?id=1rSqVUl7l3">
+					<li data-areas="brain-inspired-ai" data-selected="true"><a href="https://openreview.net/forum?id=1rSqVUl7l3">
 						Kuramoto Oscillatory Phase Encoding: Neuro-inspired Synchronization for Improved Learning Efficiency
 					</a>
                         <br>Mingqing Xiao, Yansen Wang, Dongqi Han, Caihua Shan, Dongsheng Li.
                         <br>The Forty-third International Conference on Machine Learning <a>(ICML)</a>. 2026
                         <br />
                     </li>
-					<li><a href="https://openreview.net/forum?id=pAhGjPOlwy">
+					<li data-areas="brain-inspired-ai"><a href="https://openreview.net/forum?id=pAhGjPOlwy">
 						Mitigating Plasticity Loss through Architectural Design in Continual Learning
 					</a>
                         <br>Niklas Koeppe, Luiz Felipe Vecchietti, Dongqi Han, Dongsheng Li, Sang Wan Lee.
                         <br>The Forty-third International Conference on Machine Learning <a>(ICML)</a>. 2026
                         <br />
                     </li>
-					<li><a href="https://openreview.net/forum?id=fPX6A4us61">
+					<li data-areas="brain-inspired-ai"><a href="https://openreview.net/forum?id=fPX6A4us61">
 						Stabilized Supralinear Networks Learn to Switch Coding Strategies Balancing Cost and Performance
 					</a>
                         <br>Haoyu Albert Wang, Wei P. Dai, Jialun Ma, Jiawei Zhang, Jinqi Liu, Mingchen Jiang, Mingqing Xiao, Yansen Wang, Dongqi Han, Dongsheng Li, Yuguo Yu.
@@ -200,7 +200,7 @@ alternate_url: /zh/publications/
                         <br><em>Advanced Science</em>. 2026
                         <br />
                     </li>
-					<li>
+					<li data-areas="ai-agents">
 						<strong>Neural Value Alignment: Human-AI Collaboration Under Goal-Action Ambiguity</strong>
                         <br>Xin Xu, Yansen Wang, Dongqi Han, Dongsheng Li, Sang Wan Lee.
                         <br>IEEE Transactions on Cybernetics <a>(TCYB)</a>. 2026 (Accepted)
@@ -263,7 +263,7 @@ alternate_url: /zh/publications/
                         <br>The Fourteenth International Conference on Learning Representations <a>(ICLR)</a>. 2026
                         <br />
                     </li>
-                    <li><a href="https://openreview.net/pdf?id=ROEwZAxqyS">
+                    <li data-areas="ai-agents"><a href="https://openreview.net/pdf?id=ROEwZAxqyS">
 						Trade in Minutes! Rationality-Driven Agentic System for Quantitative Financial Trading
 					</a>
                         <br>Zifan Song, Kaitao Song, Guosheng Hu, Ding Qi, Junyao Gao, Xiaohua Wang, Dongsheng Li, Cairong Zhao.
@@ -277,21 +277,21 @@ alternate_url: /zh/publications/
                         <br>The Fourteenth International Conference on Learning Representations <a>(ICLR)</a>. 2026
                         <br />
                     </li>
-                    <li><a href="https://openreview.net/pdf?id=6ZietpbPoB">
+                    <li data-areas="brain-inspired-ai"><a href="https://openreview.net/pdf?id=6ZietpbPoB">
 						Online Pseudo-Zeroth-Order Training of Neuromorphic Spiking Neural Networks
 					</a>
                         <br>Mingqing Xiao, Qingyan Meng, Zongpeng Zhang, Di He, Dongsheng Li, Zhouchen Lin.
                         <br>The Fourteenth International Conference on Learning Representations <a>(ICLR)</a>. 2026
                         <br />
                     </li>
-                    <li><a href="https://openreview.net/pdf?id=DGcoJINQ7P">
+                    <li data-areas="bci" data-selected="true"><a href="https://openreview.net/pdf?id=DGcoJINQ7P">
 						EgoBrain: Synergizing Minds and Eyes For Human Action Understanding
 					</a>
                         <br>Nie Lin, Yansen Wang, Dongqi Han, Weibang Jiang, Jingyuan Li, Ryosuke Furuta, Yoichi Sato, Dongsheng Li.
                         <br>The Fourteenth International Conference on Learning Representations <a>(ICLR)</a>. 2026
                         <br />
                     </li>
-                    <li><a href="https://openreview.net/pdf?id=UOzxviKVFO">
+                    <li data-areas="ai-agents"><a href="https://openreview.net/pdf?id=UOzxviKVFO">
 						Exploratory Memory-Augmented LLM Agent via Hybrid On- and Off-Policy Optimization
 					</a>
                         <br>Zeyuan Liu, Jeonghye Kim, Xufang Luo, Dongsheng Li, Yuqing Yang.
@@ -305,7 +305,7 @@ alternate_url: /zh/publications/
                         <br>The Fourteenth International Conference on Learning Representations <a>(ICLR)</a>. 2026
                         <br />
                     </li>
-                    <li><a href="https://openreview.net/pdf?id=FOnAdLo0tM">
+                    <li data-areas="ai-agents"><a href="https://openreview.net/pdf?id=FOnAdLo0tM">
 						Do Not Let Low-Probability Tokens Over-Dominate in RL for LLMs
 					</a>
                         <br>Zhihe Yang, Xufang Luo, Zilong Wang, Dongqi Han, Zhiyuan He, Dongsheng Li, Yunjian Xu.
@@ -362,7 +362,7 @@ alternate_url: /zh/publications/
                         <br>The 48th International ACM SIGIR Conference on Research and Development in Information Retrieval <a>(SIGIR)</a>. 2025
                         <br />
 </li>
-<li><a href="https://arxiv.org/abs/2502.13843">
+<li data-areas="ai-agents"><a href="https://arxiv.org/abs/2502.13843">
 					AgentCF++: Memory-enhanced LLM-based Agents for Popularity-aware Cross-domain Recommendations
 					</a>
                         <br>Jiahao Liu, Shengkang Gu, Dongsheng Li, Guangping Zhang, Mingzhe Han, Hansu Gu, Peng Zhang, Tun Lu, Li Shang, Ning Gu.
@@ -377,14 +377,14 @@ alternate_url: /zh/publications/
                         <br />
 </li>
 <!-- Other 2025 conferences and journals -->
-<li><a href="https://dl.acm.org/doi/10.1145/3768342">
+<li data-areas="ai-agents"><a href="https://dl.acm.org/doi/10.1145/3768342">
 					RECOSIM: A Universal, Accurate, and Scalable Simulation Framework for Online Community Recommendations
 					</a>
                         <br>Guangping Zhang, Dongsheng Li, Hansu Gu, Peng Zhang, Tun Lu, Li Shang, Ning Gu.
                         <br>ACM Transactions on Information Systems <a>(TOIS)</a>. 2025
                         <br />
 </li>
-<li>
+<li data-areas="ai-agents">
 					<strong>EvalAgent: Towards Evaluating News Recommender Systems with LLM-based Agents</strong>
                         <br>Guangping Zhang, Peng Zhang, Jiahao Liu, Zhuoheng Li, Dongsheng Li, Hansu Gu, Tun Lu, Ning Gu.
                         <br>The 34th ACM International Conference on Information and Knowledge Management <a>(CIKM)</a>. 2025
@@ -426,7 +426,7 @@ alternate_url: /zh/publications/
                         <br />
 </li>
 <!-- NeurIPS 2025 -->
-<li><a href="https://openreview.net/pdf?id=MDWJlTWZHH">
+<li data-areas="brain-inspired-ai" data-selected="true"><a href="https://openreview.net/pdf?id=MDWJlTWZHH">
 						Toward Relative Positional Encoding in Spiking Transformers
 					</a>
                         <br>Changze Lv, Yansen Wang, Dongqi Han, Yifei Shen, Xiaoqing Zheng, Xuanjing Huang, Dongsheng Li.
@@ -454,7 +454,7 @@ alternate_url: /zh/publications/
                         <br>The Thirty-ninth Conference on Neural Information Processing Systems <a>(NeurIPS)</a>. 2025
                         <br />
 </li>
-<li><a href="https://openreview.net/pdf?id=IwjkwtkPGb">
+<li data-areas="bci"><a href="https://openreview.net/pdf?id=IwjkwtkPGb">
 					SimSort: A Data-Driven Framework for Spike Sorting by Large-Scale Electrophysiology Simulation
 					</a>
                         <br>Yimu Zhang, Dongqi Han, Yansen Wang, Zhenning Lv, Yu Gu, Dongsheng Li.
@@ -491,7 +491,7 @@ alternate_url: /zh/publications/
                         <br />
 </li>
 <!-- ICCV 2025 -->
-		<li><a href="https://arxiv.org/abs/2503.07523">
+		<li data-areas="ai-agents"><a href="https://arxiv.org/abs/2503.07523">
 					VisRL: Intention-Driven Visual Perception via Reinforced Reasoning
 					</a>
                         <br>Zhangquan Chen, Xufang Luo, Dongsheng Li.
@@ -499,7 +499,7 @@ alternate_url: /zh/publications/
                         <br />
                 </li>
 <!-- ICML 2025 -->
-					<li><a href="https://arxiv.org/abs/2502.06401">
+					<li data-areas="brain-inspired-ai ai-agents" data-selected="true"><a href="https://arxiv.org/abs/2502.06401">
 					Habitizing Diffusion Planning for Efficient and Effective Decision Making
 					</a>
                         <br>Haofei Lu, Yifei Shen, Dongsheng Li, Junliang Xing, Dongqi Han.
@@ -530,7 +530,7 @@ alternate_url: /zh/publications/
                         <br />
 </li>
 <!-- NAACL 2025 -->
-<li><a href="https://openreview.net/pdf?id=B9pxstB1tB">
+<li data-areas="ai-agents" data-code="https://github.com/microsoft/JARVIS/tree/main/easytool"><a href="https://openreview.net/pdf?id=B9pxstB1tB">
 					EASYTOOL: Enhancing LLM-based Agents with Concise Tool Instruction
 					</a>
                         <br>Siyu Yuan, Kaitao Song, Jiangjie Chen, Xu Tan, Yongliang Shen, Kan Ren, Dongsheng Li, Deqing Yang.
@@ -538,7 +538,7 @@ alternate_url: /zh/publications/
                         <br />
 </li>
 <!-- NAACL 2025 -->
-<li><a href="https://openreview.net/pdf?id=QPRpTAxPJM">
+<li data-areas="ai-agents"><a href="https://openreview.net/pdf?id=QPRpTAxPJM">
 					EvoAgent: Towards Automatic Multi-Agent Generation via Evolutionary Algorithms
 					</a>
                         <br>Siyu Yuan, Kaitao Song, Jiangjie Chen, Xu Tan, Dongsheng Li, Deqing Yang.
@@ -561,14 +561,14 @@ alternate_url: /zh/publications/
                         <br>The Thirteenth International Conference on Learning Representations <a>(ICLR)</a>. 2025
                         <br />
                     </li>
-					<li><a href="https://openreview.net/pdf?id=xKDZAW0He3">
+					<li data-areas="ai-agents"><a href="https://openreview.net/pdf?id=xKDZAW0He3">
 					SeCom: On Memory Construction and Retrieval for Personalized Conversational Agents
 					</a>
                         <br>Zhuoshi Pan, Qianhui Wu, Huiqiang Jiang, Xufang Luo, Hao Cheng, Dongsheng Li, Yuqing Yang, Chin-Yew Lin, H. Vicky Zhao, Lili Qiu, Jianfeng Gao.
                         <br>The Thirteenth International Conference on Learning Representations <a>(ICLR)</a>. 2025
                         <br />
                     </li>
-					<li><a href="https://openreview.net/pdf?id=Io9yFt7XH7">
+					<li data-areas="bci" data-selected="true" data-project="neurolm"><a href="https://openreview.net/pdf?id=Io9yFt7XH7">
 					NeuroLM: A Universal Multi-task Foundation Model for Bridging the Gap between Language and EEG Signals
 					</a>
                         <br>Weibang Jiang, Yansen Wang, Bao-liang Lu, Dongsheng Li.
@@ -582,7 +582,7 @@ alternate_url: /zh/publications/
                         <br>The Thirteenth International Conference on Learning Representations <a>(ICLR)</a>. 2025
                         <br />
                     </li>
-					<li><a href="https://openreview.net/pdf?id=7BQkXXM8Fy">
+					<li data-areas="ai-agents"><a href="https://openreview.net/pdf?id=7BQkXXM8Fy">
 					What Makes a Good Diffusion Planner for Decision Making?
 					</a>
                         <br>Haofei Lu, Dongqi Han, Yifei Shen, Dongsheng Li.
@@ -597,7 +597,7 @@ alternate_url: /zh/publications/
                         <br />
                     </li>
 <!-- ICASSP 2025 -->
-<li><a href="https://arxiv.org/pdf/2409.16816">
+<li data-areas="bci"><a href="https://arxiv.org/pdf/2409.16816">
 	Translating Mental Imaginations into Characters with Codebooks and Dynamics-Enhanced Decoding
 	</a>
 	<br>Jingyuan Li, Yansen Wang, Nie Lin, Dongsheng Li.
@@ -625,21 +625,21 @@ alternate_url: /zh/publications/
                         <br>The Thirty-eighth Conference on Neural Information Processing Systems <a>(NeurIPS)</a>. 2024
                         <br />
                     </li>
-					<li><a href="https://openreview.net/pdf?id=bmoS6Ggw4j">
+					<li data-areas="ai-agents"><a href="https://openreview.net/pdf?id=bmoS6Ggw4j">
 					Can Graph Learning Improve Planning in LLM-based Agents?
 					</a>
                         <br>Xixi Wu, Yifei Shen, Caihua Shan, Kaitao Song, Hong Cheng, Siwei Wang, Wei Chen, Jiarui Feng, Bohang Zhang, Yun Xiong, Dongsheng Li.
                         <br>The Thirty-eighth Conference on Neural Information Processing Systems <a>(NeurIPS)</a>. 2024
                         <br />
                     </li>
-					<li><a href="https://openreview.net/pdf?id=kQMyiDWbOG">
+					<li data-areas="brain-inspired-ai"><a href="https://openreview.net/pdf?id=kQMyiDWbOG">
 					Advancing Spiking Neural Networks for Sequential Modeling through Central Pattern Generators
 					</a>
                         <br>Changze Lv, Dongqi Han, Yansen Wang, Xiaoqing Zheng, Xuanjing Huang, Dongsheng Li.
                         <br>The Thirty-eighth Conference on Neural Information Processing Systems <a>(NeurIPS)</a>. 2024 (Spotlight)
                         <br />
                     </li>
-					<li><a href="https://openreview.net/pdf?id=RfsfRn9OFd">
+					<li data-areas="bci" data-selected="true"><a href="https://openreview.net/pdf?id=RfsfRn9OFd">
 					EEG2Video: Towards Decoding Dynamic Visual Perception from EEG Signals
 					</a>
                         <br>Xuanhao Liu, Yan-Kai Liu, Yansen Wang, Kan Ren, Hanwen Shi, Zilong Wang, Dongsheng Li, Bao-liang Lu, Wei-Long Zheng.
@@ -667,7 +667,7 @@ alternate_url: /zh/publications/
                         <br>The Thirty-eighth Conference on Neural Information Processing Systems <a>(NeurIPS)</a>. 2024 (Spotlight)
                         <br />
                     </li>
-					<li><a href="https://openreview.net/pdf?id=bAxUA5r3Ss">
+					<li data-areas="ai-agents" data-selected="true" data-code="https://github.com/microsoft/JARVIS/tree/main/taskbench"><a href="https://openreview.net/pdf?id=bAxUA5r3Ss">
 					TaskBench: Benchmarking Large Language Models for Task Automation
 					</a>
                         <br>Yongliang Shen, Kaitao Song, Xu Tan, Wenqi Zhang, Kan Ren, Siyu Yuan, Weiming Lu, Dongsheng Li, Yueting Zhuang.
@@ -705,14 +705,14 @@ alternate_url: /zh/publications/
                         <br />
                     </li>
                     <!-- Journals 2024 -->
-                    <li><a href="https://arxiv.org/abs/2308.09904">
+                    <li data-areas="ai-agents"><a href="https://arxiv.org/abs/2308.09904">
                         RAH! RecSys-Assistant-Human: A Human-Centered Recommendation Framework with LLM Agents
                     </a>
                         <br>Yubo Shu, Haonan Zhang, Hansu Gu, Peng Zhang, Tun Lu, Dongsheng Li, Ning Gu.
                         <br>IEEE Transactions on Computational Social Systems <a>(TCCS)</a>. 2024
                         <br />
                     </li>
-                    <li><a href="https://arxiv.org/abs/2305.14103">
+                    <li data-areas="ai-agents"><a href="https://arxiv.org/abs/2305.14103">
                         Simulating News Recommendation Ecosystems for Insights and Implications
                     </a>
                         <br>Guangping Zhang, Dongsheng Li, Hansu Gu, Tun Lu, Li Shang, Ning Gu.
@@ -742,7 +742,7 @@ alternate_url: /zh/publications/
                         <br />
                     </li>
 					<!-- Nature Comm 2024 -->
-					<li><a href="https://www.nature.com/articles/s41467-024-48577-7">
+					<li data-areas="brain-inspired-ai" data-selected="true"><a href="https://www.nature.com/articles/s41467-024-48577-7">
 					Synergizing habits and goals with variational Bayes 
 					</a>
                         <br>Dongqi Han, Kenji Doya, Dongsheng Li, Jun Tani.
@@ -781,7 +781,7 @@ alternate_url: /zh/publications/
                         <br />
                     </li>
 					<!-- ICML 2024 -->
-					<li><a href="https://arxiv.org/abs/2402.01533">
+					<li data-areas="brain-inspired-ai"><a href="https://arxiv.org/abs/2402.01533">
 					Efficient and Effective Time-Series Forecasting with Spiking Neural Networks 
 					</a>
                         <br>Changze Lv, Yansen Wang, Dongqi Han, Xiaoqing Zheng, Xuanjing Huang, Dongsheng Li.
@@ -789,7 +789,7 @@ alternate_url: /zh/publications/
                         <br />
                     </li>
 					<!-- EACL 2024 -->
-					<li><a href="https://arxiv.org/pdf/2304.14979">
+					<li data-areas="ai-agents"><a href="https://arxiv.org/pdf/2304.14979">
 					MLCopilot: Unleashing the Power of Large Language Models in Solving Machine Learning Tasks 
 					</a> <em style="color:red">(Outstanding Paper)</em>
                         <br>Lei Zhang, Yuge Zhang, Kan Ren, Dongsheng Li, Yuqing Yang.
@@ -859,7 +859,7 @@ alternate_url: /zh/publications/
                         <br />
                     </li>
 					<!-- IEEE Communications Magazine -->
-					<li><a href="https://arxiv.org/pdf/2307.02779.pdf">
+					<li data-areas="ai-agents"><a href="https://arxiv.org/pdf/2307.02779.pdf">
 					Large Language Models Empowered Autonomous Edge AI for Connected Intelligence
 					</a>
                         <br>Yifei Shen, Jiawei Shao, Xinjie Zhang, Zehong Lin, Hao Pan, Dongsheng Li, Jun Zhang, Khaled B. Letaief.
@@ -894,7 +894,7 @@ alternate_url: /zh/publications/
 
   <ul style="padding-left:10px">
 					<!-- NeurIPS 2023 -->
-					<li><a href="https://openreview.net/attachment?id=yHdTscY6Ci&name=pdf">
+					<li data-areas="ai-agents" data-selected="true" data-code="https://github.com/microsoft/JARVIS"><a href="https://openreview.net/attachment?id=yHdTscY6Ci&name=pdf">
 					HuggingGPT: Solving AI Tasks with ChatGPT and its Friends in Hugging Face
 					</a>
                         <br>Yongliang Shen, Kaitao Song, Xu Tan, Dongsheng Li, Weiming Lu, Yueting Zhuang.
@@ -916,7 +916,7 @@ alternate_url: /zh/publications/
                         <br />
                     </li>
           <!-- NeurIPS 2023 -->
-					<li><a href="https://openreview.net/attachment?id=hiOUySN0ub&name=pdf">
+					<li data-areas="bci"><a href="https://openreview.net/attachment?id=hiOUySN0ub&name=pdf">
 					Learning Topology-Agnostic EEG Representations with Geometry-Aware Modeling
 					</a>
                         <br>Ke Yi, Yansen Wang, Kan Ren, Dongsheng Li.
@@ -1008,7 +1008,7 @@ alternate_url: /zh/publications/
                         <br />
                     </li>
 					<!-- KDD 2023 -->
-					<li><a href="https://arxiv.org/pdf/2307.03119.pdf">
+					<li data-areas="ai-agents"><a href="https://arxiv.org/pdf/2307.03119.pdf">
 					Learning Multi-Agent Intention-Aware Communication for Optimal Multi-Order Execution in Finance
 					</a>
                         <br>Yuchen Fang, Zhenggang Tang, Kan Ren, Weiqing Liu, Li Zhao, Jiang Bian, Dongsheng Li, Weinan Zhang, Yong Yu, Tie-Yan Liu.
@@ -1032,7 +1032,7 @@ alternate_url: /zh/publications/
                         <br />
                     </li>
 					<!-- ICML 2023 -->
-					<li><a href="https://openreview.net/pdf?id=Fl9q5z40e3">
+					<li data-areas="brain-inspired-ai" data-selected="true" data-project="circuitnet"><a href="https://openreview.net/pdf?id=Fl9q5z40e3">
 					CircuitNet: A Generic Neural Network to Realize Universal Circuit Motif Modeling
 					</a>
                         <br>Yansen Wang, Xinyang Jiang, Kan Ren, Caihua Shan, Xufang Luo, Dongqi Han, Kaitao Song, Yifei Shen, Dongsheng Li.

@@ -1,0 +1,32 @@
+---
+layout: default
+---
+{% assign area = site.data.research | where: "id", page.area | first %}
+{% assign copy = area[page.lang] %}
+{% if page.lang == "zh-CN" %}
+  {% assign prefix = "/zh" %}{% assign pub_url = "/zh/publications/" %}{% assign legacy_url = area.legacy_zh %}
+{% else %}
+  {% assign prefix = "" %}{% assign pub_url = "/pub" %}{% assign legacy_url = area.legacy_en %}
+{% endif %}
+<article class="research-detail {{ area.id }}">
+  <header class="research-hero">
+    <p class="research-eyebrow">{{ copy.tagline }}</p>
+    <h1>{{ copy.title }}</h1>
+    <p>{{ copy.summary }}</p>
+  </header>
+  <section class="research-section">
+    <h2>{% if prefix == "" %}Research Themes{% else %}研究主题{% endif %}</h2>
+    <ul>{% for theme in copy.themes %}<li>{{ theme }}</li>{% endfor %}</ul>
+    <p>{{ copy.work }}</p>
+    <a href="{{ legacy_url }}">{% if prefix == "" %}Explore earlier and related work{% else %}往期及相关研究{% endif %} →</a>
+  </section>
+  <section class="research-section research-band">
+    <h2>{% if prefix == "" %}Featured Project{% else %}代表项目{% endif %}</h2>
+    {% include research-highlight.html area=area lang=page.lang prefix=prefix %}
+  </section>
+  <section class="research-section">
+    <h2>{% if prefix == "" %}Selected Publications{% else %}精选论文{% endif %}</h2>
+    <ul>{% for paper in area.selected_papers %}<li><a href="{{ paper.url }}">{{ paper.title }}</a></li>{% endfor %}</ul>
+    <a href="{{ pub_url }}?area={{ area.id }}&amp;selected=1">{% if prefix == "" %}Browse selected papers{% else %}查看本方向精选论文{% endif %} →</a>
+  </section>
+</article>
