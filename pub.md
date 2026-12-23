@@ -8,8 +8,63 @@ alternate_url: /zh/publications/
 
 
 	
+### 2027
+<ul style="padding-left:10px">
+                    <!-- ICLR 2027 -->
+                    <li><a href="https://openreview.net/pdf?id=7Hlf4ThBes">
+                        Visualizing the Invisible: Generative Visual Grounding Empowers Universal EEG Understanding in MLLMs
+                    </a>
+                        <br>Jun-Yu Pan, Enze Zhang, Bao-liang Lu, Wei-Long Zheng, Dongsheng Li, Yansen Wang.
+                        <br>The Fifteenth International Conference on Learning Representations <a>(ICLR)</a>. 2027
+                        <br />
+                    </li>
+                    <li><a href="https://openreview.net/pdf?id=GHdqwWT2Rp">
+                        From Static Descriptions to State Dynamics: Multi-Scale Pretraining for EEG Transfer
+                    </a>
+                        <br>Jun-Yu Pan, Ruicheng Yin, Yansen Wang, Bao-liang Lu, Dongsheng Li, Wei-Long Zheng.
+                        <br>The Fifteenth International Conference on Learning Representations <a>(ICLR)</a>. 2027
+                        <br />
+                    </li>
+                    <li><a href="https://openreview.net/pdf?id=EAhhvhCKgs">
+                        Safe at One Loop, Risky at Another: Aligning Safety Across Recurrent Depths in Looped Language Models
+                    </a>
+                        <br>Yi Wang, Xiuyuan Qi, Dongqi Han, Dongsheng Li, Wenjie Wang.
+                        <br>The Fifteenth International Conference on Learning Representations <a>(ICLR)</a>. 2027
+                        <br />
+                    </li>
+                    <li><a href="https://openreview.net/pdf?id=q4e7geBr2y">
+                        Safety Alignment for Agents via Hindsight and Foresight Distillation Tree
+                    </a>
+                        <br>JianKui Zhou, Mingzhe Han, Dongsheng Li, Hansu Gu, Peng Zhang, Jing Yao, Xiaoyuan Yi, Jiahao Liu, Ning Gu, Zheng Wen, Tun Lu.
+                        <br>The Fifteenth International Conference on Learning Representations <a>(ICLR)</a>. 2027
+                        <br />
+                    </li>
+                    <li><a href="https://openreview.net/pdf?id=PHOgz5cVMs">
+                        Historical Self-Repair for Federated Learning with Delayed Detection of Noisy Labels
+                    </a>
+                        <br>Mingzhe Han, JianKui Zhou, Dongsheng Li, Hansu Gu, Jiahao Liu, Peng Zhang, Ning Gu, Tun Lu.
+                        <br>The Fifteenth International Conference on Learning Representations <a>(ICLR)</a>. 2027
+                        <br />
+                    </li>
+</ul>
+
 ### 2026
 <ul style="padding-left:10px">
+                    <!-- NeurIPS 2026 -->
+                    <li><a href="https://openreview.net/pdf?id=8sh5hzkCxK">
+                        What are Key Factors for Updates in RL for LLM Reasoning?
+                    </a>
+                        <br>Peidong Wang, Demi Ruohan Wang, Xufang Luo, Jiahang Xu, Xiaocui Yang, Shi Feng, Yuqing Yang, Dongsheng Li.
+                        <br>The Fortieth Conference on Neural Information Processing Systems <a>(NeurIPS)</a>. 2026
+                        <br />
+                    </li>
+                    <li><a href="https://openreview.net/pdf?id=fPPlV9ktuR">
+                        Rebellious Student: Reversing Teacher Signals for Reasoning Exploration with Self-Distilled RLVR
+                    </a>
+                        <br>Jeonghye Kim, Jiwon Jeon, Dongsheng Li, Yuqing Yang.
+                        <br>The Fortieth Conference on Neural Information Processing Systems <a>(NeurIPS)</a>. 2026
+                        <br />
+                    </li>
 					<!-- EMNLP 2026 -->
 					<li><a href="https://arxiv.org/abs/2606.09426">
 						WeaveBench: A Long-Horizon, Real-World Benchmark for Computer-Use Agents with Hybrid Interfaces
@@ -138,6 +193,13 @@ alternate_url: /zh/publications/
                         <br />
                     </li>
 					<!-- Journals 2026 -->
+                    <li><a href="https://doi.org/10.1002/advs.78125">
+                        An Integrated Artificial Intelligence Framework for Nanomedicine Engineering
+                    </a>
+                        <br>Meichen Dong, Qin Luo, Xinyi Ding, Chaoqi Lu, Ru Zhang, Qingqing Tan, Zhiqing Pang, Defang Ouyang, Dongsheng Li, Jiaxuan Xia, Jianxin Wang.
+                        <br><em>Advanced Science</em>. 2026
+                        <br />
+                    </li>
 					<li>
 						<strong>Neural Value Alignment: Human-AI Collaboration Under Goal-Action Ambiguity</strong>
                         <br>Xin Xu, Yansen Wang, Dongqi Han, Dongsheng Li, Sang Wan Lee.
@@ -642,6 +704,35 @@ alternate_url: /zh/publications/
                         <br>European Conference on Computer Vision <a>(ECCV)</a>. 2024 
                         <br />
                     </li>
+                    <!-- Journals 2024 -->
+                    <li><a href="https://arxiv.org/abs/2308.09904">
+                        RAH! RecSys-Assistant-Human: A Human-Centered Recommendation Framework with LLM Agents
+                    </a>
+                        <br>Yubo Shu, Haonan Zhang, Hansu Gu, Peng Zhang, Tun Lu, Dongsheng Li, Ning Gu.
+                        <br>IEEE Transactions on Computational Social Systems <a>(TCCS)</a>. 2024
+                        <br />
+                    </li>
+                    <li><a href="https://arxiv.org/abs/2305.14103">
+                        Simulating News Recommendation Ecosystems for Insights and Implications
+                    </a>
+                        <br>Guangping Zhang, Dongsheng Li, Hansu Gu, Tun Lu, Li Shang, Ning Gu.
+                        <br>IEEE Transactions on Computational Social Systems <a>(TCCS)</a>. 2024
+                        <br />
+                    </li>
+                    <li><a href="https://dl.acm.org/doi/pdf/10.1145/3649886">
+                        Heterogeneous Graph Neural Network with Personalized and Adaptive Diversity for News Recommendation
+                    </a>
+                        <br>Guangping Zhang, Dongsheng Li, Hansu Gu, Tun Lu, Ning Gu.
+                        <br>ACM Transactions on the Web <a>(TWEB)</a>. 2024
+                        <br />
+                    </li>
+                    <li><a href="https://link.springer.com/article/10.1007/s11280-024-01236-9">
+                        Knowledge-enhanced Personalized Hierarchical Attention Network for Sequential Recommendation
+                    </a>
+                        <br>Chao Yang, Shuqi Ruan, Dongsheng Li.
+                        <br>World Wide Web <a>(WWWJ)</a>. 2024
+                        <br />
+                    </li>
 					<!-- Insights into Imaging 2024 -->
 					<li><a href="https://link.springer.com/content/pdf/10.1186/s13244-024-01690-z.pdf">
 					Unlocking the potential: T1-weighed MRI as a powerful predictor of levodopa response in Parkinson’s disease
@@ -775,6 +866,20 @@ alternate_url: /zh/publications/
                         <br>IEEE Communications Magazine. 2024
                         <br />
                     </li>
+                    <li><a href="https://openreview.net/pdf?id=XD6KrbzNnk">
+                        Hierarchical Graph Signal Processing for Collaborative Filtering
+                    </a>
+                        <br>Jiafeng Xia, Dongsheng Li, Hansu Gu, Tun Lu, Peng Zhang, Li Shang, Ning Gu.
+                        <br>The Web Conference <a>(WWW)</a>. 2024
+                        <br />
+                    </li>
+                    <li><a href="https://dl.acm.org/doi/pdf/10.1145/3616855.3635837">
+                        Neural Kalman Filtering for Robust Temporal Recommendation
+                    </a>
+                        <br>Jiafeng Xia, Dongsheng Li, Hansu Gu, Tun Lu, Peng Zhang and Ning Gu.
+                        <br>The 17th ACM International Conference Web Search and Data Mining <a>(WSDM)</a>. 2024
+                        <br />
+                    </li>
 					<!-- AAAI 2024 -->
 					<li><a href="https://arxiv.org/pdf/2312.06323.pdf">
 					Learning Hierarchical Prompt with Structured Linguistic Knowledge for Vision-Language Models
@@ -816,6 +921,21 @@ alternate_url: /zh/publications/
 					</a>
                         <br>Ke Yi, Yansen Wang, Kan Ren, Dongsheng Li.
                         <br>The Thirty-seventh Conference on Neural Information Processing Systems <a>(NeurIPS)</a>. 2023
+                        <br />
+                    </li>
+                    <!-- CIKM 2023 -->
+                    <li><a href="https://arxiv.org/pdf/2308.06878.pdf">
+                        AutoSeqRec: Autoencoder for Efficient Sequential Recommendation
+                    </a>
+                        <br>Sijia Liu, Jiahao Liu, Hansu Gu, Dongsheng Li, Tun Lu, Peng Zhang and Ning Gu.
+                        <br>The 32nd ACM International Conference on Information and Knowledge Management <a>(CIKM)</a>. 2023
+                        <br />
+                    </li>
+                    <li><a href="https://arxiv.org/pdf/2311.04635.pdf">
+                        Towards Deeper, Lighter and Interpretable Cross Network for CTR Prediction
+                    </a>
+                        <br>Fangye Wang, Hansu Gu, Dongsheng Li, Tun Lu, Peng Zhang and Ning Gu.
+                        <br>The 32nd ACM International Conference on Information and Knowledge Management <a>(CIKM)</a>. 2023
                         <br />
                     </li>
 					<!-- ML4H 2023 -->
@@ -873,6 +993,20 @@ alternate_url: /zh/publications/
                         <br>IEEE Transactions on Information Forensics and Security <a>(TIFS)</a>. 2023
                         <br />
                     </li>
+                    <li><a href="https://doi.org/10.1016/j.asoc.2022.109894">
+                        A Time-aware Self-attention Based Neural Network Model for Sequential Recommendation
+                    </a>
+                        <br>Yihu Zhang, Bo Yang, Haodong Liu, Dongsheng Li.
+                        <br>Applied Soft Computing <a>(ASOC)</a>. 2023
+                        <br />
+                    </li>
+                    <li><a href="https://arxiv.org/pdf/2304.11528.pdf">
+                        Triple Structural Information Modelling for Accurate, Explainable and Interactive Recommendation
+                    </a>
+                        <br>Jiahao Liu, Dongsheng Li, Hansu Gu, Tun Lu, Peng Zhang, Li Shang and Ning Gu.
+                        <br>The 46th International ACM SIGIR Conference on Research and Development in Information Retrieval <a>(SIGIR)</a>. 2023
+                        <br />
+                    </li>
 					<!-- KDD 2023 -->
 					<li><a href="https://arxiv.org/pdf/2307.03119.pdf">
 					Learning Multi-Agent Intention-Aware Communication for Optimal Multi-Order Execution in Finance
@@ -913,6 +1047,13 @@ alternate_url: /zh/publications/
                         <br />
                     </li>
 					<!-- WWW 2023 -->
+                    <li><a href="https://arxiv.org/pdf/2302.02113.pdf">
+                        Personalized Graph Signal Processing for Collaborative Filtering
+                    </a>
+                        <br>Jiahao Liu, Dongsheng Li, Hansu Gu, Tun Lu, Peng Zhang, Li Shang and Ning Gu.
+                        <br>The Web Conference <a>(WWW)</a>. 2023
+                        <br />
+                    </li>
 					<li><a href="https://arxiv.org/pdf/2301.12458.pdf">
 					Self-supervised Semi-implicit Graph Variational Auto-encoders with Masking</a>
                         <br>Xiang Li, Tiandi Ye, Caihua Shan, Dongsheng Li and Ming Gao.
@@ -953,6 +1094,14 @@ alternate_url: /zh/publications/
                         <br>Eric Qu, Xufang Luo, Dongsheng Li.
                         <br>The 11th International Conference on Learning Representations <a>(ICLR)</a>. 2023 (Spotlight)
                         <br/>
+                    </li>
+                    <!-- WSDM 2023 -->
+                    <li><a href="https://arxiv.org/pdf/2212.00522.pdf">
+                        CL4CTR: A Contrastive Learning Framework for CTR Prediction
+                    </a>
+                        <br>Fangye Wang, Yingxu Wang, Dongsheng Li, Hansu Gu, Tun Lu, Peng Zhang, Ning Gu.
+                        <br>The 16th ACM International Conference on Web Search and Data Mining <a>(WSDM)</a>. 2023
+                        <br />
                     </li>
 					<!-- AAAI 2023 -->
 					<li><a href="https://arxiv.org/pdf/2301.12378.pdf">
@@ -995,6 +1144,13 @@ alternate_url: /zh/publications/
                         <br/>
                     </li>
 					<!-- NeurIPS 2022 -->
+                    <li><a href="http://recmind.cn/papers/freegem_nips22.pdf">
+                        Parameter-free Dynamic Graph Embedding for Link Prediction
+                    </a>
+                        <br>Jiahao Liu, Dongsheng Li, Hansu Gu, Tun Lu, Peng Zhang, Ning Gu.
+                        <br>The Thirty-sixth Conference on Neural Information Processing Systems <a>(NeurIPS)</a>. 2022
+                        <br />
+                    </li>
           <!-- InterSpeech 2022 -->
 					<li><a href="https://arxiv.org/pdf/2208.05122.pdf">
 					Improving Hypernasality Estimation with Automatic Speech Recognition in Cleft Palate Speech</a>
@@ -1040,6 +1196,14 @@ alternate_url: /zh/publications/
                         <br>The 28th ACM SIGKDD Conference on Knowledge Discovery and Data Mining <a>(KDD)</a>. 2022
                         <br />
                     </li>
+                    <!-- SIGIR 2022 -->
+                    <li><a href="http://recmind.cn/papers/frnet_sigir22.pdf">
+                        Enhancing CTR Prediction with Context-Aware Feature Representation Learning
+                    </a>
+                        <br>Fangye Wang, Yingxu Wang, Dongsheng Li, Hansu Gu, Tun Lu, Peng Zhang, Ning Gu.
+                        <br>The 45th International ACM SIGIR Conference on Research and Development in Information Retrieval <a>(SIGIR)</a>. 2022
+                        <br />
+                    </li>
 					<!-- ICML 2022 -->
 					<li><a href="http://recmind.cn/papers/glognn_icml22.pdf">
 					Finding Global Homophily in Graph Neural Networks When Meeting Heterophily</a>
@@ -1076,6 +1240,13 @@ alternate_url: /zh/publications/
                         <br />
                     </li>					
 					<!-- WWW 2022 -->
+                    <li><a href="http://recmind.cn/papers/fire_www22.pdf">
+                        FIRE: Fast Incremental Recommendation with Graph Signal Processing
+                    </a>
+                        <br>Jiafeng Xia, Dongsheng Li, Hansu Gu, Jiahao Liu, Tun Lu and Ning Gu.
+                        <br>The Web Conference <a>(WWW)</a>. 2022
+                        <br />
+                    </li>
 					<li><a href="http://recmind.cn/papers/cafe_www22.pdf">
 					Cross-Modal Ambiguity Learning for Multimodal Fake News Detection</a>
                         <br>Yixuan Chen, Dongsheng Li, Peng Zhang, Jie Sui, Qin Lv, Lu Tun and Li Shang.
