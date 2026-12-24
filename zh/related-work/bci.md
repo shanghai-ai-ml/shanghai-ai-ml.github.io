@@ -11,7 +11,7 @@ intro: 一段神经信号能告诉我们，人在看什么、做什么吗？要�
 
 ## 电极布局和记录条件变了，模型还能用吗？
 
-{% include research-diagram.html caption="从不同记录条件到共享脑电表征" steps="不同电极布局与时间尺度|空间对齐与时间预训练|面向多种脑电任务的表征" %}
+{% include research-illustration.html image="/img/related-work/eeg-transfer.jpg" alt="佩戴脑电帽的受试者、不同的电极布局以及共同呈现的脑信号模式。" caption="脑电表征需要适应不同的电极布局和时间尺度。" %}
 
 不同数据集可能用不同布局来记录同一种活动。如果只按通道顺序读取信号，模型可能记住的是设备配置。MMM{% include research-citation.html id="mmm" %} 利用电极的空间位置，将不同的通道组合映射到统一布局，让多个数据集能够共同参与预训练。多尺度预训练研究{% include research-citation.html id="eeg-transfer" %} 则关注时间维度，学习脑状态在不同时间尺度上的变化。
 
@@ -19,7 +19,7 @@ intro: 一段神经信号能告诉我们，人在看什么、做什么吗？要�
 
 ## 镜头之外，脑电还能告诉我们什么？
 
-{% include research-diagram.html parallel=true caption="连接脑电与视觉的三种方式" steps="从脑电重建观看的片段|用辅助图像训练脑电模型|结合脑电与第一视角视频识别动作" %}
+{% include research-illustration.html image="/img/related-work/eeg-perception-actions.jpg" alt="受试者佩戴脑电帽观看飞鸟，神经信号呈现视觉运动，并伸手拿取杯子。" caption="脑电连接视觉感知、多模态表征和日常动作。" %}
 
 EEG2Video{% include research-citation.html id="eeg2video" %} 从观看视频时的脑电中解码颜色、运动等视觉特征，再引导扩散模型重建短视频。生成式视觉引导研究{% include research-citation.html id="gvg" %} 则为没有视觉刺激的临床脑电生成辅助图像作为训练信号，借助多模态语言模型已有的视觉知识来理解脑电。这些图像并不代表受试者看到的画面。
 
@@ -27,7 +27,7 @@ EgoBrain{% include research-citation.html id="egobrain" %} 把问题反过来：
 
 ## 从一次发作到一个尖峰，如何识别关键事件？
 
-{% include research-diagram.html caption="不同尺度的神经事件识别" steps="头皮脑电或细胞外电生理记录|保留时空模式|检测癫痫发作或分选神经尖峰" %}
+{% include research-illustration.html image="/img/related-work/neural-events.jpg" alt="新生儿脑电记录场景与放大的神经元尖峰信号。" caption="神经事件的尺度从临床脑电癫痫发作延伸到单个神经元尖峰。" %}
 
 捕捉短暂事件要求模型保留事件发生的时间和位置。STATENet{% include research-citation.html id="statenet" %} 联合分析多个脑电通道的空间分布及其随时间的变化，用于检测新生儿癫痫发作。
 

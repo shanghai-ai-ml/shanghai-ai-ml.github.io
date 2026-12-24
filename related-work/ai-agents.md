@@ -11,7 +11,7 @@ intro: A clinician can describe a research question without specifying a dataset
 
 ## Turning a request into an executable plan
 
-{% include research-diagram.html caption="From request to execution" steps="Decompose the user request|Map task dependencies|Select and invoke tools|Check the output" %}
+{% include research-illustration.html image="/img/related-work/agent-planning-tools.jpg" alt="An AI agent discusses a request with a person and consults search, code, web, and data-analysis tools." caption="An agent interprets a request and selects tools to carry out the task." %}
 
 HuggingGPT{% include research-citation.html id="hugginggpt" %} separates planning from execution. A language model breaks down a request and selects expert models by reading their descriptions. It then combines their outputs into a response. An agent can misunderstand a tool, or it can use the right tools in the wrong order.
 
@@ -19,7 +19,7 @@ EasyTool{% include research-citation.html id="easytool" %} addresses the first p
 
 ## Learning from attempts, including unsafe ones
 
-{% include research-diagram.html parallel=true caption="Three ways to learn from interactions" steps="SeCom: retrieve relevant memories|EMPO²: use experience to explore|HFDTree: trace unsafe outcomes to earlier actions" %}
+{% include research-illustration.html image="/img/related-work/agent-memory-safety.jpg" alt="A small agent explores an unfamiliar environment while recalling earlier attempts and avoiding a hazard." caption="Past experience can guide exploration and help an agent avoid unsafe actions." %}
 
 When a plan fails, the next attempt depends on what the agent remembers. SeCom{% include research-citation.html id="secom" %} groups conversations into coherent topics and compresses each segment to reduce noise during retrieval. EMPO²{% include research-citation.html id="empo2" %} asks how useful experience can survive even when retrieval is unavailable. It uses tips from earlier attempts to explore new actions, then combines on-policy and off-policy updates to learn from those attempts with and without the tips.
 
@@ -27,7 +27,7 @@ An action that looks harmless in isolation can lead to trouble several steps lat
 
 ## Choosing teammates and coordinating their decisions
 
-{% include research-diagram.html parallel=true caption="How agents divide and coordinate work" steps="EvoAgent: generate specialist roles|Multi-order execution: exchange intended actions|TiMi: separate strategic analysis and execution" %}
+{% include research-illustration.html image="/img/related-work/multi-agent-collaboration.jpg" alt="Distinct specialist AI agents collaborate around a shared financial analysis workspace." caption="Agents bring different expertise to a shared decision and coordinate their contributions." %}
 
 Planning identifies what needs doing. EvoAgent{% include research-citation.html id="evoagent" %} asks who should do it. Starting with one agent, it uses crossover, mutation, and selection to generate a team with distinct specialties instead of requiring a designer to specify every role.
 
@@ -35,7 +35,7 @@ In finance, different tasks call for different kinds of coordination. In multi-o
 
 ## Checking the whole workflow
 
-{% include research-diagram.html parallel=true caption="What evaluation measures and how it feeds back" steps="WeaveBench and MedCUA-Bench: test execution|EvalAgent: simulate readers to evaluate recommendations|MARLA: use experiment results to revise plans" %}
+{% include research-illustration.html image="/img/related-work/agent-evaluation-medical-ai.jpg" alt="A medical researcher and an AI agent review abstract experiment results together at a research workstation." caption="Agents can be evaluated through realistic interfaces and use experiment results to refine medical-AI research." %}
 
 Even a well-formed plan can fail when an agent encounters an unfamiliar interface. WeaveBench{% include research-citation.html id="weavebench" %} tests long tasks that span graphical interfaces, terminals, and other tools. MedCUA-Bench{% include research-citation.html id="medcua" %} isolates a different constraint: agents must navigate clinical workflows using screenshots alone. EvalAgent{% include research-citation.html id="evalagent" %} reverses the role of the agent, using simulated readers with persistent interests to evaluate news recommenders.
 

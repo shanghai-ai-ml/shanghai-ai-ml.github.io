@@ -11,7 +11,7 @@ intro: A visual model can learn from the timing of neural oscillations, while a 
 
 ## How do connections and timing shape learning?
 
-{% include research-diagram.html parallel=true caption="Complementary ways to shape learning" steps="CircuitNet: compare connection patterns|KoPE: coordinate activity through phase|Coding and plasticity: adapt to change" %}
+{% include research-illustration.html image="/img/related-work/neural-circuits.jpg" alt="A network of neurons with distinct circuits exchanging synchronized oscillatory activity." caption="Connection patterns and neural synchronization offer complementary ways to shape learning." %}
 
 CircuitNet{% include research-citation.html id="circuitnet" %} puts feedforward, feedback, and lateral connections in a common architecture so we can compare circuit motifs across tasks. KoPE{% include research-citation.html id="kope" %} looks at how units coordinate their activity over time. It translates Kuramoto synchronization into phase rotations in self-attention, helping vision models use data and parameters more efficiently.
 
@@ -19,13 +19,13 @@ Our work on stabilized supralinear networks{% include research-citation.html id=
 
 ## How can a sequence of spikes carry a sense of time?
 
-{% include research-diagram.html parallel=true caption="Four aspects of spike-based sequence learning" steps="SeqSNN: forecast time series|CPG-PE: mark positions with rhythms|Relative encoding: model event distances|Pseudo-zeroth-order training: update online" %}
+{% include research-illustration.html image="/img/related-work/spiking-sequences.jpg" alt="Interconnected biological neurons emit discrete spikes at different intervals to represent a temporal sequence." caption="Biologically inspired rhythms make temporal structure explicit in spiking networks." %}
 
 SeqSNN{% include research-citation.html id="seqsnn" %} uses the temporal dynamics of spiking neurons for time-series forecasting. CPG-PE{% include research-citation.html id="cpg-snn" %} borrows a mechanism that produces rhythmic activity in biological circuits and uses the resulting spike patterns to mark sequence positions. Relative position encoding{% include research-citation.html id="relative-position" %} instead tells a spiking Transformer how far apart two events are. Where KoPE uses phase to coordinate units, these methods use timing to distinguish positions. Online pseudo-zeroth-order training{% include research-citation.html id="pseudo-zeroth" %} addresses the cost of learning by updating spiking networks without conventional backpropagation.
 
 ## When should a decision become a habit?
 
-{% include research-diagram.html parallel=true caption="Three perspectives on the cost and flexibility of decisions" steps="Variational Bayes: habits and goals inform decisions|Habi: learn a faster policy|SAGE: check the feasibility of planned actions" %}
+{% include research-illustration.html image="/img/related-work/habit-goal-decisions.jpg" alt="A person considers a familiar everyday action alongside a new goal as brain-inspired patterns connect thought to action." caption="Decision-making balances familiar habits with flexible, goal-directed planning." %}
 
 Our variational Bayes model{% include research-citation.html id="habit-goal-synergy" %} describes a habit as an expectation about what to do in the current context. An explicit goal can revise that expectation, so habits and goals can inform the same decision.
 
