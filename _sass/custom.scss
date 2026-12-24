@@ -73,7 +73,7 @@ body { max-width: 1200px; font-family: "Segoe UI", "Microsoft YaHei", system-ui,
 .research-citation { margin-inline-start: .2em; }
 .related-references { padding-inline-start: 1.5em; }
 .related-references li { margin-block-end: .5rem; overflow-wrap: anywhere; }
-.research-illustration { width: min(88.89%, 32rem); margin: 1rem 0; }
+.research-illustration { width: min(88.89%, 32rem); margin: 1rem auto; }
 .research-illustration img { display: block; width: 100%; height: auto; border-radius: .65rem; }
 .research-illustration figcaption {
   display: flex;
