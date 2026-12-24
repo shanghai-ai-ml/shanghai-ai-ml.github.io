@@ -10,19 +10,26 @@
     tagline: Decoding the Brain
     summary: We build models that interpret neural signals and enable non-invasive brain-computer interaction.
     themes:
-      - Neural foundation models and transfer across EEG tasks
-      - Multimodal decoding of perception and behavior
-      - Neural signal processing and brain-computer interaction
-    work: "NeuroLM bridges language and EEG signals, EEG2Video studies visual decoding, EgoBrain relates neural and visual data to action understanding, and SimSort supports neural signal processing."
+      - EEG foundation models and transfer across tasks and electrode layouts
+      - Multimodal decoding of visual perception and everyday actions
+      - Electrophysiological signal processing and clinical EEG analysis
+    work: >-
+      NeuroLM learns to interpret EEG with a language model, while our work on pretraining and electrode geometry
+      explores how EEG representations can transfer across tasks and recording setups.
+      EgoBrain combines EEG with first-person video to recognize actions, and EEG2Video reconstructs short clips from brain activity recorded during viewing.
+      We also study how to detect and sort spikes in extracellular recordings with SimSort and how to detect neonatal seizures from EEG.
   zh-CN:
     title: 脑机接口
     tagline: 解码大脑
     summary: 研究神经信号的理解与解码，探索无创脑机交互。
     themes:
-      - 神经信号基础模型与脑电跨任务迁移
-      - 感知与行为的多模态解码
-      - 神经信号处理与脑机交互
-    work: NeuroLM 连接语言与脑电信号，EEG2Video 探索视觉解码，EgoBrain 结合神经与视觉数据理解动作，SimSort 支持神经信号处理。
+      - 脑电基础模型与跨任务、跨电极布局迁移
+      - 视觉感知与日常动作的多模态解码
+      - 电生理信号处理与临床脑电分析
+    work: >-
+      NeuroLM 让语言模型学习理解脑电信号，我们也探索如何利用预训练和电极的空间布局，让脑电表征在不同任务和记录条件下迁移。
+      EgoBrain 融合脑电与第一视角视频识别日常动作，EEG2Video 从观看视频时记录的脑电信号重建短视频。
+      此外，SimSort 从细胞外电生理记录中检测并分选神经尖峰；在临床脑电研究中，我们探索新生儿癫痫发作的自动检测。
   legacy_en: /ai_brain
   legacy_zh: /zh/ai-brain/
 - id: brain-inspired-ai
@@ -37,19 +44,27 @@
     tagline: Learning from the Brain
     summary: We draw on neural circuits, dynamics, and cognition to build more efficient learning and decision-making systems.
     themes:
-      - Spiking networks and biologically inspired temporal encoding
-      - Neural circuit motifs, synchronization, and plasticity
-      - Habit formation, goal-directed behavior, and embodied decision-making
-    work: "SeqSNN and CPG-based models study temporal learning in spiking networks. CircuitNet and KoPE explore neural motifs and synchronization. Habi applies insights from habit formation to diffusion planning."
+      - Neural circuits, oscillatory synchronization, and learning plasticity
+      - Spiking networks and biologically inspired sequence encoding
+      - Habit formation, goal-directed behavior, and adaptive diffusion planning
+    work: >-
+      CircuitNet compares neural circuit motifs, and KoPE uses the principle of oscillatory synchronization to improve learning efficiency in vision models.
+      We also study how network architecture affects plasticity in continual learning.
+      CPG-PE draws on biological rhythms to encode sequence position in spiking networks, alongside work on relative positional encoding and time-series forecasting.
+      In decision-making, our variational Bayes model combines habits with goal-directed planning.
+      Habi learns a faster decision policy from a diffusion planner, while SAGE uses learned transition energies to screen for feasible actions.
   zh-CN:
     title: 类脑智能
     tagline: 从大脑学习
     summary: 从神经回路、神经动力学与认知机制汲取灵感，构建更高效的学习与决策系统。
     themes:
-      - 脉冲神经网络与生物启发的时序编码
-      - 神经回路模体、同步机制与可塑性
-      - 习惯形成、目标导向行为与具身决策
-    work: SeqSNN 和基于 CPG 的模型研究脉冲网络的时序学习；CircuitNet 和 KoPE 探索神经回路模体和同步机制；Habi 将习惯形成的启发用于扩散规划。
+      - 神经回路模体、振荡同步与学习可塑性
+      - 脉冲神经网络与生物启发的序列编码
+      - 习惯形成、目标导向行为与自适应扩散规划
+    work: >-
+      CircuitNet 比较不同神经回路模体，KoPE 借鉴振荡同步来提高视觉模型的学习效率；我们也研究网络结构如何影响持续学习的可塑性。
+      CPG-PE 借鉴生物节律，为脉冲网络编码序列位置；我们也探索脉冲网络的相对位置编码和时序预测。
+      在决策方面，我们用变分贝叶斯融合习惯与目标导向规划。Habi 从扩散规划器学习更快的决策策略，SAGE 则利用学习得到的状态转移能量筛选可行动作。
   legacy_en: /ai_brain
   legacy_zh: /zh/ai-brain/
 - id: ai-agents
@@ -64,18 +79,28 @@
     tagline: Building Autonomous Intelligence
     summary: We study how agents learn, reason, use tools, and carry out tasks in real-world environments.
     themes:
-      - Agent learning, reasoning, and evaluation
-      - Memory, long-horizon planning, and tool use
-      - Computer-use agents, multi-agent systems, and domain applications
-    work: "HuggingGPT, TaskBench, and EasyTool study task automation and tool use. WeaveBench evaluates long-horizon computer use, while MedCUA-Bench focuses on clinical workflows. We also study recommendation agents and how agents acquire and use knowledge."
+      - Task planning, tool use, and workflow automation
+      - Memory-guided exploration and agent safety alignment
+      - Automatic generation of multi-agent systems and collaboration
+      - Computer-use evaluation and agents for medical research
+    work: >-
+      HuggingGPT coordinates expert models to complete tasks, TaskBench evaluates automated task planning, and EasyTool helps agents use tools with concise instructions.
+      EMPO² uses past experience to guide exploration, while our safety alignment research studies how agents learn safer behavior.
+      EvoAgent uses evolutionary algorithms to build teams of specialized agents.
+      WeaveBench and MedCUA-Bench evaluate long-horizon computer use and clinical workflows, respectively, while MARLA turns clinical research questions into medical AI experiments.
   zh-CN:
     title: 智能体
     tagline: 构建自主智能
     summary: 研究智能体如何学习、推理、使用工具，并在真实环境中完成任务。
     themes:
-      - 智能体学习、推理与评测
-      - 记忆、长程规划与工具使用
-      - 计算机操作智能体、多智能体系统与垂直领域应用
-    work: HuggingGPT、TaskBench 和 EasyTool 研究任务自动化与工具使用；WeaveBench 评测长程计算机操作，MedCUA-Bench 聚焦临床工作流。我们也研究推荐智能体，以及智能体如何获取和利用知识。
+      - 任务规划、工具调用与工作流自动化
+      - 记忆引导的探索与智能体安全对齐
+      - 多智能体系统的自动生成与协作
+      - 计算机操作评测与医学科研智能体
+    work: >-
+      HuggingGPT 调度专家模型完成任务，TaskBench 评测任务规划能力，EasyTool 通过精简工具说明帮助智能体调用工具。
+      EMPO² 利用以往经验引导探索，安全对齐研究则关注如何让智能体学会更安全地行动。
+      EvoAgent 用进化算法生成分工协作的智能体团队。
+      WeaveBench 和 MedCUA-Bench 分别评测长程计算机操作和临床工作流；MARLA 则将临床研究问题转化为医学 AI 实验。
   legacy_en: /llm_agent
   legacy_zh: /zh/ai-agent/
