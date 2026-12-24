@@ -68,6 +68,8 @@ body { max-width: 1200px; font-family: "Segoe UI", "Microsoft YaHei", system-ui,
 .research-button:hover, .research-button:focus-visible { background: #00487f; color: #fff; }
 .research-button.secondary { background: #fff; color: #005ea8; }
 .research-section { margin: clamp(1.75rem, 4vw, 3rem) 0; }
+.research-detail > .research-section:not(.research-band) { padding-inline: clamp(1rem, 3vw, 2rem); }
+.research-detail > .research-section > ul { padding-inline-start: 1.5em; }
 .research-band { padding: clamp(1rem, 3vw, 2rem); background: #f3f6fa; border-radius: .75rem; }
 .research-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
 .bci { --research-accent: #0078d4; }
