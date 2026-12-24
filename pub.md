@@ -200,7 +200,7 @@ alternate_url: /zh/publications/
                         <br><em>Advanced Science</em>. 2026
                         <br />
                     </li>
-					<li data-areas="ai-agents">
+					<li data-areas="ai-agents bci">
 						<strong>Neural Value Alignment: Human-AI Collaboration Under Goal-Action Ambiguity</strong>
                         <br>Xin Xu, Yansen Wang, Dongqi Han, Dongsheng Li, Sang Wan Lee.
                         <br>IEEE Transactions on Cybernetics <a>(TCYB)</a>. 2026 (Accepted)
@@ -646,7 +646,7 @@ alternate_url: /zh/publications/
                         <br>The Thirty-eighth Conference on Neural Information Processing Systems <a>(NeurIPS)</a>. 2024
                         <br />
                     </li>
-					<li><a href="https://openreview.net/pdf?id=qu5NTwZtxA">
+					<li data-areas="bci"><a href="https://openreview.net/pdf?id=qu5NTwZtxA">
 					Towards Editing Time Series
 					</a>
                         <br>Baoyu Jing, Shuqi Gu, Tianyu Chen, Zhiyu Yang, Dongsheng Li, Jingrui He, Kan Ren.
@@ -682,7 +682,7 @@ alternate_url: /zh/publications/
                         <br />
                     </li>
 	<!-- CIKM 2024 -->
-					<li><a href="https://arxiv.org/abs/2403.12641">
+					<li data-areas="bci"><a href="https://arxiv.org/abs/2403.12641">
 					Automated Contrastive Learning Strategy Search for Time Series 
 					</a>
                         <br>Baoyu Jing, Yansen Wang, Guoxin Sui, Jing Hong, Jingrui He, Yuqing Yang, Dongsheng Li, Kan Ren.
@@ -843,7 +843,7 @@ alternate_url: /zh/publications/
                         <br />
                     </li>
 					<!-- ICLR 2024 -->
-					<li><a href="https://openreview.net/pdf?id=O8ouVV8PjF">
+					<li data-areas="bci"><a href="https://openreview.net/pdf?id=O8ouVV8PjF">
 					CNN Kernels Can Be the Best Shapelets
 					</a>
                         <br>Eric Qu, Yansen Wang, Xufang Luo, Wenqiang He, Kan Ren, Dongsheng Li.
@@ -901,7 +901,7 @@ alternate_url: /zh/publications/
                         <br>The Thirty-seventh Conference on Neural Information Processing Systems <a>(NeurIPS)</a>. 2023
                         <br />
                     </li>
-					<li><a href="https://openreview.net/attachment?id=YJDz4F2AZu&name=pdf">
+					<li data-areas="bci"><a href="https://openreview.net/attachment?id=YJDz4F2AZu&name=pdf">
 					ContiFormer: Continuous-Time Transformer for Irregular Time Series Modeling
 					</a>
                         <br>Yuqi Chen, Kan Ren, Yansen Wang, Yuchen Fang, Weiwei Sun, Dongsheng Li.
@@ -955,7 +955,7 @@ alternate_url: /zh/publications/
                         <br />
                     </li>
 					<!-- SMC 2023 -->
-					<li><a href="https://arxiv.org/pdf/2307.05382.pdf">
+					<li data-areas="bci"><a href="https://arxiv.org/pdf/2307.05382.pdf">
 					Protecting the Future: Neonatal Seizure Detection with Spatial-Temporal Modeling
 					</a>
                         <br>Ziyue Li, Yuchen Fang, You Li, Kan Ren, Yansen Wang, Xufang Luo, Juanyong Duan, Congrui Huang, Dongsheng Li, Lili Qiu.
@@ -1118,7 +1118,7 @@ alternate_url: /zh/publications/
                         <br/>
                     </li>
 					<!-- AAAI 2023 -->
-					<li><a href="https://www.microsoft.com/en-us/research/uploads/prod/2023/02/2023-AAAI-Learning-Decomposed-Spatial-Relations-for-Multi-Variate-Time-Series-Modeling.pdf">
+					<li data-areas="bci"><a href="https://www.microsoft.com/en-us/research/uploads/prod/2023/02/2023-AAAI-Learning-Decomposed-Spatial-Relations-for-Multi-Variate-Time-Series-Modeling.pdf">
 						Learning Decomposed Spatial Relations for Multi-Variate Time-Series Modeling</a>
                         <br>Yuchen Fang, Kan Ren, Caihua Shan, Yifei Shen, You Li, Weinan Zhang, Yong Yu, Dongsheng Li.
                         <br>The 37th AAAI Conference on Artificial Intelligence <a>(AAAI)</a>. 2023

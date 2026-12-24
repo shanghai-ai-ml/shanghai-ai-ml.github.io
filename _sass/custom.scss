@@ -96,7 +96,7 @@ body { max-width: 1200px; font-family: "Segoe UI", "Microsoft YaHei", system-ui,
 .research-highlight + .research-highlight { border-top: 1px solid #d5dfe8; }
 .research-highlight figure { margin: 0; }
 .research-highlight img { margin: 0; width: 100%; max-height: 10rem; object-fit: contain; }
-.project-figure figcaption { margin-top: .35rem; color: #395673; font-size: .85rem; line-height: 1.4; }
+.project-image-credit { margin-top: .75rem; color: #395673; font-size: .85rem; line-height: 1.4; }
 .research-detail .research-hero, .research-project .research-hero { border-top: 4px solid var(--research-accent); }
 .research-project figure { margin: 2rem 0; }
 .research-project figure img { max-height: 28rem; object-fit: contain; }

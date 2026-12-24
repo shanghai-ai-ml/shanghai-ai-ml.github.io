@@ -13,6 +13,13 @@ layout: default
       <a class="research-button" href="{{ project.paper }}">{% if prefix == "" %}Read the Paper{% else %}阅读论文{% endif %}</a>
       {% if project.code %}<a class="research-button secondary" href="{{ project.code }}">{% if prefix == "" %}Code{% else %}代码{% endif %}</a>{% endif %}
     </div>
+    {% assign credit = project.image_credit %}
+    {% if credit %}
+    <p class="project-image-credit">
+      {% if page.lang == "zh-CN" %}图 {{ credit.figure }}，截取自{% else %}Figure {{ credit.figure }}, cropped from{% endif %}
+      <a href="{{ credit.source }}">{{ credit.author }}</a> · <a rel="license" href="{{ credit.license_url }}">{{ credit.license }}</a>
+    </p>
+    {% endif %}
   </header>
   {% include project-image.html project=project lang=page.lang %}
   <a href="{{ prefix }}/{{ area.id }}/">← {{ area[page.lang].title }}</a>

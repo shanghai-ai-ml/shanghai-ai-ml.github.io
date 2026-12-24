@@ -19,11 +19,6 @@
       - 感知与行为的多模态解码
       - 神经信号处理与脑机交互
     work: NeuroLM 连接语言与脑电信号，EEG2Video 探索视觉解码，EgoBrain 结合神经与视觉数据理解动作，SimSort 支持神经信号处理。
-  selected_papers:
-    - title: "EEG2Video: Towards Decoding Dynamic Visual Perception from EEG Signals"
-      url: https://openreview.net/forum?id=RfsfRn9OFd
-    - title: "EgoBrain: Synergizing Minds and Eyes For Human Action Understanding"
-      url: https://openreview.net/forum?id=DGcoJINQ7P
   legacy_en: /ai_brain
   legacy_zh: /zh/ai-brain/
 - id: brain-inspired-ai

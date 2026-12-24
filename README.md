@@ -9,7 +9,7 @@ The [research website](https://ai-ml.cn) covers Brain-Computer Interface, Brain-
   <img src="./img/pictures/d.jpg" alt="Building exterior" width="387">
 </p>
 
-The publication list in `pub.md` is shared by both languages. Add space-separated `data-areas` values to a publication's `<li>` to classify it (untagged entries remain under Other research). Use `data-selected="true"` for featured papers, `data-project` for a local project slug, and `data-code` when an official code URL is available.
+The publication list in `pub.md` is shared by both languages. Add space-separated `data-areas` values to a publication's `<li>` to classify it (untagged entries remain under Other research). Both Brain-Computer Interface pages automatically list every paper tagged `bci`, whether or not it is featured. Use `data-selected="true"` for featured papers, `data-project` for a local project slug, and `data-code` when an official code URL is available.
 
 ## Preview in VS Code on Windows
 
