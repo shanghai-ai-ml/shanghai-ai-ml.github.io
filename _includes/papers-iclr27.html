@@ -1,0 +1,10 @@
+{% assign papers = site.data.publications | where: "year", 2027 | where_exp: "paper", "paper.venue contains '(ICLR)'" %}
+<ul class="selected-publications">
+  {% for paper in papers %}
+    <li>
+      <a href="{{ paper.paper_url | escape }}">{{ paper.title | escape }}</a>
+      <span class="publication-authors">{{ paper.authors | escape }}</span>
+      {{ paper.venue | escape }}. {{ paper.year }}
+    </li>
+  {% endfor %}
+</ul>
