@@ -17,7 +17,8 @@ layout: default
     {% if credit %}
     <p class="project-image-credit">
       {% if page.lang == "zh-CN" %}图 {{ credit.figure }}，截取自{% else %}Figure {{ credit.figure }}, cropped from{% endif %}
-      <a href="{{ credit.source }}">{{ credit.author }}</a> · <a rel="license" href="{{ credit.license_url }}">{{ credit.license }}</a>
+      <a href="{{ credit.source }}">{{ credit.author }}</a>
+      {% if credit.license_url %} · <a rel="license" href="{{ credit.license_url }}">{{ credit.license }}</a>{% endif %}
     </p>
     {% endif %}
   </header>

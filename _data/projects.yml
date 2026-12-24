@@ -59,6 +59,55 @@ kope:
   summary:
     en: Kuramoto Oscillatory Phase Encoding (KoPE) draws on neural synchronization to improve the training, parameter, and data efficiency of vision models.
     zh-CN: 库拉莫托振荡相位编码（KoPE）从神经振荡的同步机制中汲取灵感，提高视觉模型的训练效率、参数效率和数据效率。
+cpg-snn:
+  name: Central Pattern Generators for Spiking Neural Networks
+  paper: https://openreview.net/pdf?id=kQMyiDWbOG
+  venue: NeurIPS 2024 Spotlight
+  image: /img/ai_brain/CPG_PE_figure_1.png
+  image_alt:
+    en: CPG-PE compared with positional encodings for spiking networks, with performance across sequential tasks.
+    zh-CN: CPG-PE 与脉冲网络位置编码方法的比较，以及在多种序列任务上的性能。
+  image_credit:
+    figure: 1
+    author: Lv et al. (2024)
+    source: https://openreview.net/pdf?id=kQMyiDWbOG
+  summary:
+    en: CPG-PE draws on biological rhythm generators to give spiking neural networks an effective, spike-compatible way to encode sequence position.
+    zh-CN: CPG-PE 借鉴生物节律发生器，为脉冲神经网络提供有效且兼容脉冲的序列位置信息编码方法。
+habit-goal-synergy:
+  name: Synergizing Habits and Goals with Variational Bayes
+  paper: https://www.nature.com/articles/s41467-024-48577-7
+  venue: Nature Communications 2024
+  image: /img/ai_brain/NC_figure_1.png
+  image_alt:
+    en: Bayesian behavior framework for learning and combining habitual and goal-directed intentions.
+    zh-CN: 贝叶斯行为框架，展示如何学习和融合习惯性意图与目标导向意图。
+  image_credit:
+    figure: 1
+    author: Han et al. (2024)
+    source: https://www.nature.com/articles/s41467-024-48577-7#Fig1
+    license: CC BY 4.0
+    license_url: https://creativecommons.org/licenses/by/4.0/
+  summary:
+    en: This work uses variational Bayes to combine habitual responses with flexible, goal-directed planning in a single decision-making model.
+    zh-CN: 这项研究用变分贝叶斯将习惯性反应与灵活的目标导向规划融入同一个决策模型。
+sage:
+  name: Adaptive Decision Making (SAGE)
+  paper: https://proceedings.mlr.press/v306/lu26l.html
+  venue: ICML 2026
+  image: /img/ai_brain/SAGE_figure_1.png
+  image_alt:
+    en: SAGE framework for learning a transition energy and using it to select feasible diffusion plans.
+    zh-CN: SAGE 框架，展示如何学习状态转移能量并用它筛选可行的扩散规划方案。
+  image_credit:
+    figure: 1
+    author: Lu et al. (2026)
+    source: https://proceedings.mlr.press/v306/lu26l.html
+    license: CC BY 4.0
+    license_url: https://creativecommons.org/licenses/by/4.0/
+  summary:
+    en: SAGE uses self-supervised transition energies to favor feasible actions from diffusion-generated plans without retraining the planner.
+    zh-CN: SAGE 利用自监督学习的状态转移能量，从扩散模型生成的方案中筛选可行的动作，无需重新训练规划器。
 circuitnet:
   name: CircuitNet
   paper: https://proceedings.mlr.press/v202/wang23k.html

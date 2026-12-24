@@ -44,6 +44,7 @@
         const tags = item.dataset.areas ? item.dataset.areas.split(" ") : ["other"];
         const paper = item.querySelector("a[href]");
         const selected = item.hasAttribute("data-selected");
+        const selectedAreas = item.dataset.selectedAreas ? item.dataset.selectedAreas.split(" ") : [];
         const actions = document.createElement("div");
         actions.className = "publication-actions";
         const labels = tags.filter(tag => tag !== "other").map(tag => areas.get(tag));
@@ -69,7 +70,7 @@
           actions.append(citation);
         }
         item.append(actions);
-        return { item, venue, tags, selected, text: normalize(`${title} ${authors} ${publication}`) };
+        return { item, venue, tags, selected, selectedAreas, text: normalize(`${title} ${authors} ${publication}`) };
       });
       section.lists.push({ element, entries });
     }
@@ -95,16 +96,19 @@
 
   function filter() {
     const words = normalize(controls.query.value).split(" ");
+    const area = controls.area.value;
     let total = 0;
     for (const { heading, year, lists } of sections) {
       let sectionCount = 0;
       for (const { element, entries } of lists) {
         let listCount = 0;
         for (const entry of entries) {
+          const matchesArea = !area || entry.tags.includes(area);
+          const selectedForArea = area ? entry.selectedAreas.includes(area) : entry.selectedAreas.length > 0;
+          const matchesSelection = selectedForArea || (matchesArea && entry.selected);
           const visible = (!controls.year.value || year === controls.year.value)
-            && (!controls.area.value || entry.tags.includes(controls.area.value))
+            && (controls.selected.checked ? matchesSelection : matchesArea)
             && (!controls.venue.value || entry.venue === controls.venue.value)
-            && (!controls.selected.checked || entry.selected)
             && words.every(word => entry.text.includes(word));
           entry.item.hidden = !visible;
           if (visible) listCount++;

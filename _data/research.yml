@@ -28,6 +28,10 @@
 - id: brain-inspired-ai
   image: /img/ai_brain/CircuitNet_overview.png
   featured_project: kope
+  additional_featured_projects:
+    - cpg-snn
+    - habit-goal-synergy
+    - sage
   en:
     title: Brain-Inspired AI
     tagline: Learning from the Brain
@@ -46,11 +50,6 @@
       - 神经回路模体、同步机制与可塑性
       - 习惯形成、目标导向行为与具身决策
     work: SeqSNN 和基于 CPG 的模型研究脉冲网络的时序学习；CircuitNet 和 KoPE 探索神经回路模体和同步机制；Habi 将习惯形成的启发用于扩散规划。
-  selected_papers:
-    - title: "CircuitNet: A Generic Neural Network to Realize Universal Circuit Motif Modeling"
-      url: https://proceedings.mlr.press/v202/wang23k.html
-    - title: Habitizing Diffusion Planning for Efficient and Effective Decision Making
-      url: https://arxiv.org/abs/2502.06401
   legacy_en: /ai_brain
   legacy_zh: /zh/ai-brain/
 - id: ai-agents

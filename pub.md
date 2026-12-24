@@ -25,7 +25,7 @@ alternate_url: /zh/publications/
                         <br>The Fifteenth International Conference on Learning Representations <a>(ICLR)</a>. 2027
                         <br />
                     </li>
-                    <li><a href="https://openreview.net/pdf?id=EAhhvhCKgs">
+                    <li data-selected-areas="brain-inspired-ai"><a href="https://openreview.net/pdf?id=EAhhvhCKgs">
                         Safe at One Loop, Risky at Another: Aligning Safety Across Recurrent Depths in Looped Language Models
                     </a>
                         <br>Yi Wang, Xiuyuan Qi, Dongqi Han, Dongsheng Li, Wenjie Wang.
@@ -89,7 +89,7 @@ alternate_url: /zh/publications/
                         <br />
                     </li>
 					<!-- ICML 2026 -->
-					<li data-areas="ai-agents"><a href="https://openreview.net/forum?id=tLW4Tc7Zn9">
+					<li data-areas="ai-agents" data-selected-areas="brain-inspired-ai" data-project="sage"><a href="https://openreview.net/forum?id=tLW4Tc7Zn9">
 						Improving Diffusion Planners by Self-Supervised Action Gating with Energies
 					</a>
                         <br>Yuan Lu, Dongqi Han, Yansen Wang, Dongsheng Li.
@@ -103,14 +103,14 @@ alternate_url: /zh/publications/
                         <br>The Forty-third International Conference on Machine Learning <a>(ICML)</a>. 2026
                         <br />
                     </li>
-					<li data-areas="brain-inspired-ai"><a href="https://openreview.net/forum?id=pAhGjPOlwy">
+					<li data-areas="brain-inspired-ai" data-selected-areas="brain-inspired-ai"><a href="https://openreview.net/forum?id=pAhGjPOlwy">
 						Mitigating Plasticity Loss through Architectural Design in Continual Learning
 					</a>
                         <br>Niklas Koeppe, Luiz Felipe Vecchietti, Dongqi Han, Dongsheng Li, Sang Wan Lee.
                         <br>The Forty-third International Conference on Machine Learning <a>(ICML)</a>. 2026
                         <br />
                     </li>
-					<li data-areas="brain-inspired-ai"><a href="https://openreview.net/forum?id=fPX6A4us61">
+					<li data-areas="brain-inspired-ai" data-selected-areas="brain-inspired-ai"><a href="https://openreview.net/forum?id=fPX6A4us61">
 						Stabilized Supralinear Networks Learn to Switch Coding Strategies Balancing Cost and Performance
 					</a>
                         <br>Haoyu Albert Wang, Wei P. Dai, Jialun Ma, Jiawei Zhang, Jinqi Liu, Mingchen Jiang, Mingqing Xiao, Yansen Wang, Dongqi Han, Dongsheng Li, Yuguo Yu.
@@ -200,7 +200,7 @@ alternate_url: /zh/publications/
                         <br><em>Advanced Science</em>. 2026
                         <br />
                     </li>
-					<li data-areas="ai-agents bci">
+					<li data-areas="ai-agents bci" data-selected-areas="brain-inspired-ai">
 						<strong>Neural Value Alignment: Human-AI Collaboration Under Goal-Action Ambiguity</strong>
                         <br>Xin Xu, Yansen Wang, Dongqi Han, Dongsheng Li, Sang Wan Lee.
                         <br>IEEE Transactions on Cybernetics <a>(TCYB)</a>. 2026 (Accepted)
@@ -277,14 +277,14 @@ alternate_url: /zh/publications/
                         <br>The Fourteenth International Conference on Learning Representations <a>(ICLR)</a>. 2026
                         <br />
                     </li>
-                    <li data-areas="brain-inspired-ai"><a href="https://openreview.net/pdf?id=6ZietpbPoB">
+                    <li data-areas="brain-inspired-ai" data-selected-areas="brain-inspired-ai"><a href="https://openreview.net/pdf?id=6ZietpbPoB">
 						Online Pseudo-Zeroth-Order Training of Neuromorphic Spiking Neural Networks
 					</a>
                         <br>Mingqing Xiao, Qingyan Meng, Zongpeng Zhang, Di He, Dongsheng Li, Zhouchen Lin.
                         <br>The Fourteenth International Conference on Learning Representations <a>(ICLR)</a>. 2026
                         <br />
                     </li>
-                    <li data-areas="bci" data-selected="true"><a href="https://openreview.net/pdf?id=DGcoJINQ7P">
+                    <li data-areas="bci" data-selected="true" data-selected-areas="brain-inspired-ai"><a href="https://openreview.net/pdf?id=DGcoJINQ7P">
 						EgoBrain: Synergizing Minds and Eyes For Human Action Understanding
 					</a>
                         <br>Nie Lin, Yansen Wang, Dongqi Han, Weibang Jiang, Jingyuan Li, Ryosuke Furuta, Yoichi Sato, Dongsheng Li.
@@ -305,7 +305,7 @@ alternate_url: /zh/publications/
                         <br>The Fourteenth International Conference on Learning Representations <a>(ICLR)</a>. 2026
                         <br />
                     </li>
-                    <li data-areas="ai-agents"><a href="https://openreview.net/pdf?id=FOnAdLo0tM">
+                    <li data-areas="ai-agents" data-selected-areas="brain-inspired-ai"><a href="https://openreview.net/pdf?id=FOnAdLo0tM">
 						Do Not Let Low-Probability Tokens Over-Dominate in RL for LLMs
 					</a>
                         <br>Zhihe Yang, Xufang Luo, Zilong Wang, Dongqi Han, Zhiyuan He, Dongsheng Li, Yunjian Xu.
@@ -454,7 +454,7 @@ alternate_url: /zh/publications/
                         <br>The Thirty-ninth Conference on Neural Information Processing Systems <a>(NeurIPS)</a>. 2025
                         <br />
 </li>
-<li data-areas="bci"><a href="https://openreview.net/pdf?id=IwjkwtkPGb">
+<li data-areas="bci" data-selected-areas="brain-inspired-ai"><a href="https://openreview.net/pdf?id=IwjkwtkPGb">
 					SimSort: A Data-Driven Framework for Spike Sorting by Large-Scale Electrophysiology Simulation
 					</a>
                         <br>Yimu Zhang, Dongqi Han, Yansen Wang, Zhenning Lv, Yu Gu, Dongsheng Li.
@@ -514,7 +514,7 @@ alternate_url: /zh/publications/
                         <br />
                     </li>
 <!-- CVPR 2025 -->
-					<li><a href="https://openreview.net/pdf?id=Xk4ruacBjo">
+					<li data-selected-areas="brain-inspired-ai"><a href="https://openreview.net/pdf?id=Xk4ruacBjo">
 					Mitigating Hallucinations in Large Vision-Language Models via DPO: On-Policy Data Hold the Key
 					</a>
                         <br>Zhihe Yang, Xufang Luo, Dongqi Han, Yunjian Xu, Dongsheng Li.
@@ -582,7 +582,7 @@ alternate_url: /zh/publications/
                         <br>The Thirteenth International Conference on Learning Representations <a>(ICLR)</a>. 2025
                         <br />
                     </li>
-					<li data-areas="ai-agents"><a href="https://openreview.net/pdf?id=7BQkXXM8Fy">
+					<li data-areas="ai-agents" data-selected-areas="brain-inspired-ai"><a href="https://openreview.net/pdf?id=7BQkXXM8Fy">
 					What Makes a Good Diffusion Planner for Decision Making?
 					</a>
                         <br>Haofei Lu, Dongqi Han, Yifei Shen, Dongsheng Li.
@@ -611,14 +611,14 @@ alternate_url: /zh/publications/
     
 <ul style="padding-left:10px">
 <!-- npj parkinson's disease -->
-	<li><a href="https://www.nature.com/articles/s41531-024-00832-w.pdf">
+	<li data-selected-areas="brain-inspired-ai"><a href="https://www.nature.com/articles/s41531-024-00832-w.pdf">
 					Personalized progression modelling and prediction in Parkinson’s disease with a novel multi-modal graph approach</a>
                         <br>Jie Lian, Xufang Luo, Caihua Shan, Dongqi Han, Chencheng Zhang, Varut Vardhanabhuti, Dongsheng Li, Lili Qiu.
                         <br>npj Parkinson's Disease<a></a>. 2024
                         <br/>
 	</li>
 	<!-- NeurIPS 2024 -->
-					<li><a href="https://openreview.net/pdf?id=Eu80DGuOcs">
+					<li data-selected-areas="brain-inspired-ai"><a href="https://openreview.net/pdf?id=Eu80DGuOcs">
 					Understanding and Improving Training-free Loss-based Diffusion Guidance
 					</a>
                         <br>Yifei Shen, XINYANG JIANG, Yifan Yang, Yezhen Wang, Dongqi Han, Dongsheng Li.
@@ -632,7 +632,7 @@ alternate_url: /zh/publications/
                         <br>The Thirty-eighth Conference on Neural Information Processing Systems <a>(NeurIPS)</a>. 2024
                         <br />
                     </li>
-					<li data-areas="brain-inspired-ai"><a href="https://openreview.net/pdf?id=kQMyiDWbOG">
+					<li data-areas="brain-inspired-ai" data-selected-areas="brain-inspired-ai" data-project="cpg-snn"><a href="https://openreview.net/pdf?id=kQMyiDWbOG">
 					Advancing Spiking Neural Networks for Sequential Modeling through Central Pattern Generators
 					</a>
                         <br>Changze Lv, Dongqi Han, Yansen Wang, Xiaoqing Zheng, Xuanjing Huang, Dongsheng Li.
@@ -742,7 +742,7 @@ alternate_url: /zh/publications/
                         <br />
                     </li>
 					<!-- Nature Comm 2024 -->
-					<li data-areas="brain-inspired-ai" data-selected="true"><a href="https://www.nature.com/articles/s41467-024-48577-7">
+					<li data-areas="brain-inspired-ai" data-selected="true" data-project="habit-goal-synergy"><a href="https://www.nature.com/articles/s41467-024-48577-7">
 					Synergizing habits and goals with variational Bayes 
 					</a>
                         <br>Dongqi Han, Kenji Doya, Dongsheng Li, Jun Tani.
@@ -781,7 +781,7 @@ alternate_url: /zh/publications/
                         <br />
                     </li>
 					<!-- ICML 2024 -->
-					<li data-areas="brain-inspired-ai"><a href="https://arxiv.org/abs/2402.01533">
+					<li data-areas="brain-inspired-ai" data-selected-areas="brain-inspired-ai"><a href="https://arxiv.org/abs/2402.01533">
 					Efficient and Effective Time-Series Forecasting with Spiking Neural Networks 
 					</a>
                         <br>Changze Lv, Yansen Wang, Dongqi Han, Xiaoqing Zheng, Xuanjing Huang, Dongsheng Li.
@@ -827,7 +827,7 @@ alternate_url: /zh/publications/
                         <br />
                     </li>
 					<!-- ICLR 2024 -->
-					<li><a href="https://openreview.net/pdf?id=Z8UfDs4J46">
+					<li data-selected-areas="brain-inspired-ai"><a href="https://openreview.net/pdf?id=Z8UfDs4J46">
 					Addressing Signal Delay in Deep Reinforcement Learning
 					</a>
                         <br>Wei Wang, Dongqi Han, Xufang Luo, Dongsheng Li.
@@ -939,7 +939,7 @@ alternate_url: /zh/publications/
                         <br />
                     </li>
 					<!-- ML4H 2023 -->
-					<li><a href="https://arxiv.org/pdf/2311.14304.pdf">
+					<li data-selected-areas="brain-inspired-ai"><a href="https://arxiv.org/pdf/2311.14304.pdf">
 					AdaMedGraph: Adaboosting Graph Neural Networks for Personalized Medicine
 					</a>
                         <br>Jie Lian, Xufang Luo, Caihua Shan, Dongqi Han, Varut Vardhanabhuti, Dongsheng Li.
@@ -1226,7 +1226,7 @@ alternate_url: /zh/publications/
                         <br />
                     </li>
 					<!-- ICLR 2022 -->
-					<li><a href="http://recmind.cn/papers/vlog_iclr22.pdf">
+					<li data-selected-areas="brain-inspired-ai"><a href="http://recmind.cn/papers/vlog_iclr22.pdf">
 					Variational oracle guiding for reinforcement learning</a>
                         <br>Dongqi Han, Tadashi Kozuno, Xufang Luo, Zhao-Yun Chen, Kenji Doya, Yuqing Yang, Dongsheng Li.
                         <br>The Tenth International Conference on Learning Representations <a>(ICLR)</a>. 2022
