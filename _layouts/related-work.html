@@ -15,6 +15,16 @@ layout: default
   </header>
   <div class="research-section">
     {{ content }}
+    <section class="research-section">
+      <h2>{% if prefix == "" %}References{% else %}参考论文{% endif %}</h2>
+      <ol class="related-references">
+        {% for id in page.papers %}
+          {% assign paper = site.data.related_papers[id] %}
+          {% assign url = paper[3] | default: site.data.projects[id].paper %}
+          <li id="ref-{{ id }}">{{ paper[0] | escape }} <a href="{{ url | escape }}">{{ paper[1] | escape }}</a>. {{ paper[2] | escape }}.</li>
+        {% endfor %}
+      </ol>
+    </section>
     <footer class="research-actions">
       <a href="{{ prefix }}/{{ area.id }}/">{% if prefix == "" %}Back to {{ area.en.title }}{% else %}返回{{ area[page.lang].title }}{% endif %}</a>
       <a href="{{ archive }}">{% if prefix == "" %}Original overview and references{% else %}原始综述与参考文献{% endif %} →</a>

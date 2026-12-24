@@ -70,6 +70,31 @@ body { max-width: 1200px; font-family: "Segoe UI", "Microsoft YaHei", system-ui,
 .research-section { margin: clamp(1.75rem, 4vw, 3rem) 0; }
 .research-detail > .research-section:not(.research-band) { padding-inline: clamp(1rem, 3vw, 2rem); }
 .research-detail > .research-section > ul { padding-inline-start: 1.5em; }
+.research-citation { margin-inline-start: .2em; }
+.related-references { padding-inline-start: 1.5em; }
+.related-references li { margin-block-end: .5rem; overflow-wrap: anywhere; }
+.research-diagram { margin: 1rem 0; padding: 1rem; background: #f3f6fa; border-radius: .65rem; }
+.research-diagram figcaption { margin-bottom: .75rem; font-weight: 600; text-align: start; }
+.research-diagram ol { display: flex; margin: 0; padding: 0; list-style: none; }
+.research-diagram li { display: flex; flex: 1; align-items: center; gap: .5rem; min-width: 0; }
+.research-diagram li + li { margin-inline-start: .5rem; }
+.research-diagram-parallel li { align-items: stretch; }
+.research-diagram li div {
+  flex: 1;
+  padding: .5rem;
+  border: 1px solid #d5dfe8;
+  border-top: 3px solid var(--research-accent);
+  border-radius: .35rem;
+  background: #fff;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 680px) {
+  .research-diagram ol, .research-diagram li { flex-direction: column; align-items: stretch; }
+  .research-diagram li + li { margin-inline-start: 0; }
+  .research-diagram-parallel li + li { margin-block-start: .5rem; }
+  .research-diagram li span { text-align: center; transform: rotate(90deg); }
+}
 .research-band { padding: clamp(1rem, 3vw, 2rem); background: #f3f6fa; border-radius: .75rem; }
 .research-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
 .bci { --research-accent: #0078d4; }

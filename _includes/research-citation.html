@@ -1,0 +1,7 @@
+{%- for id in page.papers -%}
+  {%- if id == include.id -%}
+    {%- assign paper = site.data.related_papers[id] -%}
+    <sup class="research-citation"><a href="#ref-{{ id }}" title="{{ paper[0] | escape }} · {{ paper[2] | escape }}">[{{ forloop.index }}]</a></sup>
+    {%- break -%}
+  {%- endif -%}
+{%- endfor -%}

@@ -1,5 +1,6 @@
 ---
 layout: related-work
+papers: [hugginggpt, easytool, graph-planning, taskbench, secom, empo2, hfd-tree, evoagent, multi-order, timi, weavebench, medcua, evalagent, marla]
 area: ai-agents
 lang: zh-CN
 permalink: /zh/ai-agents/related-work/
@@ -10,24 +11,32 @@ intro: 临床医生提出一个研究问题时，未必能同时指定数据集�
 
 ## 怎样把一句请求变成可执行的计划？
 
-[HuggingGPT]({{ site.data.projects.hugginggpt.paper }}) 将规划与执行分开：语言模型拆解请求，阅读模型说明并选择合适的专家模型，再汇总各模型的输出。这种分工让我们能区分两类错误：智能体可能误解了工具的用法，也可能选对了工具却弄错了调用顺序。
+{% include research-diagram.html caption="从用户请求到执行结果" steps="拆解用户请求|梳理任务依赖|选择并调用工具|检查输出结果" %}
 
-针对前者，[EasyTool](https://openreview.net/forum?id=B9pxstB1tB) 将冗长的工具文档提炼为简明的操作说明。针对后者，[基于图学习的规划方法](https://openreview.net/forum?id=bmoS6Ggw4j)将子任务及其依赖关系表示成图，交给图神经网络分析。[TaskBench](https://openreview.net/forum?id=bAxUA5r3Ss) 则分别评测任务拆解、工具选择和参数预测，帮助定位计划究竟在哪一步出了问题。
+HuggingGPT{% include research-citation.html id="hugginggpt" %} 将规划与执行分开：语言模型拆解请求，阅读模型说明并选择合适的专家模型，再汇总各模型的输出。这种分工让我们能区分两类错误：智能体可能误解了工具的用法，也可能选对了工具却弄错了调用顺序。
+
+针对前者，EasyTool{% include research-citation.html id="easytool" %} 将冗长的工具文档提炼为简明的操作说明。针对后者，基于图学习的规划方法{% include research-citation.html id="graph-planning" %}将子任务及其依赖关系表示成图，交给图神经网络分析。TaskBench{% include research-citation.html id="taskbench" %} 则分别评测任务拆解、工具选择和参数预测，帮助定位计划在哪一步出了问题。
 
 ## 一次尝试能为下一次留下什么？
 
-计划失败后，智能体首先要能找回相关经验。[SeCom](https://openreview.net/forum?id=xKDZAW0He3) 按话题切分长对话，再压缩每个片段，减少检索时无关信息的干扰。[EMPO²]({{ site.data.projects.empo2.paper }}) 进一步追问：如果下一次无法调用记忆，经验还能发挥作用吗？它先用以往尝试中总结的提示引导探索，再结合同策略与异策略更新，让智能体在保留和移除提示两种条件下都能从这些尝试中学习。
+{% include research-diagram.html parallel=true caption="从交互中学习的三种方式" steps="SeCom：检索相关记忆|EMPO²：借助经验探索|HFDTree：追溯风险源自哪些动作" %}
 
-有些动作单独看并无问题，风险却会在几步之后显现。[HFDTree](https://openreview.net/forum?id=q4e7geBr2y) 从相同的交互历史出发，比较不同选择带来的后续结果，结合此前的上下文，判断哪些步骤导致了不安全的结果。
+计划失败后，智能体首先要能找回相关经验。SeCom{% include research-citation.html id="secom" %} 按话题切分长对话，再压缩片段，减少检索时的干扰。EMPO²{% include research-citation.html id="empo2" %} 进一步追问：如果下一次无法调用记忆，经验还能发挥作用吗？它先用以往尝试中总结的提示引导探索，再结合同策略与异策略更新，让智能体在保留和移除提示两种条件下都能从这些尝试中学习。
+
+有些动作单独看并无问题，风险却会在几步之后显现。HFDTree{% include research-citation.html id="hfd-tree" %} 从相同的交互历史出发，比较不同选择带来的后续结果，结合此前的上下文，判断哪些步骤导致了不安全的结果。
 
 ## 谁来完成每一步，成员之间怎样协调？
 
-规划解决“做什么”，[EvoAgent]({{ site.data.projects.evoagent.paper }}) 则研究“谁来做”。它从单个智能体出发，通过交叉、变异和选择生成各有所长的团队，减少了逐一手工设计角色的需要。
+{% include research-diagram.html parallel=true caption="智能体的分工与协作" steps="EvoAgent：生成不同专业角色|多订单执行：交换动作意图|TiMi：分离策略分析和实时执行" %}
 
-金融场景展示了两种不同的协作方式。在[多订单执行](https://arxiv.org/abs/2307.03119)中，负责不同订单的智能体先交换各自打算采取的动作，经过多轮协调再执行。[Trade in Minutes!](https://openreview.net/forum?id=ROEwZAxqyS) 则按时间尺度分工：多个专业智能体离线分析和优化策略，把对时延敏感的执行环节交给轻量程序。
+规划解决“做什么”，EvoAgent{% include research-citation.html id="evoagent" %} 则研究“谁来做”。它从单个智能体出发，通过交叉、变异和选择生成各有所长的团队，减少了逐一手工设计角色的需要。
+
+金融场景展示了两种不同的协作方式。在多订单执行{% include research-citation.html id="multi-order" %}中，负责不同订单的智能体先交换各自打算采取的动作，经过多轮协调再执行。Trade in Minutes!{% include research-citation.html id="timi" %} 则按时间尺度分工：多个专业智能体离线分析和优化策略，把对时延敏感的执行环节交给轻量程序。
 
 ## 怎样检验整个工作流程？
 
-即使计划合理，智能体也可能在操作陌生界面时失败。[WeaveBench](https://arxiv.org/abs/2606.09426) 考察它能否在图形界面、终端和其他工具之间切换，完成长程任务。[MedCUA-Bench](https://openreview.net/forum?id=gC1m98w7cq) 则限制可用信息，要求智能体仅凭屏幕截图完成临床工作流。[EvalAgent](https://dl.acm.org/doi/10.1145/3746252.3761127) 让智能体从被评测者变为评测者，通过模拟具有持续阅读兴趣的用户，评估新闻推荐系统。
+{% include research-diagram.html parallel=true caption="评测的对象与反馈方式" steps="WeaveBench 和 MedCUA-Bench：评测任务执行|EvalAgent：模拟读者来评估推荐|MARLA：依据实验结果调整计划" %}
 
-回到开头的临床研究问题，[MARLA]({{ site.data.projects.marla.paper }}) 将研究目标拆成可以逐项验证的实验，协调代码智能体实现方案，并在实验结果暴露问题时调整计划。评测由此贯穿整个研究过程：每次实验的结果都会影响团队下一步的选择。
+即使计划合理，智能体也可能在操作陌生界面时失败。WeaveBench{% include research-citation.html id="weavebench" %} 考察它能否在图形界面、终端和其他工具之间切换，完成长程任务。MedCUA-Bench{% include research-citation.html id="medcua" %} 则限制可用信息，要求智能体仅凭屏幕截图完成临床工作流。EvalAgent{% include research-citation.html id="evalagent" %} 让智能体从被评测者变为评测者，通过模拟具有持续阅读兴趣的用户，评估新闻推荐系统。
+
+回到开头的临床研究问题，MARLA{% include research-citation.html id="marla" %} 将研究目标拆成可以逐项验证的实验，协调代码智能体实现方案，并在实验结果暴露问题时调整计划。评测由此贯穿整个研究过程：每次实验的结果都会影响团队下一步的选择。

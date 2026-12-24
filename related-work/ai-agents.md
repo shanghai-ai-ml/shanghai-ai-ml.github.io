@@ -1,5 +1,6 @@
 ---
 layout: related-work
+papers: [hugginggpt, easytool, graph-planning, taskbench, secom, empo2, hfd-tree, evoagent, multi-order, timi, weavebench, medcua, evalagent, marla]
 area: ai-agents
 lang: en
 permalink: /ai-agents/related-work/
@@ -10,24 +11,32 @@ intro: A clinician can describe a research question without specifying a dataset
 
 ## Turning a request into an executable plan
 
-[HuggingGPT]({{ site.data.projects.hugginggpt.paper }}) separates planning from execution. A language model breaks down a request and selects expert models by reading their descriptions. It then combines their outputs into a response. This design exposes two distinct sources of error: an agent can misunderstand a tool, or it can use the right tools in the wrong order.
+{% include research-diagram.html caption="From request to execution" steps="Decompose the user request|Map task dependencies|Select and invoke tools|Check the output" %}
 
-[EasyTool](https://openreview.net/forum?id=B9pxstB1tB) addresses the first problem by distilling verbose documentation into concise instructions. Our [graph-based planning research](https://openreview.net/forum?id=bmoS6Ggw4j) addresses the second by representing subtasks and dependencies as a graph that a graph neural network can analyze. [TaskBench](https://openreview.net/forum?id=bAxUA5r3Ss) evaluates task decomposition, tool selection, and parameter prediction separately, helping identify where a plan went wrong.
+HuggingGPT{% include research-citation.html id="hugginggpt" %} separates planning from execution. A language model breaks down a request and selects expert models by reading their descriptions. It then combines their outputs into a response. An agent can misunderstand a tool, or it can use the right tools in the wrong order.
+
+EasyTool{% include research-citation.html id="easytool" %} addresses the first problem by distilling verbose documentation into concise instructions. Our graph-based planning research{% include research-citation.html id="graph-planning" %} addresses the second by representing subtasks and dependencies as a graph that a graph neural network can analyze. TaskBench{% include research-citation.html id="taskbench" %} evaluates task decomposition, tool selection, and parameter prediction separately, helping identify where a plan went wrong.
 
 ## Learning from attempts, including unsafe ones
 
-When a plan fails, the next attempt depends on what the agent remembers. [SeCom](https://openreview.net/forum?id=xKDZAW0He3) groups conversations into coherent topics and compresses each segment to reduce noise during retrieval. [EMPO²]({{ site.data.projects.empo2.paper }}) asks how useful experience can survive even when retrieval is unavailable. It uses tips from earlier attempts to explore new actions, then combines on-policy and off-policy updates to learn from those attempts with and without the tips.
+{% include research-diagram.html parallel=true caption="Three ways to learn from interactions" steps="SeCom: retrieve relevant memories|EMPO²: use experience to explore|HFDTree: trace unsafe outcomes to earlier actions" %}
 
-An action that looks harmless in isolation can lead to trouble several steps later. [HFDTree](https://openreview.net/forum?id=q4e7geBr2y) compares alternative continuations from a shared interaction history. It combines evidence from past turns with downstream consequences to identify which choices contributed to unsafe outcomes.
+When a plan fails, the next attempt depends on what the agent remembers. SeCom{% include research-citation.html id="secom" %} groups conversations into coherent topics and compresses each segment to reduce noise during retrieval. EMPO²{% include research-citation.html id="empo2" %} asks how useful experience can survive even when retrieval is unavailable. It uses tips from earlier attempts to explore new actions, then combines on-policy and off-policy updates to learn from those attempts with and without the tips.
+
+An action that looks harmless in isolation can lead to trouble several steps later. HFDTree{% include research-citation.html id="hfd-tree" %} compares alternative continuations from a shared interaction history. It combines evidence from past turns with downstream consequences to identify which choices contributed to unsafe outcomes.
 
 ## Choosing teammates and coordinating their decisions
 
-Planning identifies what needs doing. [EvoAgent]({{ site.data.projects.evoagent.paper }}) asks who should do it. Starting with one agent, it uses crossover, mutation, and selection to generate a team with distinct specialties instead of requiring a designer to specify every role.
+{% include research-diagram.html parallel=true caption="How agents divide and coordinate work" steps="EvoAgent: generate specialist roles|Multi-order execution: exchange intended actions|TiMi: separate strategic analysis and execution" %}
 
-In finance, different tasks call for different kinds of coordination. In [multi-order execution](https://arxiv.org/abs/2307.03119), agents share and revise intended actions before committing to an order. [Trade in Minutes!](https://openreview.net/forum?id=ROEwZAxqyS) separates the work by time scale: specialists analyze and refine strategies offline, leaving time-sensitive execution to lightweight programs.
+Planning identifies what needs doing. EvoAgent{% include research-citation.html id="evoagent" %} asks who should do it. Starting with one agent, it uses crossover, mutation, and selection to generate a team with distinct specialties instead of requiring a designer to specify every role.
+
+In finance, different tasks call for different kinds of coordination. In multi-order execution{% include research-citation.html id="multi-order" %}, agents share and revise intended actions before committing to an order. Trade in Minutes!{% include research-citation.html id="timi" %} separates the work by time scale: specialists analyze and refine strategies offline, leaving time-sensitive execution to lightweight programs.
 
 ## Checking the whole workflow
 
-Even a well-formed plan can fail when an agent encounters an unfamiliar interface. [WeaveBench](https://arxiv.org/abs/2606.09426) tests long tasks that span graphical interfaces, terminals, and other tools. [MedCUA-Bench](https://openreview.net/forum?id=gC1m98w7cq) isolates a different constraint: agents must navigate clinical workflows using screenshots alone. [EvalAgent](https://dl.acm.org/doi/10.1145/3746252.3761127) reverses the role of the agent, using simulated readers with persistent interests to evaluate news recommenders.
+{% include research-diagram.html parallel=true caption="What evaluation measures and how it feeds back" steps="WeaveBench and MedCUA-Bench: test execution|EvalAgent: simulate readers to evaluate recommendations|MARLA: use experiment results to revise plans" %}
 
-[MARLA]({{ site.data.projects.marla.paper }}) brings us back to the clinician’s question. It translates a research goal into smaller experiments with explicit checks, delegates implementation to code agents, and revises the plan when results reveal a problem. Here, evaluation happens during the work: each result informs what the team should try next.
+Even a well-formed plan can fail when an agent encounters an unfamiliar interface. WeaveBench{% include research-citation.html id="weavebench" %} tests long tasks that span graphical interfaces, terminals, and other tools. MedCUA-Bench{% include research-citation.html id="medcua" %} isolates a different constraint: agents must navigate clinical workflows using screenshots alone. EvalAgent{% include research-citation.html id="evalagent" %} reverses the role of the agent, using simulated readers with persistent interests to evaluate news recommenders.
+
+MARLA{% include research-citation.html id="marla" %} brings us back to the clinician’s question. It translates a research goal into smaller experiments with explicit checks, delegates implementation to code agents, and revises the plan when results reveal a problem. Here, evaluation happens during the work: each result informs what the team should try next.
