@@ -4,9 +4,9 @@ layout: default
 {% assign area = site.data.research | where: "id", page.area | first %}
 {% assign copy = area[page.lang] %}
 {% if page.lang == "zh-CN" %}
-  {% assign prefix = "/zh" %}{% assign pub_url = "/zh/publications/" %}{% assign legacy_url = area.legacy_zh %}
+  {% assign prefix = "/zh" %}{% assign pub_url = "/zh/publications/" %}
 {% else %}
-  {% assign prefix = "" %}{% assign pub_url = "/pub" %}{% assign legacy_url = area.legacy_en %}
+  {% assign prefix = "" %}{% assign pub_url = "/pub" %}
 {% endif %}
 <article class="research-detail {{ area.id }}">
   <header class="research-hero">
@@ -18,7 +18,7 @@ layout: default
     <h2>{% if prefix == "" %}Research Themes{% else %}研究主题{% endif %}</h2>
     <ul>{% for theme in copy.themes %}<li>{{ theme }}</li>{% endfor %}</ul>
     <p>{{ copy.work }}</p>
-    <a href="{{ legacy_url }}">{% if prefix == "" %}Explore earlier and related work{% else %}往期及相关研究{% endif %} →</a>
+    <a href="{{ page.url }}related-work/">{% if prefix == "" %}Explore earlier and related work{% else %}往期及相关研究{% endif %} →</a>
   </section>
   <section class="research-section research-band">
     <h2>{% if prefix == "" %}Featured Project{% if area.additional_featured_projects %}s{% endif %}{% else %}代表项目{% endif %}</h2>

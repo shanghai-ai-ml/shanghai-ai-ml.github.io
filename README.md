@@ -13,6 +13,8 @@ The publication list in `pub.md` is shared by both languages. Add space-separate
 
 The Brain-Inspired AI and AI Agents pages use the same selected-paper filter as the publication browser. Use space-separated `data-selected-areas` values to feature papers in an area without changing their topic classification or featuring them in other areas. The Brain-Inspired AI selection includes the SNN papers and all papers coauthored by Dongqi Han. Use `data-selected-areas="ai-agents"` for work on agent learning, planning, tools, evaluation, and applications.
 
+The “Explore earlier and related work” links open paired Markdown pages in `related-work/` and `zh/related-work/` at each research area's `related-work/` subpath. Their shared layout links back to the research area and uses `legacy_en` and `legacy_zh` for the original overviews.
+
 ## Preview in VS Code on Windows
 
 1. Install [Ruby+Devkit 3.3 (x64)](https://rubyinstaller.org/downloads/) once. Add Ruby to PATH, finish the MSYS2 setup with `ridk install`, and restart VS Code.

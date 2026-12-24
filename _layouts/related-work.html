@@ -1,0 +1,23 @@
+---
+layout: default
+---
+{% assign area = site.data.research | where: "id", page.area | first %}
+{% if page.lang == "zh-CN" %}
+  {% assign prefix = "/zh" %}{% assign archive = area.legacy_zh %}
+{% else %}
+  {% assign prefix = "" %}{% assign archive = area.legacy_en %}
+{% endif %}
+<article class="research-detail {{ area.id }}">
+  <header class="research-hero">
+    <a class="research-eyebrow" href="{{ prefix }}/{{ area.id }}/">← {{ area[page.lang].title }}</a>
+    <h1>{{ page.title }}</h1>
+    <p>{{ page.intro }}</p>
+  </header>
+  <div class="research-section">
+    {{ content }}
+    <footer class="research-actions">
+      <a href="{{ prefix }}/{{ area.id }}/">{% if prefix == "" %}Back to {{ area.en.title }}{% else %}返回{{ area[page.lang].title }}{% endif %}</a>
+      <a href="{{ archive }}">{% if prefix == "" %}Original overview and references{% else %}原始综述与参考文献{% endif %} →</a>
+    </footer>
+  </div>
+</article>
