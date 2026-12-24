@@ -11,7 +11,7 @@ intro: 临床医生提出一个研究问题时，未必能同时指定数据集�
 
 ## 怎样把一句请求变成可执行的计划？
 
-{% include research-illustration.html image="/img/related-work/agent-planning-tools.svg" alt="对话气泡连接到任务依赖图，再分支连接搜索、代码和数据分析工具。" caption="智能体把用户请求拆成子任务，再为各子任务选择工具。" %}
+{% include research-illustration.html image="/img/related-work/agent-planning-tools.svg" alt="对话气泡连接到任务依赖图，再分支连接搜索、代码和数据分析工具。" caption="从用户请求到规划与工具调用" %}
 
 HuggingGPT{% include research-citation.html id="hugginggpt" %} 将规划与执行分开：语言模型拆解请求，阅读模型说明并选择合适的专家模型，再汇总各模型的输出。这种分工让我们能区分两类错误：智能体可能误解了工具的用法，也可能选对了工具却弄错了调用顺序。
 
@@ -19,7 +19,7 @@ HuggingGPT{% include research-citation.html id="hugginggpt" %} 将规划与执�
 
 ## 一次尝试能为下一次留下什么？
 
-{% include research-illustration.html image="/img/related-work/agent-memory-safety.jpg" alt="智能体探索陌生环境，同时回忆以往的尝试并绕开风险。" caption="过往经验既可引导探索，也能帮助智能体避免不安全的行动。" %}
+{% include research-illustration.html image="/img/related-work/agent-memory-safety.jpg" alt="智能体探索陌生环境，同时回忆以往的尝试并绕开风险。" caption="借助记忆安全探索" %}
 
 计划失败后，智能体首先要能找回相关经验。SeCom{% include research-citation.html id="secom" %} 按话题切分长对话，再压缩片段，减少检索时的干扰。EMPO²{% include research-citation.html id="empo2" %} 进一步追问：如果下一次无法调用记忆，经验还能发挥作用吗？它先用以往尝试中总结的提示引导探索，再结合同策略与异策略更新，让智能体在保留和移除提示两种条件下都能从这些尝试中学习。
 
@@ -27,7 +27,7 @@ HuggingGPT{% include research-citation.html id="hugginggpt" %} 将规划与执�
 
 ## 谁来完成每一步，成员之间怎样协调？
 
-{% include research-illustration.html image="/img/related-work/multi-agent-collaboration.jpg" alt="不同专业方向的 AI 智能体围绕共同的金融分析任务展开协作。" caption="智能体以各自的专业能力参与决策，并协调彼此的贡献。" %}
+{% include research-illustration.html image="/img/related-work/multi-agent-collaboration.jpg" alt="不同专业方向的 AI 智能体围绕共同的金融分析任务展开协作。" caption="专业智能体的分工协作" %}
 
 规划解决“做什么”，EvoAgent{% include research-citation.html id="evoagent" %} 则研究“谁来做”。它从单个智能体出发，通过交叉、变异和选择生成各有所长的团队，减少了逐一手工设计角色的需要。
 
@@ -35,7 +35,7 @@ HuggingGPT{% include research-citation.html id="hugginggpt" %} 将规划与执�
 
 ## 怎样检验整个工作流程？
 
-{% include research-illustration.html image="/img/related-work/agent-evaluation-medical-ai.jpg" alt="医学研究人员与 AI 智能体在工作站上共同查看实验结果。" caption="智能体可在真实界面任务中接受评测，并利用实验结果改进医学 AI 研究。" %}
+{% include research-illustration.html image="/img/related-work/agent-evaluation-medical-ai.jpg" alt="医学研究人员与 AI 智能体在工作站上共同查看实验结果。" caption="医学科研中的智能体评测" %}
 
 即使计划合理，智能体也可能在操作陌生界面时失败。WeaveBench{% include research-citation.html id="weavebench" %} 考察它能否在图形界面、终端和其他工具之间切换，完成长程任务。MedCUA-Bench{% include research-citation.html id="medcua" %} 则限制可用信息，要求智能体仅凭屏幕截图完成临床工作流。EvalAgent{% include research-citation.html id="evalagent" %} 让智能体从被评测者变为评测者，通过模拟具有持续阅读兴趣的用户，评估新闻推荐系统。
 

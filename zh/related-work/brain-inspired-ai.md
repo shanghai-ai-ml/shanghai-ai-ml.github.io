@@ -11,7 +11,7 @@ intro: 神经元如何协调活动，脉冲如何表示时间，熟练的动作�
 
 ## 神经元如何连接，又如何协调活动？
 
-{% include research-illustration.html image="/img/related-work/neural-circuits.jpg" alt="相互连接的神经元组成不同回路，呈现同步振荡的神经活动。" caption="神经连接模式与活动同步为改进学习提供互补思路。" %}
+{% include research-illustration.html image="/img/related-work/neural-circuits.jpg" alt="相互连接的神经元组成不同回路，呈现同步振荡的神经活动。" caption="神经回路与振荡同步" %}
 
 CircuitNet{% include research-citation.html id="circuitnet" %} 把前馈、反馈和侧向连接放进同一架构，让我们能在多种任务中比较神经回路模体。如果说 CircuitNet 关注的是“谁与谁相连”，KoPE{% include research-citation.html id="kope" %} 关注的就是“相连的单元如何协调活动”。它将 Kuramoto 模型中的振荡同步转化为自注意力中的相位旋转，让视觉模型更有效地利用训练数据和参数。
 
@@ -19,13 +19,13 @@ CircuitNet{% include research-citation.html id="circuitnet" %} 把前馈、反�
 
 ## 如何用脉冲表示先后与间隔？
 
-{% include research-illustration.html image="/img/related-work/spiking-sequences.svg" alt="相互连接的神经回路旁有三条脉冲序列，峰值在时间上相互错开。" caption="脉冲的发放时刻和间隔可以编码序列结构。" %}
+{% include research-illustration.html image="/img/related-work/spiking-sequences.svg" alt="相互连接的神经回路旁有三条脉冲序列，峰值在时间上相互错开。" caption="用脉冲编码序列" %}
 
 SeqSNN{% include research-citation.html id="seqsnn" %} 利用脉冲神经元的时间动态预测序列变化。CPG-PE{% include research-citation.html id="cpg-snn" %} 借鉴产生生物节律的中央模式发生器，用有节律的脉冲模式标记序列位置。面向脉冲 Transformer 的相对位置编码{% include research-citation.html id="relative-position" %} 则回答两个事件相隔多远。与 KoPE 利用相位协调单元活动相比，这里利用时间结构区分序列位置。在线伪零阶训练{% include research-citation.html id="pseudo-zeroth" %} 则绕开传统反向传播，探索如何降低学习成本。
 
 ## 什么时候可以依靠习惯，什么时候需要重新规划？
 
-{% include research-illustration.html image="/img/related-work/habit-goal-decisions.jpg" alt="一个人在熟悉的日常行动和新的目标之间思考，脑部活动连接想法与行动。" caption="决策需要在熟悉的习惯和灵活的目标导向规划之间权衡。" %}
+{% include research-illustration.html image="/img/related-work/habit-goal-decisions.jpg" alt="一个人在熟悉的日常行动和新的目标之间思考，脑部活动连接想法与行动。" caption="习惯与目标导向规划" %}
 
 变分贝叶斯模型{% include research-citation.html id="habit-goal-synergy" %} 描述了两者如何协同：习惯让我们根据当前情境预判下一步动作，明确的目标则可以修正这一预判。
 
