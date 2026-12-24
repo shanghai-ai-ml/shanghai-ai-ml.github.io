@@ -216,6 +216,90 @@
       }
     ]
   },
+  "/img/pictures/a.jpg": {
+    "width": 3840,
+    "height": 2160,
+    "webp": [
+      {
+        "src": "/img/pictures/a.480.webp",
+        "width": 480,
+        "height": 270
+      },
+      {
+        "src": "/img/pictures/a.960.webp",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "src": "/img/pictures/a.1440.webp",
+        "width": 1440,
+        "height": 810
+      }
+    ]
+  },
+  "/img/pictures/b.png": {
+    "width": 1700,
+    "height": 892,
+    "webp": [
+      {
+        "src": "/img/pictures/b.480.webp",
+        "width": 480,
+        "height": 252
+      },
+      {
+        "src": "/img/pictures/b.960.webp",
+        "width": 960,
+        "height": 504
+      },
+      {
+        "src": "/img/pictures/b.1440.webp",
+        "width": 1440,
+        "height": 756
+      }
+    ]
+  },
+  "/img/pictures/c.jpg": {
+    "width": 1706,
+    "height": 1279,
+    "webp": [
+      {
+        "src": "/img/pictures/c.480.webp",
+        "width": 480,
+        "height": 360
+      },
+      {
+        "src": "/img/pictures/c.960.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "src": "/img/pictures/c.1440.webp",
+        "width": 1440,
+        "height": 1080
+      }
+    ]
+  },
+  "/img/pictures/d.jpg": {
+    "width": 4032,
+    "height": 2268,
+    "webp": [
+      {
+        "src": "/img/pictures/d.480.webp",
+        "width": 480,
+        "height": 270
+      },
+      {
+        "src": "/img/pictures/d.960.webp",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "src": "/img/pictures/d.1440.webp",
+        "width": 1440,
+        "height": 810
+      }
+    ]
+  },
   "/img/related-work/agent-evaluation-medical-ai.jpg": {
     "width": 1024,
     "height": 576,

@@ -1,7 +1,8 @@
 <figure class="research-illustration">
   {% assign related_copy = site.data.ui[page.lang].related %}
   <button class="media-zoom" type="button" aria-label="{{ related_copy.view_image }}" data-close-label="{{ related_copy.close_image | escape }}" data-image-viewer data-full-src="{{ include.image }}" data-image-alt="{{ include.alt | escape }}">
-    {% include responsive-image.html image=include.image alt=include.alt sizes="(max-width: 680px) 88.89vw, 32rem" %}
+    {% assign illustration_sizes = include.sizes | default: "(max-width: 680px) 88.89vw, 32rem" %}
+    {% include responsive-image.html image=include.image alt=include.alt sizes=illustration_sizes %}
   </button>
   {% if include.caption %}<figcaption>{{ include.caption | escape }}</figcaption>{% endif %}
 </figure>

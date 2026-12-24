@@ -6,6 +6,8 @@ en:
     about: About Us
     join: Join Us
     language: 中文
+  about:
+    office: Our Office
   home:
     explore: Explore Research
     research: Research Areas
@@ -81,6 +83,8 @@ zh-CN:
     about: 关于我们
     join: 加入我们
     language: English
+  about:
+    office: 办公环境
   home:
     explore: 探索研究方向
     research: 研究方向

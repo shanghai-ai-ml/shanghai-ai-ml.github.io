@@ -1,0 +1,12 @@
+- image: /img/pictures/a.jpg
+  en: Office
+  zh-CN: 办公区
+- image: /img/pictures/b.png
+  en: View from inside
+  zh-CN: 室内望景
+- image: /img/pictures/c.jpg
+  en: View from outside
+  zh-CN: 室外视角
+- image: /img/pictures/d.jpg
+  en: Building exterior
+  zh-CN: 办公楼外观

@@ -9,6 +9,8 @@ The [research website](https://ai-ml.cn) covers Brain-Computer Interface, Brain-
   <img src="./img/pictures/d.jpg" alt="Building exterior" width="387">
 </p>
 
+The English and Chinese About pages share the office photo gallery in `_data/office_photos.yml`.
+
 `_data/publications.json` is the canonical publication dataset used by the English and Chinese publication browsers, research-area lists, recent-publication section, and related-work citations. Each record has a stable `id`, title, authors, venue, year, status, topic areas, and optional paper/code/project links. Allowed statuses are `published`, `accepted`, `preprint`, and `under_review`; records with `include_in_publications: false` support project citations without counting as formal publications. `pub.md` retains the English page metadata and delegates rendering to Jekyll.
 
 Use space-separated `areas` to classify a paper, `selected: true` to feature it in its topic, and `selected_areas` to feature it in additional areas. Use `project_id` to associate a local project and `code_url` when official code is available. The BCI page lists every paper tagged `bci`; the Brain-Inspired AI selection includes SNN papers and work coauthored by Dongqi Han. Use `selected_areas: ["ai-agents"]` for selected agent-learning, planning, tools, evaluation, and application work.

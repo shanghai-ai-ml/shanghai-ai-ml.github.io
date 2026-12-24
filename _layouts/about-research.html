@@ -12,6 +12,15 @@ layout: page
   <h2><a href="{{ prefix }}/{{ area.id }}/">{{ area[page.lang].title }}</a></h2>
   <p>{{ area[page.lang].summary }}</p>
 {% endfor %}
+<section class="research-section" aria-labelledby="office-title">
+  <h2 id="office-title">{{ site.data.ui[page.lang].about.office }}</h2>
+  <div class="office-gallery">
+    {% for photo in site.data.office_photos %}
+      {% assign caption = photo[page.lang] %}
+      {% include research-illustration.html image=photo.image alt=caption caption=caption sizes="(max-width: 680px) 100vw, (max-width: 1200px) 50vw, 600px" %}
+    {% endfor %}
+  </div>
+</section>
 {% if prefix == "" %}
   <h2>Earlier Research</h2>
   <p>Explore our earlier work in <a href="/ai_health">AI and Healthcare</a>, <a href="/ai_knowledge">AI and Knowledge Discovery</a>, and the <a href="/ai_brain">original AI and Brain overview</a>.</p>

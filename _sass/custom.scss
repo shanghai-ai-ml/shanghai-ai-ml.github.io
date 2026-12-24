@@ -244,11 +244,12 @@ a:focus-visible, button:focus-visible, summary:focus-visible, select:focus-visib
   .related-toc { position: static; max-height: none; margin-bottom: 1.5rem; }
   .publication-filters { grid-template-columns: 1fr 1fr; }
 }
-.research-video-gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.office-gallery, .research-video-gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.office-gallery .research-illustration, .research-video-gallery .research-illustration { width: 100%; margin: 0; }
+.office-gallery img { aspect-ratio: 16 / 9; object-fit: cover; margin: 0; }
 .research-video-gallery > :first-child { grid-column: 1 / -1; width: min(100%, 48rem); justify-self: center; }
-.research-video-gallery .research-illustration { width: 100%; margin: 0; }
 @media (max-width: 680px) {
-  .research-video-gallery { grid-template-columns: 1fr; }
+ .office-gallery, .research-video-gallery { grid-template-columns: 1fr; }
   .research-video-gallery > :first-child { grid-column: auto; }
 }
 @media (prefers-reduced-motion: reduce) {
