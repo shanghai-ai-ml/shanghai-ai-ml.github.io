@@ -1,13 +1,14 @@
-{% assign project_id = include.area.featured_project %}
-{% assign highlight = site.data.projects[project_id] %}
-<article class="research-highlight">
-  {% include project-image.html project=highlight lang=include.lang lazy=true %}
+{% assign highlight = site.data.projects[include.project_id] %}
+{% capture local_project_url %}{{ include.prefix }}/projects/{{ include.project_id }}/{% endcapture %}
+{% assign highlight_url = highlight.project_url | default: local_project_url %}
+<article class="research-highlight{% unless highlight.image %} research-highlight-text{% endunless %}">
+  {% if highlight.image %}{% include project-image.html project=highlight lang=include.lang lazy=true %}{% endif %}
   <div>
     <p class="research-eyebrow">{{ highlight.venue }}</p>
-    <h3><a href="{{ include.prefix }}/projects/{{ project_id }}/">{{ highlight.name }}</a></h3>
+    <h3><a href="{{ highlight_url }}">{{ highlight.name }}</a></h3>
     <p>{{ highlight.summary[include.lang] }}</p>
     <a href="{{ highlight.paper }}">{% if include.prefix == "" %}Paper{% else %}论文{% endif %}</a>
     {% if highlight.code %} · <a href="{{ highlight.code }}">{% if include.prefix == "" %}Code{% else %}代码{% endif %}</a>{% endif %}
-    · <a href="{{ include.prefix }}/projects/{{ project_id }}/">{% if include.prefix == "" %}Project{% else %}项目{% endif %}</a>
+    · <a href="{{ highlight_url }}">{% if include.prefix == "" %}Project{% else %}项目{% endif %}</a>
   </div>
 </article>

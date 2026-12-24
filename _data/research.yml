@@ -1,6 +1,10 @@
 - id: bci
   image: /img/ai_brain/NeuroLM_model.png
   featured_project: neurolm
+  additional_featured_projects:
+    - egobrain
+    - simsort
+    - eeg2video
   en:
     title: Brain-Computer Interface
     tagline: Decoding the Brain

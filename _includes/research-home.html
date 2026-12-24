@@ -36,7 +36,7 @@
   <section class="research-section research-band">
     <h2>{% if home_prefix == "" %}Research Highlights{% else %}代表性研究{% endif %}</h2>
     {% for area in site.data.research %}
-      {% include research-highlight.html area=area lang=home_lang prefix=home_prefix %}
+      {% include research-highlight.html project_id=area.featured_project lang=home_lang prefix=home_prefix %}
     {% endfor %}
   </section>
 

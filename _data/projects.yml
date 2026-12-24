@@ -6,6 +6,30 @@ neurolm:
   summary:
     en: NeuroLM treats EEG as a modality that a language model can learn to interpret, providing a shared foundation for multiple EEG tasks.
     zh-CN: NeuroLM 让语言模型学习理解脑电信号，为多种脑电任务提供共享的基础模型。
+egobrain:
+  name: EgoBrain
+  paper: https://openreview.net/forum?id=DGcoJINQ7P
+  project_url: https://lin-nie.github.io/EgoBrain/
+  venue: ICLR 2026
+  summary:
+    en: EgoBrain pairs 61 hours of EEG with first-person video from 40 participants. Its Brain-TIM model combines both signals to recognize everyday actions.
+    zh-CN: EgoBrain 收集了 40 名参与者的 61 小时同步脑电与第一视角视频，并通过 Brain-TIM 模型融合两种信号来识别日常动作。
+simsort:
+  name: SimSort
+  paper: https://openreview.net/forum?id=IwjkwtkPGb
+  project_url: https://simsorttool.github.io/
+  venue: NeurIPS 2025
+  summary:
+    en: SimSort learns from large-scale electrophysiology simulations to detect spikes and identify their source neurons in real extracellular recordings without retraining.
+    zh-CN: SimSort 利用大规模电生理仿真训练模型，无需重新训练即可在真实细胞外电生理记录中检测尖峰并区分其来源神经元。
+eeg2video:
+  name: EEG2Video
+  paper: https://openreview.net/forum?id=RfsfRn9OFd
+  project_url: https://bcmi.sjtu.edu.cn/home/eeg2video/
+  venue: NeurIPS 2024
+  summary:
+    en: EEG2Video decodes visual features such as color and motion from EEG recorded while participants watch videos, then uses a diffusion model to reconstruct short clips.
+    zh-CN: EEG2Video 从观看视频时记录的脑电信号中解码颜色和运动等视觉特征，再利用扩散模型重建短视频片段。
 kope:
   name: KoPE
   paper: https://openreview.net/forum?id=1rSqVUl7l3
