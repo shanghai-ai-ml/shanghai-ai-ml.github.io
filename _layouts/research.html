@@ -50,4 +50,9 @@ layout: default
       <a href="{{ pub_url }}?area={{ area.id }}&amp;selected=1">{% if prefix == "" %}Browse selected papers{% else %}查看本方向精选论文{% endif %} →</a>
     {% endif %}
   </section>
+  {% if area.id == "bci" %}
+    <footer>
+      <a href="https://github.com/shanghai-ai-ml/shanghai-ai-ml.github.io#bci-figure-credits">{% if prefix == "" %}Image credits{% else %}图片署名与许可{% endif %}</a>
+    </footer>
+  {% endif %}
 </article>

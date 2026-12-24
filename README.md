@@ -26,3 +26,11 @@ The preview writes to a dedicated folder under `%TEMP%` and does not overwrite t
 Released under the [MIT License](license.md).
 
 KoPE Figure 1 is cropped from [Xiao et al. (2026)](https://proceedings.mlr.press/v306/xiao26r.html) and is licensed separately under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+### BCI figure credits
+
+The website uses cropped figures from the following papers:
+
+- **EgoBrain, Figure 3**: [Lin et al. (2026)](https://openreview.net/forum?id=DGcoJINQ7P), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- **SimSort, Figure 1**: [Zhang et al. (2025)](https://openreview.net/forum?id=IwjkwtkPGb), paper license [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/); the website crop is used with permission.
+- **EEG2Video, Figure 4**: [Liu et al. (2024)](https://openreview.net/forum?id=RfsfRn9OFd), paper license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/); the website crop is used with permission.

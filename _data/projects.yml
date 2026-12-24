@@ -15,12 +15,6 @@ egobrain:
   image_alt:
     en: Brain-TIM architecture combining synchronized EEG and first-person video.
     zh-CN: Brain-TIM 架构示意图，展示同步脑电与第一视角视频的融合过程。
-  image_credit:
-    figure: 3
-    author: Lin et al. (2026)
-    source: https://openreview.net/forum?id=DGcoJINQ7P
-    license: CC BY 4.0
-    license_url: https://creativecommons.org/licenses/by/4.0/
   summary:
     en: EgoBrain pairs 61 hours of EEG with first-person video from 40 participants. Its Brain-TIM model combines both signals to recognize everyday actions.
     zh-CN: EgoBrain 收集了 40 名参与者的 61 小时同步脑电与第一视角视频，并通过 Brain-TIM 模型融合两种信号来识别日常动作。
@@ -33,12 +27,6 @@ simsort:
   image_alt:
     en: SimSort pipeline for detecting spikes and identifying their source neurons.
     zh-CN: SimSort 流程图，展示如何检测神经尖峰并识别其来源神经元。
-  image_credit:
-    figure: 1
-    author: Zhang et al. (2025)
-    source: https://openreview.net/forum?id=IwjkwtkPGb
-    license: CC BY-NC-ND 4.0
-    license_url: https://creativecommons.org/licenses/by-nc-nd/4.0/
   summary:
     en: SimSort learns from large-scale electrophysiology simulations to detect spikes and identify their source neurons in real extracellular recordings without retraining.
     zh-CN: SimSort 利用大规模电生理仿真训练模型，无需重新训练即可在真实细胞外电生理记录中检测尖峰并区分其来源神经元。
@@ -51,12 +39,6 @@ eeg2video:
   image_alt:
     en: EEG2Video spatial analysis showing electrode accuracy maps for visual categories and motion, alongside results with different brain regions removed.
     zh-CN: EEG2Video 的空间分析，展示视觉类别和运动快慢解码的电极准确率分布，以及移除不同脑区信号后的结果。
-  image_credit:
-    figure: 4
-    author: Liu et al. (2024)
-    source: https://openreview.net/forum?id=RfsfRn9OFd
-    license: CC BY-NC-SA 4.0
-    license_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
   summary:
     en: EEG2Video decodes visual features such as color and motion from EEG recorded while participants watch videos, then uses a diffusion model to reconstruct short clips.
     zh-CN: EEG2Video 从观看视频时记录的脑电信号中解码颜色和运动等视觉特征，再利用扩散模型重建短视频片段。
