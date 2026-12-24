@@ -10,5 +10,12 @@
     <a href="{{ highlight.paper }}">{% if include.prefix == "" %}Paper{% else %}论文{% endif %}</a>
     {% if highlight.code %} · <a href="{{ highlight.code }}">{% if include.prefix == "" %}Code{% else %}代码{% endif %}</a>{% endif %}
     · <a href="{{ highlight_url }}">{% if include.prefix == "" %}Project{% else %}项目{% endif %}</a>
+    {% if highlight.project_url and highlight.image_credit %}
+      {% assign credit = highlight.image_credit %}
+      <p class="project-image-credit">
+        {% if include.prefix == "" %}Figure {{ credit.figure }}, cropped from{% else %}图 {{ credit.figure }}，截取自{% endif %}
+        <a href="{{ credit.source }}">{{ credit.author }}</a> · <a href="{{ credit.license_url }}">{{ credit.license }}</a>
+      </p>
+    {% endif %}
   </div>
 </article>
