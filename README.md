@@ -24,3 +24,5 @@ The preview writes to a dedicated folder under `%TEMP%` and does not overwrite t
 ## License
 
 Released under the [MIT License](license.md).
+
+KoPE Figure 1 is cropped from [Xiao et al. (2026)](https://proceedings.mlr.press/v306/xiao26r.html) and is licensed separately under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).

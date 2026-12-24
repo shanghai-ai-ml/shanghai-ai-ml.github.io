@@ -10,7 +10,16 @@ kope:
   name: KoPE
   paper: https://openreview.net/forum?id=1rSqVUl7l3
   venue: ICML 2026
-  image: /img/research-network.svg
+  image: /img/ai_brain/KoPE_figure_1.png
+  image_alt:
+    en: "KoPE architecture: phase rotation connects Kuramoto dynamics with self-attention."
+    zh-CN: KoPE 架构示意图：相位旋转将 Kuramoto 动力学与自注意力连接起来。
+  image_credit:
+    figure: 1
+    author: Xiao et al. (2026)
+    source: https://proceedings.mlr.press/v306/xiao26r.html
+    license: CC BY 4.0
+    license_url: https://creativecommons.org/licenses/by/4.0/
   summary:
     en: Kuramoto Oscillatory Phase Encoding (KoPE) draws on neural synchronization to improve the training, parameter, and data efficiency of vision models.
     zh-CN: 库拉莫托振荡相位编码（KoPE）从神经振荡的同步机制中汲取灵感，提高视觉模型的训练效率、参数效率和数据效率。

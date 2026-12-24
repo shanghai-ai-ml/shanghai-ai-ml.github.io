@@ -1,7 +1,7 @@
 {% assign project_id = include.area.featured_project %}
 {% assign highlight = site.data.projects[project_id] %}
 <article class="research-highlight">
-  <img src="{{ highlight.image }}" alt="" loading="lazy">
+  {% include project-image.html project=highlight lang=include.lang lazy=true %}
   <div>
     <p class="research-eyebrow">{{ highlight.venue }}</p>
     <h3><a href="{{ include.prefix }}/projects/{{ project_id }}/">{{ highlight.name }}</a></h3>

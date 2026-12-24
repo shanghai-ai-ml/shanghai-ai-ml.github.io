@@ -14,6 +14,6 @@ layout: default
       {% if project.code %}<a class="research-button secondary" href="{{ project.code }}">{% if prefix == "" %}Code{% else %}代码{% endif %}</a>{% endif %}
     </div>
   </header>
-  <figure><img src="{{ project.image }}" alt=""></figure>
+  {% include project-image.html project=project lang=page.lang %}
   <a href="{{ prefix }}/{{ area.id }}/">← {{ area[page.lang].title }}</a>
 </article>
