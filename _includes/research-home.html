@@ -22,8 +22,10 @@
       {% for area in site.data.research %}
       {% assign copy = area[home_lang] %}
       <a class="research-card {{ area.id }}" href="{{ home_prefix }}/{{ area.id }}/">
-        {% include responsive-image.html image=area.image alt="" sizes="(max-width: 680px) 100vw, 33vw" %}
-        <div>
+        <div class="research-card-cover">
+          {% include responsive-image.html image=area.image alt="" sizes="(max-width: 680px) 100vw, 33vw" %}
+        </div>
+        <div class="research-card-copy">
           <p class="research-eyebrow">{{ copy.tagline }}</p>
           <h3>{{ copy.title }}</h3>
           <p>{{ copy.summary }}</p>

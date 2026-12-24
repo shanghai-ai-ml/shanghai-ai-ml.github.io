@@ -149,9 +149,10 @@ a:focus-visible, button:focus-visible, summary:focus-visible, select:focus-visib
   transition: transform .18s ease, box-shadow .18s ease;
 }
 .research-card:hover, .research-card:focus-visible { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(13, 37, 61, .1); }
-.research-card picture { display: grid; height: 10rem; place-items: center; padding: .5rem; background: linear-gradient(135deg, #f3f6fa, #fff); }
-.research-card img { width: 100%; height: 100%; object-fit: contain; }
-.research-card div { padding: 1rem; }
+.research-card-cover { height: 10rem; padding: .5rem; background: linear-gradient(135deg, #f3f6fa, #fff); }
+.research-card-cover picture { display: block; height: 100%; }
+.research-card-cover img { width: 100%; height: 100%; margin: 0; object-fit: contain; }
+.research-card-copy { padding: 1rem; }
 .research-card-link { color: #005ea8; text-decoration: underline; }
 .research-highlight {
   display: grid;
