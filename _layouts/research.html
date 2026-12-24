@@ -35,35 +35,31 @@ layout: default
         {% if prefix == "" %}Selected Publications{% else %}精选论文{% endif %}
       {% endif %}
     </h2>
-    {% if area.id == "bci" or area.id == "brain-inspired-ai" %}
-      {% assign publication_page = site.pages | where: "path", "pub.md" | first %}
-      {% assign publication_entries = publication_page.content | split: "<li" %}
-      <ul>
-        {%- for entry in publication_entries offset:1 %}
-          {%- assign attributes = entry | split: ">" | first %}
-          {%- assign include_paper = false %}
-          {%- if attributes contains ' data-areas="' %}
-            {%- assign paper_areas = attributes | split: ' data-areas="' | last | split: '"' | first | split: " " %}
-            {%- if paper_areas contains area.id %}
-              {%- if area.id == "bci" or attributes contains ' data-selected="' %}
-                {%- assign include_paper = true %}
-              {%- endif %}
-            {%- endif %}
-          {%- endif %}
-          {%- if area.id != "bci" and attributes contains ' data-selected-areas="' %}
-            {%- assign selected_areas = attributes | split: ' data-selected-areas="' | last | split: '"' | first | split: " " %}
-            {%- if selected_areas contains area.id %}
+    {% assign publication_page = site.pages | where: "path", "pub.md" | first %}
+    {% assign publication_entries = publication_page.content | split: "<li" %}
+    <ul>
+      {%- for entry in publication_entries offset:1 %}
+        {%- assign attributes = entry | split: ">" | first %}
+        {%- assign include_paper = false %}
+        {%- if attributes contains ' data-areas="' %}
+          {%- assign paper_areas = attributes | split: ' data-areas="' | last | split: '"' | first | split: " " %}
+          {%- if paper_areas contains area.id %}
+            {%- if area.id == "bci" or attributes contains ' data-selected="' %}
               {%- assign include_paper = true %}
             {%- endif %}
           {%- endif %}
-          {%- if include_paper %}
-            <li{{ entry | split: "</li>" | first }}</li>
+        {%- endif %}
+        {%- if area.id != "bci" and attributes contains ' data-selected-areas="' %}
+          {%- assign selected_areas = attributes | split: ' data-selected-areas="' | last | split: '"' | first | split: " " %}
+          {%- if selected_areas contains area.id %}
+            {%- assign include_paper = true %}
           {%- endif %}
-        {%- endfor %}
-      </ul>
-    {% else %}
-      <ul>{% for paper in area.selected_papers %}<li><a href="{{ paper.url }}">{{ paper.title }}</a></li>{% endfor %}</ul>
-    {% endif %}
+        {%- endif %}
+        {%- if include_paper %}
+          <li{{ entry | split: "</li>" | first }}</li>
+        {%- endif %}
+      {%- endfor %}
+    </ul>
     {% if area.id == "bci" %}
       <a href="{{ pub_url }}?area={{ area.id }}">{% if prefix == "" %}Browse all BCI and EEG papers{% else %}查看本方向全部论文{% endif %} →</a>
     {% else %}

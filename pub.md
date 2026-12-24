@@ -32,7 +32,7 @@ alternate_url: /zh/publications/
                         <br>The Fifteenth International Conference on Learning Representations <a>(ICLR)</a>. 2027
                         <br />
                     </li>
-                    <li data-areas="ai-agents"><a href="https://openreview.net/pdf?id=q4e7geBr2y">
+                    <li data-areas="ai-agents" data-selected-areas="ai-agents"><a href="https://openreview.net/pdf?id=q4e7geBr2y">
                         Safety Alignment for Agents via Hindsight and Foresight Distillation Tree
                     </a>
                         <br>JianKui Zhou, Mingzhe Han, Dongsheng Li, Hansu Gu, Peng Zhang, Jing Yao, Xiaoyuan Yi, Jiahao Liu, Ning Gu, Zheng Wen, Tun Lu.
@@ -263,7 +263,7 @@ alternate_url: /zh/publications/
                         <br>The Fourteenth International Conference on Learning Representations <a>(ICLR)</a>. 2026
                         <br />
                     </li>
-                    <li data-areas="ai-agents"><a href="https://openreview.net/pdf?id=ROEwZAxqyS">
+                    <li data-areas="ai-agents" data-selected-areas="ai-agents"><a href="https://openreview.net/pdf?id=ROEwZAxqyS">
 						Trade in Minutes! Rationality-Driven Agentic System for Quantitative Financial Trading
 					</a>
                         <br>Zifan Song, Kaitao Song, Guosheng Hu, Ding Qi, Junyao Gao, Xiaohua Wang, Dongsheng Li, Cairong Zhao.
@@ -291,7 +291,7 @@ alternate_url: /zh/publications/
                         <br>The Fourteenth International Conference on Learning Representations <a>(ICLR)</a>. 2026
                         <br />
                     </li>
-                    <li data-areas="ai-agents"><a href="https://openreview.net/pdf?id=UOzxviKVFO">
+                    <li data-areas="ai-agents" data-selected-areas="ai-agents" data-project="empo2"><a href="https://openreview.net/pdf?id=UOzxviKVFO">
 						Exploratory Memory-Augmented LLM Agent via Hybrid On- and Off-Policy Optimization
 					</a>
                         <br>Zeyuan Liu, Jeonghye Kim, Xufang Luo, Dongsheng Li, Yuqing Yang.
@@ -362,7 +362,7 @@ alternate_url: /zh/publications/
                         <br>The 48th International ACM SIGIR Conference on Research and Development in Information Retrieval <a>(SIGIR)</a>. 2025
                         <br />
 </li>
-<li data-areas="ai-agents"><a href="https://arxiv.org/abs/2502.13843">
+<li data-areas="ai-agents" data-selected-areas="ai-agents"><a href="https://arxiv.org/abs/2502.13843">
 					AgentCF++: Memory-enhanced LLM-based Agents for Popularity-aware Cross-domain Recommendations
 					</a>
                         <br>Jiahao Liu, Shengkang Gu, Dongsheng Li, Guangping Zhang, Mingzhe Han, Hansu Gu, Peng Zhang, Tun Lu, Li Shang, Ning Gu.
@@ -384,8 +384,8 @@ alternate_url: /zh/publications/
                         <br>ACM Transactions on Information Systems <a>(TOIS)</a>. 2025
                         <br />
 </li>
-<li data-areas="ai-agents">
-					<strong>EvalAgent: Towards Evaluating News Recommender Systems with LLM-based Agents</strong>
+<li data-areas="ai-agents" data-selected-areas="ai-agents">
+					<a href="https://dl.acm.org/doi/10.1145/3746252.3761127">EvalAgent: Towards Evaluating News Recommender Systems with LLM-based Agents</a>
                         <br>Guangping Zhang, Peng Zhang, Jiahao Liu, Zhuoheng Li, Dongsheng Li, Hansu Gu, Tun Lu, Ning Gu.
                         <br>The 34th ACM International Conference on Information and Knowledge Management <a>(CIKM)</a>. 2025
                         <br />
@@ -499,7 +499,7 @@ alternate_url: /zh/publications/
                         <br />
                 </li>
 <!-- ICML 2025 -->
-					<li data-areas="brain-inspired-ai ai-agents" data-selected="true"><a href="https://arxiv.org/abs/2502.06401">
+					<li data-areas="brain-inspired-ai" data-selected="true"><a href="https://arxiv.org/abs/2502.06401">
 					Habitizing Diffusion Planning for Efficient and Effective Decision Making
 					</a>
                         <br>Haofei Lu, Yifei Shen, Dongsheng Li, Junliang Xing, Dongqi Han.
@@ -530,7 +530,7 @@ alternate_url: /zh/publications/
                         <br />
 </li>
 <!-- NAACL 2025 -->
-<li data-areas="ai-agents" data-code="https://github.com/microsoft/JARVIS/tree/main/easytool"><a href="https://openreview.net/pdf?id=B9pxstB1tB">
+<li data-areas="ai-agents" data-selected-areas="ai-agents" data-code="https://github.com/microsoft/JARVIS/tree/main/easytool"><a href="https://openreview.net/pdf?id=B9pxstB1tB">
 					EASYTOOL: Enhancing LLM-based Agents with Concise Tool Instruction
 					</a>
                         <br>Siyu Yuan, Kaitao Song, Jiangjie Chen, Xu Tan, Yongliang Shen, Kan Ren, Dongsheng Li, Deqing Yang.
@@ -538,7 +538,7 @@ alternate_url: /zh/publications/
                         <br />
 </li>
 <!-- NAACL 2025 -->
-<li data-areas="ai-agents"><a href="https://openreview.net/pdf?id=QPRpTAxPJM">
+<li data-areas="ai-agents" data-selected-areas="ai-agents" data-project="evoagent"><a href="https://openreview.net/pdf?id=QPRpTAxPJM">
 					EvoAgent: Towards Automatic Multi-Agent Generation via Evolutionary Algorithms
 					</a>
                         <br>Siyu Yuan, Kaitao Song, Jiangjie Chen, Xu Tan, Dongsheng Li, Deqing Yang.
@@ -561,7 +561,7 @@ alternate_url: /zh/publications/
                         <br>The Thirteenth International Conference on Learning Representations <a>(ICLR)</a>. 2025
                         <br />
                     </li>
-					<li data-areas="ai-agents"><a href="https://openreview.net/pdf?id=xKDZAW0He3">
+					<li data-areas="ai-agents" data-selected-areas="ai-agents"><a href="https://openreview.net/pdf?id=xKDZAW0He3">
 					SeCom: On Memory Construction and Retrieval for Personalized Conversational Agents
 					</a>
                         <br>Zhuoshi Pan, Qianhui Wu, Huiqiang Jiang, Xufang Luo, Hao Cheng, Dongsheng Li, Yuqing Yang, Chin-Yew Lin, H. Vicky Zhao, Lili Qiu, Jianfeng Gao.
@@ -625,7 +625,7 @@ alternate_url: /zh/publications/
                         <br>The Thirty-eighth Conference on Neural Information Processing Systems <a>(NeurIPS)</a>. 2024
                         <br />
                     </li>
-					<li data-areas="ai-agents"><a href="https://openreview.net/pdf?id=bmoS6Ggw4j">
+					<li data-areas="ai-agents" data-selected-areas="ai-agents"><a href="https://openreview.net/pdf?id=bmoS6Ggw4j">
 					Can Graph Learning Improve Planning in LLM-based Agents?
 					</a>
                         <br>Xixi Wu, Yifei Shen, Caihua Shan, Kaitao Song, Hong Cheng, Siwei Wang, Wei Chen, Jiarui Feng, Bohang Zhang, Yun Xiong, Dongsheng Li.
@@ -705,7 +705,7 @@ alternate_url: /zh/publications/
                         <br />
                     </li>
                     <!-- Journals 2024 -->
-                    <li data-areas="ai-agents"><a href="https://arxiv.org/abs/2308.09904">
+                    <li data-areas="ai-agents" data-selected-areas="ai-agents"><a href="https://arxiv.org/abs/2308.09904">
                         RAH! RecSys-Assistant-Human: A Human-Centered Recommendation Framework with LLM Agents
                     </a>
                         <br>Yubo Shu, Haonan Zhang, Hansu Gu, Peng Zhang, Tun Lu, Dongsheng Li, Ning Gu.
@@ -1008,7 +1008,7 @@ alternate_url: /zh/publications/
                         <br />
                     </li>
 					<!-- KDD 2023 -->
-					<li data-areas="ai-agents"><a href="https://arxiv.org/pdf/2307.03119.pdf">
+					<li data-areas="ai-agents" data-selected-areas="ai-agents"><a href="https://arxiv.org/pdf/2307.03119.pdf">
 					Learning Multi-Agent Intention-Aware Communication for Optimal Multi-Order Execution in Finance
 					</a>
                         <br>Yuchen Fang, Zhenggang Tang, Kan Ren, Weiqing Liu, Li Zhao, Jiang Bian, Dongsheng Li, Weinan Zhang, Yong Yu, Tie-Yan Liu.

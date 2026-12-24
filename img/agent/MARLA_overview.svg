@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="332" viewBox="0 0 600 332">
+  <title>MARLA: Medical AI Research Loop Agent</title>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 10 5 0 10Z" fill="#38726e"/>
+    </marker>
+  </defs>
+  <rect width="600" height="332" rx="16" fill="white"/>
+  <g stroke="#38726e" stroke-width="4" fill="none" marker-end="url(#arrow)">
+    <path d="M205 70H276"/>
+    <path d="M428 112V182"/>
+    <path d="M283 228H210"/>
+    <path d="M116 268V302H581V70H560"/>
+  </g>
+  <g font-family="Segoe UI, sans-serif" font-size="25" text-anchor="middle" fill="#172f48">
+    <rect x="24" y="30" width="180" height="80" rx="14" fill="#e6effa"/>
+    <text x="114" y="62">Clinical<tspan x="114" dy="29">question</tspan></text>
+    <rect x="284" y="25" width="272" height="88" rx="14" fill="#006d65"/>
+    <text x="420" y="62" fill="white" font-weight="bold">MARLA<tspan x="420" dy="31" font-weight="normal">Research plan</tspan></text>
+    <text x="347" y="155" fill="#38726e">Tasks</text>
+    <rect x="284" y="188" width="272" height="80" rx="14" fill="#ddf4ef"/>
+    <text x="420" y="220">Code agents<tspan x="420" dy="30">Run experiments</tspan></text>
+    <rect x="24" y="188" width="180" height="80" rx="14" fill="#e6effa"/>
+    <text x="114" y="220">Evaluate<tspan x="114" dy="30">results</tspan></text>
+    <rect x="253" y="283" width="134" height="38" fill="white"/>
+    <text x="320" y="311" fill="#38726e">Feedback</text>
+  </g>
+</svg>

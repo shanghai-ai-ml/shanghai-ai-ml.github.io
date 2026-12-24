@@ -125,6 +125,51 @@ hugginggpt:
   summary:
     en: HuggingGPT uses a large language model to plan tasks, select and run expert models from Hugging Face, and combine their outputs to solve complex requests.
     zh-CN: HuggingGPT 以大语言模型为控制器，规划任务、选择并调用 Hugging Face 上的专家模型，再整合各模型的输出以解决复杂任务。
+evoagent:
+  name: EvoAgent
+  paper: https://openreview.net/forum?id=QPRpTAxPJM
+  venue: NAACL 2025
+  image: /img/agent/EvoAgent_figure_1.png
+  image_alt:
+    en: EvoAgent evolves a single travel planner into a team of agents specializing in accommodation and transport.
+    zh-CN: EvoAgent 从一个旅行规划智能体演化出分别负责住宿和交通的智能体团队。
+  image_credit:
+    figure: 1
+    author: Yuan et al. (2025)
+    source: https://aclanthology.org/2025.naacl-long.315/
+    license: CC BY 4.0
+    license_url: https://creativecommons.org/licenses/by/4.0/
+  summary:
+    en: EvoAgent uses crossover, mutation, and selection to turn a single agent into a team of specialized agents.
+    zh-CN: EvoAgent 通过交叉、变异和选择等进化操作，从单个智能体自动生成分工协作的多智能体系统。
+empo2:
+  name: EMPO²
+  paper: https://openreview.net/forum?id=UOzxviKVFO
+  venue: ICLR 2026
+  image: /img/agent/EMPO2_figure_4.png
+  image_alt:
+    en: An agent learns to turn on a red light bulb by using tips from past attempts to guide exploration and update its policy.
+    zh-CN: 智能体利用以往尝试中总结的提示来探索环境、更新策略，学会点亮红色灯泡。
+  image_credit:
+    figure: 4
+    author: Liu et al. (2026)
+    source: https://openreview.net/forum?id=UOzxviKVFO
+    license: CC BY 4.0
+    license_url: https://creativecommons.org/licenses/by/4.0/
+  summary:
+    en: EMPO² uses memories of past attempts to guide exploration and combines on-policy and off-policy updates so agents can apply what they learn even without memory.
+    zh-CN: EMPO² 用过往经验引导探索，结合同策略与异策略优化，让智能体在不调用外部记忆时也能运用所学。
+marla:
+  name: MARLA
+  paper: https://www.medrxiv.org/content/10.64898/2026.08.21.26361049v2.full.pdf
+  venue: medRxiv 2026 (Preprint)
+  image: /img/agent/MARLA_overview.svg
+  image_alt:
+    en: MARLA turns a clinical question into a research plan and uses evaluation results to refine experiments run by code agents.
+    zh-CN: MARLA 将临床问题转化为研究计划，并根据评估结果调整代码智能体执行的实验。
+  summary:
+    en: MARLA turns clinicians’ research questions into medical AI experiments, coordinates code agents to run them, and refines the research plan based on the results.
+    zh-CN: MARLA 将临床医生的研究问题转化为医学 AI 实验，协调代码智能体执行任务，再根据结果调整研究计划。
 weavebench:
   name: WeaveBench
   paper: https://arxiv.org/abs/2606.09426

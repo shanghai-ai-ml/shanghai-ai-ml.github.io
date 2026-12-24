@@ -55,6 +55,10 @@
 - id: ai-agents
   image: /img/agent/overview.jpg
   featured_project: hugginggpt
+  additional_featured_projects:
+    - evoagent
+    - empo2
+    - marla
   en:
     title: AI Agents
     tagline: Building Autonomous Intelligence
@@ -73,12 +77,5 @@
       - 记忆、长程规划与工具使用
       - 计算机操作智能体、多智能体系统与垂直领域应用
     work: HuggingGPT、TaskBench 和 EasyTool 研究任务自动化与工具使用；WeaveBench 评测长程计算机操作，MedCUA-Bench 聚焦临床工作流。我们也研究推荐智能体，以及智能体如何获取和利用知识。
-  selected_papers:
-    - title: "WeaveBench: A Long-Horizon, Real-World Benchmark for Computer-Use Agents with Hybrid Interfaces"
-      url: https://arxiv.org/abs/2606.09426
-    - title: "MedCUA-Bench: A Screenshot-Only Benchmark for Clinical Computer-Use Agents"
-      url: https://openreview.net/forum?id=gC1m98w7cq
-    - title: "TaskBench: Benchmarking Large Language Models for Task Automation"
-      url: https://arxiv.org/abs/2311.18760
   legacy_en: /llm_agent
   legacy_zh: /zh/ai-agent/
