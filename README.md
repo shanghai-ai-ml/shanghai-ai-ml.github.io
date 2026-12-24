@@ -15,7 +15,7 @@ The Brain-Inspired AI and AI Agents pages use the same selected-paper filter as 
 
 The “Explore earlier and related work” links open paired Markdown pages in `related-work/` and `zh/related-work/` at each research area's `related-work/` subpath. Their shared layout links back to the research area and uses `legacy_en` and `legacy_zh` for the original overviews.
 
-Related-work pages list paper IDs in `papers` in order of first citation. Keep the order identical across languages and cite each ID with `research-citation.html`. `_data/related_papers.yml` stores the short author credit, paper title, venue and year, and an optional URL (otherwise it uses the matching project's paper link). Use `research-illustration.html` to add an area-specific image with localized alt text and caption for each research theme. The related-work illustrations are original AI-generated editorial artwork, not figures reproduced from the cited papers.
+Related-work pages list paper IDs in `papers` in order of first citation. Keep the order identical across languages and cite each ID with `research-citation.html`. `_data/related_papers.yml` stores the short author credit, paper title, venue and year, and an optional URL (otherwise it uses the matching project's paper link). Use `research-illustration.html` to add a 16:9 image with localized alt text and caption for each research theme. These illustrations are conceptual artwork or relationship diagrams, not figures reproduced from the cited papers.
 
 ## Preview in VS Code on Windows
 

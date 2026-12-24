@@ -11,7 +11,7 @@ intro: A clinician can describe a research question without specifying a dataset
 
 ## Turning a request into an executable plan
 
-{% include research-illustration.html image="/img/related-work/agent-planning-tools.jpg" alt="An AI agent discusses a request with a person and consults search, code, web, and data-analysis tools." caption="An agent interprets a request and selects tools to carry out the task." %}
+{% include research-illustration.html image="/img/related-work/agent-planning-tools.svg" alt="A speech bubble connects to a task dependency graph, which branches to search, code, and data-analysis tools." caption="An agent turns a request into a plan and selects tools for its subtasks." %}
 
 HuggingGPT{% include research-citation.html id="hugginggpt" %} separates planning from execution. A language model breaks down a request and selects expert models by reading their descriptions. It then combines their outputs into a response. An agent can misunderstand a tool, or it can use the right tools in the wrong order.
 

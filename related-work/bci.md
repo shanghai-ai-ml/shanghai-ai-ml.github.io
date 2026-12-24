@@ -19,7 +19,7 @@ Even with a common representation, each task can require a different kind of ans
 
 ## What does EEG reveal beyond the camera view?
 
-{% include research-illustration.html image="/img/related-work/eeg-perception-actions.jpg" alt="A participant wearing EEG views a bird in flight as neural signals evoke visual motion and a hand reaches for a cup." caption="EEG links visual perception, multimodal representations, and everyday actions." %}
+{% include research-illustration.html image="/img/related-work/eeg-perception-actions.svg" alt="An EEG waveform connects to a shared representation, with three branches for video reconstruction, proxy-image training, and action recognition." caption="Three ways to connect EEG and vision: reconstruct a clip, train with proxy images, or recognize actions." %}
 
 EEG2Video{% include research-citation.html id="eeg2video" %} decodes features such as color and motion from EEG recorded during viewing and uses them to guide a diffusion model in reconstructing short clips. Generative Visual Grounding{% include research-citation.html id="gvg" %} gives images a different role. For clinical EEG with no visual stimulus, it generates proxy images as training signals so a multimodal language model can draw on its visual knowledge. These images are not reconstructions of what the person saw.
 

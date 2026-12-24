@@ -19,7 +19,7 @@ Our work on stabilized supralinear networks{% include research-citation.html id=
 
 ## How can a sequence of spikes carry a sense of time?
 
-{% include research-illustration.html image="/img/related-work/spiking-sequences.jpg" alt="Interconnected biological neurons emit discrete spikes at different intervals to represent a temporal sequence." caption="Biologically inspired rhythms make temporal structure explicit in spiking networks." %}
+{% include research-illustration.html image="/img/related-work/spiking-sequences.svg" alt="An interconnected neural circuit beside three spike trains with staggered peaks." caption="The timing and spacing of spikes encode the structure of a sequence." %}
 
 SeqSNN{% include research-citation.html id="seqsnn" %} uses the temporal dynamics of spiking neurons for time-series forecasting. CPG-PE{% include research-citation.html id="cpg-snn" %} borrows a mechanism that produces rhythmic activity in biological circuits and uses the resulting spike patterns to mark sequence positions. Relative position encoding{% include research-citation.html id="relative-position" %} instead tells a spiking Transformer how far apart two events are. Where KoPE uses phase to coordinate units, these methods use timing to distinguish positions. Online pseudo-zeroth-order training{% include research-citation.html id="pseudo-zeroth" %} addresses the cost of learning by updating spiking networks without conventional backpropagation.
 

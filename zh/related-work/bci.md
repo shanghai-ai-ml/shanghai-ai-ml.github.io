@@ -19,7 +19,7 @@ intro: 一段神经信号能告诉我们，人在看什么、做什么吗？要�
 
 ## 镜头之外，脑电还能告诉我们什么？
 
-{% include research-illustration.html image="/img/related-work/eeg-perception-actions.jpg" alt="受试者佩戴脑电帽观看飞鸟，神经信号呈现视觉运动，并伸手拿取杯子。" caption="脑电连接视觉感知、多模态表征和日常动作。" %}
+{% include research-illustration.html image="/img/related-work/eeg-perception-actions.svg" alt="脑电波形连接到共享表征后分成三支，分别表示视频重建、辅助图像训练和动作识别。" caption="连接脑电与视觉的三种方式：重建视频、借助辅助图像训练，或识别动作。" %}
 
 EEG2Video{% include research-citation.html id="eeg2video" %} 从观看视频时的脑电中解码颜色、运动等视觉特征，再引导扩散模型重建短视频。生成式视觉引导研究{% include research-citation.html id="gvg" %} 则为没有视觉刺激的临床脑电生成辅助图像作为训练信号，借助多模态语言模型已有的视觉知识来理解脑电。这些图像并不代表受试者看到的画面。
 

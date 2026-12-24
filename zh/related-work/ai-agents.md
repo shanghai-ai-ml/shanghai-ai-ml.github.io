@@ -11,7 +11,7 @@ intro: 临床医生提出一个研究问题时，未必能同时指定数据集�
 
 ## 怎样把一句请求变成可执行的计划？
 
-{% include research-illustration.html image="/img/related-work/agent-planning-tools.jpg" alt="AI 智能体与用户交流任务请求，并调用搜索、代码、网页和数据分析工具。" caption="智能体理解任务请求，选择工具来完成任务。" %}
+{% include research-illustration.html image="/img/related-work/agent-planning-tools.svg" alt="对话气泡连接到任务依赖图，再分支连接搜索、代码和数据分析工具。" caption="智能体把用户请求拆成子任务，再为各子任务选择工具。" %}
 
 HuggingGPT{% include research-citation.html id="hugginggpt" %} 将规划与执行分开：语言模型拆解请求，阅读模型说明并选择合适的专家模型，再汇总各模型的输出。这种分工让我们能区分两类错误：智能体可能误解了工具的用法，也可能选对了工具却弄错了调用顺序。
 

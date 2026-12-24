@@ -19,7 +19,7 @@ CircuitNet{% include research-citation.html id="circuitnet" %} 把前馈、反�
 
 ## 如何用脉冲表示先后与间隔？
 
-{% include research-illustration.html image="/img/related-work/spiking-sequences.jpg" alt="相互连接的生物神经元以不同的时间间隔发放离散脉冲，表示一个时序。" caption="生物启发的节律让脉冲网络能够显式表示时间结构。" %}
+{% include research-illustration.html image="/img/related-work/spiking-sequences.svg" alt="相互连接的神经回路旁有三条脉冲序列，峰值在时间上相互错开。" caption="脉冲的发放时刻和间隔可以编码序列结构。" %}
 
 SeqSNN{% include research-citation.html id="seqsnn" %} 利用脉冲神经元的时间动态预测序列变化。CPG-PE{% include research-citation.html id="cpg-snn" %} 借鉴产生生物节律的中央模式发生器，用有节律的脉冲模式标记序列位置。面向脉冲 Transformer 的相对位置编码{% include research-citation.html id="relative-position" %} 则回答两个事件相隔多远。与 KoPE 利用相位协调单元活动相比，这里利用时间结构区分序列位置。在线伪零阶训练{% include research-citation.html id="pseudo-zeroth" %} 则绕开传统反向传播，探索如何降低学习成本。
 
