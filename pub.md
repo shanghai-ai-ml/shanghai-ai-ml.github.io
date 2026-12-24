@@ -96,7 +96,7 @@ alternate_url: /zh/publications/
                         <br>The Forty-third International Conference on Machine Learning <a>(ICML)</a>. 2026
                         <br />
                     </li>
-					<li data-areas="brain-inspired-ai" data-selected="true"><a href="https://openreview.net/forum?id=1rSqVUl7l3">
+					<li data-areas="brain-inspired-ai" data-selected="true" data-project="kope"><a href="https://openreview.net/forum?id=1rSqVUl7l3">
 						Kuramoto Oscillatory Phase Encoding: Neuro-inspired Synchronization for Improved Learning Efficiency
 					</a>
                         <br>Mingqing Xiao, Yansen Wang, Dongqi Han, Caihua Shan, Dongsheng Li.
@@ -894,7 +894,7 @@ alternate_url: /zh/publications/
 
   <ul style="padding-left:10px">
 					<!-- NeurIPS 2023 -->
-					<li data-areas="ai-agents" data-selected="true" data-code="https://github.com/microsoft/JARVIS"><a href="https://openreview.net/attachment?id=yHdTscY6Ci&name=pdf">
+					<li data-areas="ai-agents" data-selected="true" data-project="hugginggpt" data-code="https://github.com/microsoft/JARVIS"><a href="https://openreview.net/attachment?id=yHdTscY6Ci&name=pdf">
 					HuggingGPT: Solving AI Tasks with ChatGPT and its Friends in Hugging Face
 					</a>
                         <br>Yongliang Shen, Kaitao Song, Xu Tan, Dongsheng Li, Weiming Lu, Yueting Zhuang.

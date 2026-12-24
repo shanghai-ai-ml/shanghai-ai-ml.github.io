@@ -2,18 +2,18 @@
 layout: default
 ---
 {% assign area = site.data.research | where: "id", page.area | first %}
-{% assign project = area.project %}
+{% assign project = site.data.projects[page.project] %}
 {% if page.lang == "zh-CN" %}{% assign prefix = "/zh" %}{% else %}{% assign prefix = "" %}{% endif %}
 <article class="research-project {{ area.id }}">
   <header class="research-hero">
     <p class="research-eyebrow">{{ project.venue }}</p>
     <h1>{{ project.name }}</h1>
-    <p>{{ area[page.lang].project_summary }}</p>
+    <p>{{ project.summary[page.lang] }}</p>
     <div class="research-actions">
       <a class="research-button" href="{{ project.paper }}">{% if prefix == "" %}Read the Paper{% else %}阅读论文{% endif %}</a>
       {% if project.code %}<a class="research-button secondary" href="{{ project.code }}">{% if prefix == "" %}Code{% else %}代码{% endif %}</a>{% endif %}
     </div>
   </header>
-  <figure><img src="{{ area.image }}" alt="{{ project.name }}"></figure>
+  <figure><img src="{{ project.image }}" alt=""></figure>
   <a href="{{ prefix }}/{{ area.id }}/">← {{ area[page.lang].title }}</a>
 </article>

@@ -1,0 +1,41 @@
+neurolm:
+  name: NeuroLM
+  paper: https://openreview.net/forum?id=Io9yFt7XH7
+  venue: ICLR 2025
+  image: /img/ai_brain/NeuroLM_model.png
+  summary:
+    en: NeuroLM treats EEG as a modality that a language model can learn to interpret, providing a shared foundation for multiple EEG tasks.
+    zh-CN: NeuroLM 让语言模型学习理解脑电信号，为多种脑电任务提供共享的基础模型。
+kope:
+  name: KoPE
+  paper: https://openreview.net/forum?id=1rSqVUl7l3
+  venue: ICML 2026
+  image: /img/research-network.svg
+  summary:
+    en: Kuramoto Oscillatory Phase Encoding (KoPE) draws on neural synchronization to improve the training, parameter, and data efficiency of vision models.
+    zh-CN: 库拉莫托振荡相位编码（KoPE）从神经振荡的同步机制中汲取灵感，提高视觉模型的训练效率、参数效率和数据效率。
+circuitnet:
+  name: CircuitNet
+  paper: https://proceedings.mlr.press/v202/wang23k.html
+  venue: ICML 2023
+  image: /img/ai_brain/CircuitNet_overview.png
+  summary:
+    en: CircuitNet models feedforward, feedback, and lateral connections in a common neural network architecture to study how circuit motifs affect learning.
+    zh-CN: CircuitNet 在统一神经网络架构中建模前馈、反馈与侧向连接，研究不同神经回路模体对学习的影响。
+hugginggpt:
+  name: HuggingGPT
+  paper: https://arxiv.org/abs/2303.17580
+  code: https://github.com/microsoft/JARVIS
+  venue: NeurIPS 2023
+  image: /img/agent/overview.jpg
+  summary:
+    en: HuggingGPT uses a large language model to plan tasks, select and run expert models from Hugging Face, and combine their outputs to solve complex requests.
+    zh-CN: HuggingGPT 以大语言模型为控制器，规划任务、选择并调用 Hugging Face 上的专家模型，再整合各模型的输出以解决复杂任务。
+weavebench:
+  name: WeaveBench
+  paper: https://arxiv.org/abs/2606.09426
+  venue: EMNLP 2026
+  image: /img/agent/overview.jpg
+  summary:
+    en: WeaveBench evaluates whether agents can complete long-horizon tasks that combine graphical interfaces, terminals, editors, browsers, and external tools.
+    zh-CN: WeaveBench 评测智能体能否协调图形界面、终端、编辑器、浏览器和外部工具，完成真实的长程任务。

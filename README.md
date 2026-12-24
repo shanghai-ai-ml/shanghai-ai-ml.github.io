@@ -1,6 +1,6 @@
 # MSRA Shanghai AI/ML Group
 
-The [research website](https://ai-ml.cn) covers Brain-Computer Interface, Brain-Inspired AI, and AI Agents. Both languages use the same research and project data in `_data/research.yml`. Each research and project page declares its language, `area` ID, permalink, and alternate-language URL in front matter. Keep these links paired when adding pages.
+The [research website](https://ai-ml.cn) covers Brain-Computer Interface, Brain-Inspired AI, and AI Agents. Both languages share research data in `_data/research.yml` and project details in `_data/projects.yml`. Set `featured_project` on a research area to choose its highlight. Each research and project page declares its language, `area` ID, permalink, and alternate-language URL in front matter; project pages also declare the `project` ID. Keep these links paired when adding pages.
 
 <p align="center">
   <img src="./img/pictures/a.jpg" alt="Office" width="325">

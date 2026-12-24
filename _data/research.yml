@@ -1,5 +1,6 @@
 - id: bci
   image: /img/ai_brain/NeuroLM_model.png
+  featured_project: neurolm
   en:
     title: Brain-Computer Interface
     tagline: Decoding the Brain
@@ -9,7 +10,6 @@
       - Multimodal decoding of perception and behavior
       - Neural signal processing and brain-computer interaction
     work: "NeuroLM bridges language and EEG signals, EEG2Video studies visual decoding, EgoBrain relates neural and visual data to action understanding, and SimSort supports neural signal processing."
-    project_summary: "NeuroLM treats EEG as a modality that a language model can learn to interpret, providing a shared foundation for multiple EEG tasks."
   zh-CN:
     title: 脑机接口
     tagline: 解码大脑
@@ -19,12 +19,6 @@
       - 感知与行为的多模态解码
       - 神经信号处理与脑机交互
     work: NeuroLM 连接语言与脑电信号，EEG2Video 探索视觉解码，EgoBrain 结合神经与视觉数据理解动作，SimSort 支持神经信号处理。
-    project_summary: NeuroLM 让语言模型学习理解脑电信号，为多种脑电任务提供共享的基础模型。
-  project:
-    id: neurolm
-    name: NeuroLM
-    paper: https://openreview.net/forum?id=Io9yFt7XH7
-    venue: ICLR 2025
   selected_papers:
     - title: "EEG2Video: Towards Decoding Dynamic Visual Perception from EEG Signals"
       url: https://openreview.net/forum?id=RfsfRn9OFd
@@ -34,6 +28,7 @@
   legacy_zh: /zh/ai-brain/
 - id: brain-inspired-ai
   image: /img/ai_brain/CircuitNet_overview.png
+  featured_project: kope
   en:
     title: Brain-Inspired AI
     tagline: Learning from the Brain
@@ -43,7 +38,6 @@
       - Neural circuit motifs, synchronization, and plasticity
       - Habit formation, goal-directed behavior, and embodied decision-making
     work: "SeqSNN and CPG-based models study temporal learning in spiking networks. CircuitNet and KoPE explore neural motifs and synchronization. Habi applies insights from habit formation to diffusion planning."
-    project_summary: "CircuitNet models feedforward, feedback, and lateral connections in a common neural network architecture to study how circuit motifs affect learning."
   zh-CN:
     title: 类脑智能
     tagline: 从大脑学习
@@ -53,21 +47,16 @@
       - 神经回路模体、同步机制与可塑性
       - 习惯形成、目标导向行为与具身决策
     work: SeqSNN 和基于 CPG 的模型研究脉冲网络的时序学习；CircuitNet 和 KoPE 探索神经回路模体和同步机制；Habi 将习惯形成的启发用于扩散规划。
-    project_summary: CircuitNet 在统一神经网络架构中建模前馈、反馈与侧向连接，研究不同神经回路模体对学习的影响。
-  project:
-    id: circuitnet
-    name: CircuitNet
-    paper: https://proceedings.mlr.press/v202/wang23k.html
-    venue: ICML 2023
   selected_papers:
-    - title: "Kuramoto Oscillatory Phase Encoding: Neuro-inspired Synchronization for Improved Learning Efficiency"
-      url: https://openreview.net/forum?id=1rSqVUl7l3
+    - title: "CircuitNet: A Generic Neural Network to Realize Universal Circuit Motif Modeling"
+      url: https://proceedings.mlr.press/v202/wang23k.html
     - title: Habitizing Diffusion Planning for Efficient and Effective Decision Making
       url: https://arxiv.org/abs/2502.06401
   legacy_en: /ai_brain
   legacy_zh: /zh/ai-brain/
 - id: ai-agents
   image: /img/agent/overview.jpg
+  featured_project: hugginggpt
   en:
     title: AI Agents
     tagline: Building Autonomous Intelligence
@@ -77,7 +66,6 @@
       - Memory, long-horizon planning, and tool use
       - Computer-use agents, multi-agent systems, and domain applications
     work: "HuggingGPT, TaskBench, and EasyTool study task automation and tool use. WeaveBench evaluates long-horizon computer use, while MedCUA-Bench focuses on clinical workflows. We also study recommendation agents and how agents acquire and use knowledge."
-    project_summary: "WeaveBench evaluates whether agents can complete long-horizon tasks that combine graphical interfaces, terminals, editors, browsers, and external tools."
   zh-CN:
     title: 智能体
     tagline: 构建自主智能
@@ -87,13 +75,9 @@
       - 记忆、长程规划与工具使用
       - 计算机操作智能体、多智能体系统与垂直领域应用
     work: HuggingGPT、TaskBench 和 EasyTool 研究任务自动化与工具使用；WeaveBench 评测长程计算机操作，MedCUA-Bench 聚焦临床工作流。我们也研究推荐智能体，以及智能体如何获取和利用知识。
-    project_summary: WeaveBench 评测智能体能否协调图形界面、终端、编辑器、浏览器和外部工具，完成真实的长程任务。
-  project:
-    id: weavebench
-    name: WeaveBench
-    paper: https://arxiv.org/abs/2606.09426
-    venue: EMNLP 2026
   selected_papers:
+    - title: "WeaveBench: A Long-Horizon, Real-World Benchmark for Computer-Use Agents with Hybrid Interfaces"
+      url: https://arxiv.org/abs/2606.09426
     - title: "MedCUA-Bench: A Screenshot-Only Benchmark for Clinical Computer-Use Agents"
       url: https://openreview.net/forum?id=gC1m98w7cq
     - title: "TaskBench: Benchmarking Large Language Models for Task Automation"
