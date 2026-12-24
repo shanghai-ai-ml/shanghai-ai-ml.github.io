@@ -3,6 +3,7 @@ layout: default
 ---
 {% assign area = site.data.research | where: "id", page.area | first %}
 {% assign copy = area[page.lang] %}
+{% assign labels = site.data.ui[page.lang] %}
 {% if page.lang == "zh-CN" %}
   {% assign prefix = "/zh" %}{% assign pub_url = "/zh/publications/" %}
 {% else %}
@@ -14,56 +15,32 @@ layout: default
     <h1>{{ copy.title }}</h1>
     <p>{{ copy.summary }}</p>
   </header>
-  <section class="research-section">
-    <h2>{% if prefix == "" %}Research Themes{% else %}研究主题{% endif %}</h2>
-    <ul>{% for theme in copy.themes %}<li>{{ theme }}</li>{% endfor %}</ul>
-    <p>{{ copy.work }}</p>
-    <a href="{{ page.url }}related-work/">{% if prefix == "" %}Explore earlier and related work{% else %}往期及相关研究{% endif %} →</a>
-  </section>
   <section class="research-section research-band">
-    <h2>{% if prefix == "" %}Featured Project{% if area.additional_featured_projects %}s{% endif %}{% else %}代表项目{% endif %}</h2>
+    <h2>{{ labels.research.featured }}{% if prefix == "" and area.additional_featured_projects %}s{% endif %}</h2>
     {% include research-highlight.html project_id=area.featured_project lang=page.lang prefix=prefix %}
     {% for project_id in area.additional_featured_projects %}
       {% include research-highlight.html project_id=project_id lang=page.lang prefix=prefix %}
     {% endfor %}
   </section>
   <section class="research-section">
+    <h2>{{ labels.research.themes }}</h2>
+    <ul>{% for theme in copy.themes %}<li>{{ theme }}</li>{% endfor %}</ul>
+    <p>{{ copy.work }}</p>
+    <a href="{{ page.url }}related-work/">{{ labels.research.related_work }} →</a>
+  </section>
+  <section class="research-section">
     <h2>
       {% if area.id == "bci" %}
-        {% if prefix == "" %}BCI and EEG Publications{% else %}脑机接口与脑电相关论文{% endif %}
+        {{ labels.research.bci_publications }}
       {% else %}
-        {% if prefix == "" %}Selected Publications{% else %}精选论文{% endif %}
+        {{ labels.research.selected_publications }}
       {% endif %}
     </h2>
-    {% assign publication_page = site.pages | where: "path", "pub.md" | first %}
-    {% assign publication_entries = publication_page.content | split: "<li" %}
-    <ul>
-      {%- for entry in publication_entries offset:1 %}
-        {%- assign attributes = entry | split: ">" | first %}
-        {%- assign include_paper = false %}
-        {%- if attributes contains ' data-areas="' %}
-          {%- assign paper_areas = attributes | split: ' data-areas="' | last | split: '"' | first | split: " " %}
-          {%- if paper_areas contains area.id %}
-            {%- if area.id == "bci" or attributes contains ' data-selected="' %}
-              {%- assign include_paper = true %}
-            {%- endif %}
-          {%- endif %}
-        {%- endif %}
-        {%- if area.id != "bci" and attributes contains ' data-selected-areas="' %}
-          {%- assign selected_areas = attributes | split: ' data-selected-areas="' | last | split: '"' | first | split: " " %}
-          {%- if selected_areas contains area.id %}
-            {%- assign include_paper = true %}
-          {%- endif %}
-        {%- endif %}
-        {%- if include_paper %}
-          <li{{ entry | split: "</li>" | first }}</li>
-        {%- endif %}
-      {%- endfor %}
-    </ul>
+    {% include selected-publications.html area_id=area.id lang=page.lang prefix=prefix %}
     {% if area.id == "bci" %}
-      <a href="{{ pub_url }}?area={{ area.id }}">{% if prefix == "" %}Browse all BCI and EEG papers{% else %}查看本方向全部论文{% endif %} →</a>
+      <a href="{{ pub_url }}?area={{ area.id }}">{{ labels.research.browse_bci }} →</a>
     {% else %}
-      <a href="{{ pub_url }}?area={{ area.id }}&amp;selected=1">{% if prefix == "" %}Browse selected papers{% else %}查看本方向精选论文{% endif %} →</a>
+      <a href="{{ pub_url }}?area={{ area.id }}&amp;selected=1">{{ labels.research.browse_selected }} →</a>
     {% endif %}
   </section>
   {% if area.id == "bci" %}

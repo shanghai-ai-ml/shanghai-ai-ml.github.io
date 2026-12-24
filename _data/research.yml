@@ -1,5 +1,6 @@
 - id: bci
-  image: /img/ai_brain/NeuroLM_model.png
+  image: /img/research-areas/bci.svg
+  social_image: /img/ai_brain/NeuroLM_model.png
   featured_project: neurolm
   additional_featured_projects:
     - egobrain
@@ -33,7 +34,8 @@
   legacy_en: /ai_brain
   legacy_zh: /zh/ai-brain/
 - id: brain-inspired-ai
-  image: /img/ai_brain/CircuitNet_overview.png
+  image: /img/research-areas/brain-inspired-ai.svg
+  social_image: /img/ai_brain/KoPE_figure_1.png
   featured_project: kope
   additional_featured_projects:
     - cpg-snn
@@ -72,7 +74,8 @@
   legacy_en: /ai_brain
   legacy_zh: /zh/ai-brain/
 - id: ai-agents
-  image: /img/agent/overview.jpg
+  image: /img/research-areas/ai-agents.svg
+  social_image: /img/agent/overview.jpg
   featured_project: hugginggpt
   additional_featured_projects:
     - evoagent

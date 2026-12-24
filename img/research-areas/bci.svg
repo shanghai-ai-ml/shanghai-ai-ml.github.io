@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#eaf5ff"/>
+      <stop offset="1" stop-color="#d6e9fa"/>
+    </linearGradient>
+    <linearGradient id="brain" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#70baff"/>
+      <stop offset="1" stop-color="#176eb8"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="9" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="675" rx="38" fill="url(#bg)"/>
+  <circle cx="600" cy="340" r="220" fill="#fff" opacity=".58"/>
+  <g fill="none" stroke="#8eb8d9" stroke-width="3" opacity=".55">
+    <path d="M75 145h210l60 60h105M1125 145H915l-60 60H755M75 530h185l86-86h99M1125 530H940l-86-86h-99"/>
+    <path d="M110 245h120l68 68h76M1090 245H970l-68 68h-76M130 430h137l58-58h66M1070 430H933l-58-58h-66"/>
+  </g>
+  <g fill="#4a8fca" opacity=".85">
+    <circle cx="75" cy="145" r="8"/><circle cx="1125" cy="145" r="8"/><circle cx="75" cy="530" r="8"/><circle cx="1125" cy="530" r="8"/>
+    <circle cx="110" cy="245" r="7"/><circle cx="1090" cy="245" r="7"/><circle cx="130" cy="430" r="7"/><circle cx="1070" cy="430" r="7"/>
+  </g>
+  <path d="M600 161c-34-42-102-37-119 15-54-4-85 58-56 101-48 38-34 105 13 126-8 56 41 92 88 78 22 48 77 57 112 22 42 23 90-8 87-57 53-18 69-85 30-125 24-48-7-103-59-105-16-53-71-75-112-42z" fill="url(#brain)" stroke="#155c98" stroke-width="6"/>
+  <path d="M600 165v327M481 250c43 0 58 26 58 59s-16 51-41 51-40-18-40-42m203-68c-42 0-58 26-58 59s16 51 41 51 40-18 40-42M480 424c38-39 74-28 97-5m142 5c-38-39-74-28-97-5M533 210c-17 20-19 42-9 60m143-60c17 20 19 42 9 60" fill="none" stroke="#d7efff" stroke-width="8" stroke-linecap="round"/>
+  <path d="M91 340h112l34-42 31 84 39-129 43 171 38-84h56m361 0h58l38 84 43-171 39 129 31-84 34 42h112" fill="none" stroke="#ffab49" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"/>
+  <g fill="#fff" stroke="#1b73b9" stroke-width="5">
+    <circle cx="478" cy="250" r="12"/><circle cx="540" cy="368" r="12"/><circle cx="719" cy="250" r="12"/><circle cx="660" cy="368" r="12"/>
+  </g>
+</svg>

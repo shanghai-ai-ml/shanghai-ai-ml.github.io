@@ -1,4 +1,5 @@
 {% assign highlight = site.data.projects[include.project_id] %}
+{% assign labels = site.data.ui[include.lang] %}
 {% capture local_project_url %}{{ include.prefix }}/projects/{{ include.project_id }}/{% endcapture %}
 {% assign highlight_url = highlight.project_url | default: local_project_url %}
 {% if highlight.related_work_url %}
@@ -15,11 +16,11 @@
     <h3><a href="{{ highlight_url }}">{{ highlight.name }}</a></h3>
     <p>{{ highlight.summary[include.lang] }}</p>
     {% if highlight.paper %}
-      <a href="{{ highlight.paper }}">{% if include.prefix == "" %}Paper{% else %}论文{% endif %}</a>
+      <a href="{{ highlight.paper }}">{{ labels.project.paper }}</a>
     {% elsif highlight.official_url %}
-      <a href="{{ highlight.official_url }}">{% if include.prefix == "" %}Official project{% else %}官方项目页{% endif %}</a>
+      <a href="{{ highlight.official_url }}">{{ labels.project.official }}</a>
     {% endif %}
-    {% if highlight.code %} · <a href="{{ highlight.code }}">{% if include.prefix == "" %}Code{% else %}代码{% endif %}</a>{% endif %}
-    · <a href="{{ highlight_url }}">{% if highlight.related_work_url %}{% if include.prefix == "" %}More demos{% else %}更多演示{% endif %}{% elsif include.prefix == "" %}Project{% else %}项目{% endif %}</a>
+    {% if highlight.code %} · <a href="{{ highlight.code }}">{{ labels.project.code }}</a>{% endif %}
+    · <a href="{{ highlight_url }}">{% if highlight.related_work_url %}{{ labels.project.more_demos }}{% else %}{{ labels.project.project }}{% endif %}</a>
   </div>
 </article>

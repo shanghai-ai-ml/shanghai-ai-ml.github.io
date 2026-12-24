@@ -3,37 +3,62 @@ layout: page
 ---
 <h1>{{ page.title }}</h1>
 {% assign publication_lang = page.lang | default: site.lang %}
+{% assign publication_copy = site.data.ui[publication_lang].publication %}
 {% if publication_lang == "zh-CN" %}{% assign zh = true %}{% endif %}
+{% assign listed_publications = site.data.publications | where: "include_in_publications", true %}
+{% assign publication_year_count = listed_publications | map: "year" | uniq | size %}
+{% if zh %}<p class="publication-intro">{{ publication_copy.intro }}</p>{% endif %}
+<p class="publication-summary">{{ listed_publications.size }} {{ publication_copy.total_summary }} {{ publication_year_count }} {{ publication_copy.years_summary }}</p>
 <div id="publication-browser"
-     data-paper="{% if zh %}论文{% else %}Paper{% endif %}"
-     data-code="{% if zh %}代码{% else %}Code{% endif %}"
-     data-project="{% if zh %}项目{% else %}Project{% endif %}"
-     data-empty="{% if zh %}没有符合条件的论文。{% else %}No matching publications.{% endif %}"
-     data-results="{% if zh %}篇论文{% else %}publications{% endif %}">
+     data-paper="{{ publication_copy.paper_link }}"
+     data-code="{{ publication_copy.code_link }}"
+     data-project="{{ publication_copy.project_link }}"
+     data-copy="{{ publication_copy.copy }}"
+     data-copied="{{ publication_copy.copied }}"
+     data-copy-error="{{ publication_copy.copy_error }}"
+     data-downloaded="{{ publication_copy.downloaded }}"
+     data-empty="{{ publication_copy.empty }}"
+     data-results="{{ publication_copy.results }}">
   <form class="publication-filters" hidden>
     <label class="publication-search">
-      {% if zh %}搜索标题、作者或刊会{% else %}Search by title, author, or venue{% endif %}
+      {{ publication_copy.search }}
       <input type="search" name="query">
     </label>
     <label>
-      {% if zh %}研究方向{% else %}Research area{% endif %}
+      {{ publication_copy.area }}
       <select name="area">
-        <option value="">{% if zh %}全部方向{% else %}All areas{% endif %}</option>
+        <option value="">{{ publication_copy.all_areas }}</option>
         {% for area in site.data.research %}<option value="{{ area.id }}">{{ area[publication_lang].title }}</option>{% endfor %}
-        <option value="other">{% if zh %}其他研究{% else %}Other research{% endif %}</option>
+        <option value="other">{{ publication_copy.other }}</option>
       </select>
     </label>
     <label>
-      {% if zh %}年份{% else %}Year{% endif %}
-      <select name="year"><option value="">{% if zh %}全部年份{% else %}All years{% endif %}</option></select>
+      {{ publication_copy.year }}
+      <select name="year"><option value="">{{ publication_copy.all_years }}</option></select>
     </label>
     <label>
-      {% if zh %}刊会{% else %}Venue{% endif %}
-      <select name="venue"><option value="">{% if zh %}全部刊会{% else %}All venues{% endif %}</option></select>
+      {{ publication_copy.venue }}
+      <select name="venue"><option value="">{{ publication_copy.all_venues }}</option></select>
     </label>
-    <label class="selected-filter"><input type="checkbox" name="selected"> {% if zh %}仅精选{% else %}Selected only{% endif %}</label>
-    <p class="publication-status" role="status"></p>
+    <label>
+      {{ publication_copy.author }}
+      <select name="author"><option value="">{{ publication_copy.all_authors }}</option></select>
+    </label>
+    <label>
+      {{ publication_copy.status }}
+      <select name="status">
+        <option value="">{{ publication_copy.all_statuses }}</option>
+        <option value="published">{{ publication_copy.published }}</option>
+        <option value="accepted">{{ publication_copy.accepted }}</option>
+        <option value="preprint">{{ publication_copy.preprint }}</option>
+        <option value="under_review">{{ publication_copy.under_review }}</option>
+      </select>
+    </label>
+    <label class="selected-filter"><input type="checkbox" name="selected"> {{ publication_copy.selected }}</label>
+    <button class="download-bibtex" type="button">{{ publication_copy.download_bibtex }}</button>
+    <p class="publication-status" role="status" aria-live="polite"></p>
+    <p class="export-status" role="status" aria-live="polite"></p>
   </form>
-  <div class="publication-list">{{ content }}</div>
+  <div class="publication-list">{% include publication-list.html %}</div>
 </div>
-<script src="/js/publications.js?v={{ site.time | date: '%s' }}" defer></script>
+<script src="/js/publications.js?v=2" defer></script>

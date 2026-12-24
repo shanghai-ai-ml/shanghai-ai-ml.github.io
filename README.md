@@ -9,13 +9,15 @@ The [research website](https://ai-ml.cn) covers Brain-Computer Interface, Brain-
   <img src="./img/pictures/d.jpg" alt="Building exterior" width="387">
 </p>
 
-The publication list in `pub.md` is shared by both languages. Add space-separated `data-areas` values to a publication's `<li>` to classify it (untagged entries remain under Other research). Both Brain-Computer Interface pages automatically list every paper tagged `bci`, whether or not it is featured. Use `data-selected="true"` for featured papers, `data-project` for a local project slug, and `data-code` when an official code URL is available.
+`_data/publications.json` is the canonical publication dataset used by the English and Chinese publication browsers, research-area lists, recent-publication section, and related-work citations. Each record has a stable `id`, title, authors, venue, year, status, topic areas, and optional paper/code/project links. Allowed statuses are `published`, `accepted`, `preprint`, and `under_review`; records with `include_in_publications: false` support project citations without counting as formal publications. `pub.md` retains the English page metadata and delegates rendering to Jekyll.
 
-The Brain-Inspired AI and AI Agents pages use the same selected-paper filter as the publication browser. Use space-separated `data-selected-areas` values to feature papers in an area without changing their topic classification or featuring them in other areas. The Brain-Inspired AI selection includes the SNN papers and all papers coauthored by Dongqi Han. Use `data-selected-areas="ai-agents"` for work on agent learning, planning, tools, evaluation, and applications.
+Use space-separated `areas` to classify a paper, `selected: true` to feature it in its topic, and `selected_areas` to feature it in additional areas. Use `project_id` to associate a local project and `code_url` when official code is available. The BCI page lists every paper tagged `bci`; the Brain-Inspired AI selection includes SNN papers and work coauthored by Dongqi Han. Use `selected_areas: ["ai-agents"]` for selected agent-learning, planning, tools, evaluation, and application work.
 
 The “Explore earlier and related work” links open paired Markdown pages in `related-work/` and `zh/related-work/` at each research area's `related-work/` subpath. Their shared layout links back to the research area and uses `legacy_en` and `legacy_zh` for the original overviews.
 
-Related-work pages list paper IDs in `papers` in order of first citation. Keep the order identical across languages and cite each ID with `research-citation.html`. `_data/related_papers.yml` stores the short author credit, paper title, venue and year, and an optional URL (otherwise it uses the matching project's paper link). Use `research-illustration.html` to add a 16:9 image with localized alt text and caption for each research theme. These illustrations are conceptual artwork or relationship diagrams, not figures reproduced from the cited papers.
+Related-work pages list citation IDs in `papers` in order of first citation and use `research-citation.html` to link them to the canonical publication records. Keep the order identical across languages. Use `research-illustration.html` to add a 16:9 image with localized alt text and caption. Responsive WebP derivatives and their dimensions are indexed in `_data/image_sizes.json`; after adding or replacing a referenced image, update that index and run `python scripts/build_image_variants.py` (requires Pillow).
+
+The GitHub Actions workflow builds the Jekyll site and runs `python scripts/check_site_data.py --site-dir _site` to validate publication metadata, references, responsive images, and internal links.
 
 ## Preview in VS Code on Windows
 
@@ -25,7 +27,11 @@ Related-work pages list paper IDs in `papers` in order of first citation. Keep t
 
 Use **Ctrl+Shift+B** to start just the server. Open [127.0.0.1:4000](http://127.0.0.1:4000/) in the integrated browser, or in your regular browser. To stop the server, press **Ctrl+C** in its task terminal or run **Tasks: Terminate Task**. Stopping the browser debug session alone does not stop the task.
 
-The preview writes to a dedicated folder under `%TEMP%` and does not overwrite the checked-in site snapshot or change GitHub Pages settings.
+The preview writes to a dedicated folder under `%TEMP%` and does not change GitHub Pages settings.
+
+## Image optimization tools
+
+Install the optional image-generation dependency with `python -m pip install -r requirements-dev.txt`, then regenerate the checked-in WebP sizes with `python scripts/build_image_variants.py`.
 
 ## License
 

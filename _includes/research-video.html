@@ -1,7 +1,10 @@
 {%- assign video_url = include.base_url | append: "static/videos/" | append: include.video.clip | append: ".mp4" -%}
-<video class="research-video" controls playsinline preload="none"
-  aria-label="{{ include.video.label[include.lang] | escape }}"
-  poster="{{ include.base_url }}static/posters/{{ include.video.clip }}.jpg"
-  src="{{ video_url }}">
-  <a href="{{ video_url }}">{{ include.video.label[include.lang] | escape }}</a>
-</video>
+{%- assign poster_url = include.base_url | append: "static/posters/" | append: include.video.clip | append: ".jpg" -%}
+{%- assign related_copy = site.data.ui[include.lang].related -%}
+<div class="research-video-preview">
+  <button type="button" class="research-video-play" data-video-src="{{ video_url }}" data-video-poster="{{ poster_url }}" data-video-error="{{ related_copy.video_error | escape }}" aria-label="{{ related_copy.play }}: {{ include.video.label[include.lang] | escape }}">
+    <img src="{{ poster_url }}" alt="" width="1280" height="720" loading="lazy" decoding="async">
+    <span aria-hidden="true">▶</span>
+  </button>
+  <a class="research-video-fallback" href="{{ include.base_url }}" target="_blank" rel="noopener">{{ related_copy.open_demos }}</a>
+</div>

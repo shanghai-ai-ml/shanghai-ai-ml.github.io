@@ -1,0 +1,150 @@
+en:
+  nav:
+    home: Home
+    news: News
+    publications: Publications
+    about: About Us
+    join: Join Us
+    language: 中文
+  home:
+    explore: Explore Research
+    research: Research Areas
+    learn: Learn more
+    highlights: Research Highlights
+    latest_publications: Latest Publications
+    browse_publications: Browse all publications
+    news: Latest News
+    all_news: All News
+    join: Join Us
+    join_text: Interested in research, internships, or collaboration? Contact our team to learn about current opportunities.
+  research:
+    featured: Featured Project
+    themes: Research Themes
+    related_work: Explore earlier and related work
+    bci_publications: BCI and EEG Publications
+    selected_publications: Selected Publications
+    browse_bci: Browse all BCI and EEG papers
+    browse_selected: Browse selected papers
+  project:
+    paper: Paper
+    code: Code
+    project: Project
+    official: Official project
+    more_demos: More demos
+  publication:
+    search: Search title, author, or venue
+    area: Research area
+    all_areas: All areas
+    other: Other research
+    year: Year
+    all_years: All years
+    venue: Venue
+    all_venues: All venues
+    author: Author
+    all_authors: All authors
+    status: Status
+    all_statuses: All statuses
+    published: Published
+    accepted: Accepted
+    preprint: Preprint
+    under_review: Under review
+    selected: Selected only
+    paper_link: Paper
+    code_link: Code
+    project_link: Project
+    copy: Copy BibTeX
+    copied: Copied
+    copy_error: Copy failed. Select the BibTeX text manually.
+    download_bibtex: Download filtered BibTeX
+    downloaded: BibTeX file created
+    empty: No matching publications.
+    results: publications
+    total_summary: publications across
+    years_summary: years
+    intro: The publication browser and research pages use the same structured records.
+  related:
+    toc: On this page
+    references: References
+    back: Back to
+    archive: Original overview and references
+    view_image: View full-size image
+    close_image: Close image
+    play: Play
+    video_error: The video could not be played. Open the official project site to view the demos.
+    open_demos: Open demos on the official project site
+    research_home: Home
+zh-CN:
+  nav:
+    home: 首页
+    news: 动态
+    publications: 论文发表
+    about: 关于我们
+    join: 加入我们
+    language: English
+  home:
+    explore: 探索研究方向
+    research: 研究方向
+    learn: 了解更多
+    highlights: 代表性研究
+    latest_publications: 最新论文
+    browse_publications: 浏览全部论文
+    news: 最新动态
+    all_news: 全部动态
+    join: 加入我们
+    join_text: 欢迎对科研、实习或合作感兴趣的同学和研究人员联系我们，了解当前机会。
+  research:
+    featured: 代表项目
+    themes: 研究主题
+    related_work: 往期及相关研究
+    bci_publications: 脑机接口与脑电相关论文
+    selected_publications: 精选论文
+    browse_bci: 查看本方向全部论文
+    browse_selected: 查看本方向精选论文
+  project:
+    paper: 论文
+    code: 代码
+    project: 项目
+    official: 官方项目页
+    more_demos: 更多演示
+  publication:
+    search: 搜索标题、作者或刊会
+    area: 研究方向
+    all_areas: 全部方向
+    other: 其他研究
+    year: 年份
+    all_years: 全部年份
+    venue: 刊会
+    all_venues: 全部刊会
+    author: 作者
+    all_authors: 全部作者
+    status: 发表状态
+    all_statuses: 全部状态
+    published: 已发表
+    accepted: 已录用
+    preprint: 预印本
+    under_review: 审稿中
+    selected: 仅精选
+    paper_link: 论文
+    code_link: 代码
+    project_link: 项目
+    copy: 复制 BibTeX
+    copied: 已复制
+    copy_error: 复制失败，请手动选择 BibTeX。
+    download_bibtex: 下载筛选结果的 BibTeX
+    downloaded: BibTeX 文件已生成
+    empty: 没有符合条件的论文。
+    results: 篇论文
+    total_summary: 篇论文，覆盖
+    years_summary: 年
+    intro: 本页与研究方向页面共享结构化论文数据，题目、作者与会议名称保留原文，以确保引用准确。
+  related:
+    toc: 本页目录
+    references: 参考论文
+    back: 返回
+    archive: 原始综述与参考文献
+    view_image: 查看大图
+    close_image: 关闭图片
+    play: 播放
+    video_error: 视频无法播放，请使用官方项目页查看演示。
+    open_demos: 打开官方项目演示
+    research_home: 首页

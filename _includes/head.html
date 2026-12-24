@@ -4,14 +4,55 @@
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<meta name="generator" content="Jekyll">
 
-	<title>{%if page.title %}{{ page.title }}{% else %}{{ site.title }}{% endif %}</title>
-  <meta name="description" content="{%if page.description %}{{ page.description }}{% else %}{{ site.description }}{% endif %}">
+  {% assign page_area = site.data.research | where: "id", page.area | first %}
+  {% assign page_copy = page_area[page.lang] %}
+  {% capture seo_description %}{% if page.description %}{{ page.description }}{% elsif page.intro %}{{ page.intro }}{% elsif page.area %}{{ page_copy.summary }}{% else %}{{ site.description }}{% endif %}{% endcapture %}
+	<title>{%if page.title %}{{ page.title | escape }}{% else %}{{ site.title | escape }}{% endif %}</title>
+  <meta name="description" content="{{ seo_description | strip_html | strip_newlines | truncate: 160 | escape }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
 	{% if page.alternate_url %}
 	<link rel="alternate" hreflang="{% if page.lang == 'zh-CN' %}en{% else %}zh-CN{% endif %}" href="{{ page.alternate_url | absolute_url }}">
+  {% if page.lang == "zh-CN" %}
+  <link rel="alternate" hreflang="zh-CN" href="{{ page.url | absolute_url }}">
+  <link rel="alternate" hreflang="x-default" href="{{ page.alternate_url | absolute_url }}">
+  {% else %}
+  <link rel="alternate" hreflang="en" href="{{ page.url | absolute_url }}">
+  <link rel="alternate" hreflang="x-default" href="{{ page.url | absolute_url }}">
+  {% endif %}
 	{% endif %}
+  <meta property="og:type" content="{% if page.layout == 'research-project' %}article{% else %}website{% endif %}">
+  <meta property="og:title" content="{% if page.title %}{{ page.title | escape }}{% else %}{{ site.title | escape }}{% endif %}">
+  <meta property="og:description" content="{{ seo_description | strip_html | strip_newlines | truncate: 160 | escape }}">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  {% assign share_image = page_area.social_image | default: page_area.image | default: "/img/ai_brain/NeuroLM_model.png" %}
+  {% if page.project %}{% assign project = site.data.projects[page.project] %}{% assign share_image = project.social_image | default: project.image | default: share_image %}{% endif %}
+  <meta property="og:image" content="{{ share_image | absolute_url }}">
+  <meta property="og:image:alt" content="{% if page.title %}{{ page.title | escape }}{% else %}{{ site.title | escape }}{% endif %}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{% if page.title %}{{ page.title | escape }}{% else %}{{ site.title | escape }}{% endif %}">
+  <meta name="twitter:description" content="{{ seo_description | strip_html | strip_newlines | truncate: 160 | escape }}">
+  <meta name="twitter:image" content="{{ share_image | absolute_url }}">
+  <script type="application/ld+json">
+  {% if page.url == "/" or page.url == "/zh/" %}
+  {"@context":"https://schema.org","@type":"ResearchOrganization","name":{{ site.title | jsonify }},"url":{{ site.url | jsonify }},"description":{{ seo_description | strip_html | strip_newlines | jsonify }}}
+  {% elsif page.layout == "research-project" %}
+  {% assign schema_project = site.data.projects[page.project] %}
+  {"@context":"https://schema.org","@type":"ResearchProject","name":{{ schema_project.name | jsonify }},"description":{{ schema_project.summary[page.lang] | jsonify }},"url":{{ page.url | absolute_url | jsonify }},"provider":{"@type":"Organization","name":{{ site.title | jsonify }}}}
+  {% elsif page.layout == "publications" %}
+  {% assign visible_publications = site.data.publications | where: "include_in_publications", true %}
+  {"@context":"https://schema.org","@type":"CollectionPage","name":{{ page.title | default: site.title | jsonify }},"url":{{ page.url | absolute_url | jsonify }},"mainEntity":{"@type":"ItemList","numberOfItems":{{ visible_publications.size }}}}
+  {% else %}
+  {"@context":"https://schema.org","@type":"WebPage","name":{{ page.title | default: site.title | jsonify }},"description":{{ seo_description | strip_html | strip_newlines | jsonify }},"url":{{ page.url | absolute_url | jsonify }},"isPartOf":{"@type":"WebSite","name":{{ site.title | jsonify }},"url":{{ site.url | jsonify }}}}
+  {% endif %}
+  </script>
+  {% unless page.url == "/" or page.url == "/zh/" %}
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":{{ site.title | jsonify }},"item":{{ site.url | append: "/" | jsonify }}},{"@type":"ListItem","position":2,"name":{{ page.title | default: site.title | jsonify }},"item":{{ page.url | absolute_url | jsonify }} }]}
+  </script>
+  {% endunless %}
 
 	<!-- CSS & fonts -->
-	<link rel="stylesheet" href="{{ "/css/main.css" | prepend: site.baseurl | replace: '//', '/' }}">
+	<link rel="stylesheet" href="{{ "/css/main.css?v=2" | prepend: site.baseurl | replace: '//', '/' }}">
 
 	<!-- RSS -->
 	<link href="/atom.xml" type="application/atom+xml" rel="alternate" title="ATOM Feed" />

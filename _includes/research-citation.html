@@ -1,7 +1,7 @@
 {%- for id in page.papers -%}
   {%- if id == include.id -%}
-    {%- assign paper = site.data.related_papers[id] -%}
-    <sup class="research-citation"><a href="#ref-{{ id }}" title="{{ paper[0] | escape }} · {{ paper[2] | escape }}">[{{ forloop.index }}]</a></sup>
+    {%- assign paper = site.data.publications | where: "citation_id", id | first -%}
+    <sup class="research-citation"><a href="#ref-{{ id }}" title="{{ paper.citation_author | default: paper.authors | escape }} · {{ paper.citation_venue | default: paper.venue | escape }}">[{{ forloop.index }}]</a></sup>
     {%- break -%}
   {%- endif -%}
 {%- endfor -%}

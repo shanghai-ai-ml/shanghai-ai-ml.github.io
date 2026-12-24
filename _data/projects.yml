@@ -192,6 +192,7 @@ marla:
   paper: https://www.medrxiv.org/content/10.64898/2026.08.21.26361049v2.full.pdf
   venue: medRxiv 2026 (Preprint)
   image: /img/agent/MARLA_overview.svg
+  social_image: /img/agent/overview.jpg
   image_alt:
     en: MARLA turns a clinical question into a research plan and uses evaluation results to refine experiments run by code agents.
     zh-CN: MARLA 将临床问题转化为研究计划，并根据评估结果调整代码智能体执行的实验。

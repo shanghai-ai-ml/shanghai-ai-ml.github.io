@@ -1,0 +1,29 @@
+{% assign years = site.data.publications | where: "include_in_publications", true | map: "year" | uniq | sort | reverse %}
+{% assign publication_copy = site.data.ui[page.lang].publication %}
+{% for year in years %}
+  {% assign year_papers = site.data.publications | where: "year", year | where: "include_in_publications", true %}
+  <details class="publication-year"{% if forloop.first %} open{% endif %}>
+    <summary id="year-{{ year }}"><span>{{ year }}</span><span>{{ year_papers.size }} {{ publication_copy.results }}</span></summary>
+    <ul class="publication-year-list">
+      {% for paper in year_papers %}
+        <li id="paper-{{ paper.id }}"
+            data-publication-id="{{ paper.id }}"
+            data-title="{{ paper.title | escape }}"
+            data-authors="{{ paper.authors | escape }}"
+            data-venue="{{ paper.venue | escape }}"
+            data-year="{{ paper.year }}"
+            data-status="{{ paper.status }}"
+            {% if paper.areas.size > 0 %}data-areas="{{ paper.areas | join: ' ' }}"{% endif %}
+            {% if paper.selected %}data-selected="true"{% endif %}
+            {% if paper.selected_areas.size > 0 %}data-selected-areas="{{ paper.selected_areas | join: ' ' }}"{% endif %}
+            {% if paper.project_id %}data-project="{{ paper.project_id }}"{% endif %}
+            {% if paper.code_url %}data-code="{{ paper.code_url }}"{% endif %}>
+          {% if paper.paper_url %}<a href="{{ paper.paper_url | escape }}">{{ paper.title | escape }}</a>{% else %}<strong>{{ paper.title | escape }}</strong>{% endif %}
+          <br>{{ paper.authors | escape }}
+          <br>{{ paper.venue | escape }}{% if paper.status == "accepted" %} ({{ publication_copy.accepted }}){% elsif paper.status == "preprint" %} ({{ publication_copy.preprint }}){% elsif paper.status == "under_review" %} ({{ publication_copy.under_review }}){% endif %}
+          <div class="publication-actions"></div>
+        </li>
+      {% endfor %}
+    </ul>
+  </details>
+{% endfor %}

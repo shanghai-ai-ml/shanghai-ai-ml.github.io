@@ -4,12 +4,12 @@
 
   const form = browser.querySelector("form");
   const controls = form.elements;
-  const list = browser.querySelector(".publication-list");
+  const items = Array.from(browser.querySelectorAll(".publication-year-list > li"));
+  const yearSections = Array.from(browser.querySelectorAll(".publication-year"));
   const params = new URLSearchParams(location.search);
   const clean = text => text.replace(/\s+/g, " ").trim();
   const normalize = text => clean(text.normalize("NFKC")).toLowerCase();
-  const base = document.documentElement.lang === "zh-CN" ? "/zh" : "";
-  const areas = new Map(Array.from(controls.area.options, option => [option.value, option.text]));
+  const areaNames = new Map(Array.from(controls.area.options, option => [option.value, option.text]));
 
   function addLink(parent, label, url) {
     if (parent.childNodes.length) parent.append(" · ");
@@ -24,106 +24,136 @@
     return value.replace(/[\\~^&%$#_{}]/g, char => escapes[char] || "\\" + char);
   }
 
-  let citationId = 0;
-  const sections = [];
-  let section;
-  for (const element of list.children) {
-    if (/^H[2-4]$/.test(element.tagName) && /^\d{4}$/.test(clean(element.textContent))) {
-      section = { heading: element, year: clean(element.textContent), lists: [] };
-      sections.push(section);
-    } else if (section && element.tagName === "UL") {
-      const entries = Array.from(element.children, item => {
-        const segments = [""];
-        for (const node of item.childNodes) {
-          if (node.nodeName === "BR") segments.push("");
-          else if (node.nodeType !== Node.COMMENT_NODE) segments[segments.length - 1] += node.textContent;
-        }
-        const [title, authors = "", publication = ""] = segments.map(clean);
-        const acronym = publication.match(/\(([A-Za-z][A-Za-z0-9 .&/-]{1,28})\)/);
-        const venue = acronym ? acronym[1] : clean(publication.split(/[,.;]?\s+20\d{2}\b|,\s*(?:Vol\.|Volume\b)/i)[0]);
-        const tags = item.dataset.areas ? item.dataset.areas.split(" ") : ["other"];
-        const paper = item.querySelector("a[href]");
-        const selected = item.hasAttribute("data-selected");
-        const selectedAreas = item.dataset.selectedAreas ? item.dataset.selectedAreas.split(" ") : [];
-        const actions = document.createElement("div");
-        actions.className = "publication-actions";
-        const labels = tags.filter(tag => tag !== "other").map(tag => areas.get(tag));
-        if (labels.length) actions.append(labels.join(" / "));
-        if (paper) addLink(actions, browser.dataset.paper, paper.href);
-        if (item.dataset.code) addLink(actions, browser.dataset.code, item.dataset.code);
-        if (item.dataset.project) addLink(actions, browser.dataset.project, `${base}/projects/${item.dataset.project}/`);
-        if (authors) {
-          const citation = document.createElement("details");
-          const summary = document.createElement("summary");
-          const pre = document.createElement("pre");
-          const authorList = authors.replace(/[.;]$/, "").split(/,\s*(?:and\s+)?|\s+and\s+/i);
-          const fields = [
-            `  title = {${bibEscape(title)}}`,
-            `  author = {${authorList.map(bibEscape).join(" and ")}}`,
-            `  year = {${section.year}}`
-          ];
-          if (venue) fields.push(`  howpublished = {${bibEscape(venue)}}`);
-          if (paper) fields.push(`  url = {${bibEscape(paper.href)}}`);
-          summary.textContent = "BibTeX";
-          pre.textContent = `@misc{aiml${section.year}-${++citationId},\n${fields.join(",\n")}\n}`;
-          citation.append(summary, pre);
-          actions.append(citation);
-        }
-        item.append(actions);
-        return { item, venue, tags, selected, selectedAreas, text: normalize(`${title} ${authors} ${publication}`) };
-      });
-      section.lists.push({ element, entries });
-    }
-  }
-  if (!sections.length) return;
+  const records = items.map(item => {
+    const { publicationId, title, authors, venue, year, status, project, code, areas, selectedAreas } = item.dataset;
+    const tags = areas ? areas.split(" ") : ["other"];
+    const selectedFor = selectedAreas ? selectedAreas.split(" ") : [];
+    const link = item.querySelector(":scope > a[href]");
+    const actions = item.querySelector(".publication-actions");
+    const labels = tags.filter(tag => tag !== "other").map(tag => areaNames.get(tag)).filter(Boolean);
+    if (labels.length) actions.append(labels.join(" / "));
+    if (link) addLink(actions, browser.dataset.paper, link.href);
+    if (code) addLink(actions, browser.dataset.code, code);
+    if (project) addLink(actions, browser.dataset.project, `${document.documentElement.lang === "zh-CN" ? "/zh" : ""}/projects/${project}/`);
 
+    const details = document.createElement("details");
+    const summary = document.createElement("summary");
+    const pre = document.createElement("pre");
+    const copy = document.createElement("button");
+    const authorsList = authors.replace(/[.;]$/, "").split(/,\s*(?:and\s+)?|\s+and\s+/i).filter(Boolean);
+    const fields = [
+      `  title = {${bibEscape(title)}}`,
+      `  author = {${authorsList.map(bibEscape).join(" and ")}}`,
+      `  year = {${year}}`
+    ];
+    if (venue) fields.push(`  howpublished = {${bibEscape(venue)}}`);
+    if (link) fields.push(`  url = {${bibEscape(link.href)}}`);
+    const citation = `@misc{aiml${publicationId},\n${fields.join(",\n")}\n}`;
+    summary.textContent = "BibTeX";
+    pre.textContent = citation;
+    copy.type = "button";
+    copy.className = "copy-bibtex";
+    copy.textContent = browser.dataset.copy;
+    copy.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(citation);
+        copy.textContent = browser.dataset.copied;
+      } catch {
+        copy.textContent = browser.dataset.copyError;
+      }
+    });
+    details.append(summary, pre, copy);
+    actions.append(details);
+
+    return {
+      item,
+      year,
+      section: item.closest(".publication-year"),
+      venue,
+      status,
+      tags,
+      selectedFor,
+      selected: item.hasAttribute("data-selected"),
+      authorNames: authors.split(/,\s*(?:and\s+)?|\s+and\s+/i).map(name => clean(name)),
+      text: normalize(`${title} ${authors} ${venue}`),
+      citation
+    };
+  });
+
+  const years = new Set();
   const venues = new Set();
-  for (const { year, lists } of sections) {
-    controls.year.add(new Option(year, year));
-    for (const { entries } of lists) {
-      for (const { venue } of entries) if (venue) venues.add(venue);
-    }
+  const authors = new Set();
+  for (const record of records) {
+    years.add(record.year);
+    if (record.venue) venues.add(record.venue);
+    for (const name of record.authorNames) if (name) authors.add(name);
   }
-  for (const venue of Array.from(venues).sort((a, b) => a.localeCompare(b))) {
-    controls.venue.add(new Option(venue, venue));
-  }
-  for (const name of ["area", "year", "venue"]) {
+  for (const year of Array.from(years).sort((a, b) => b.localeCompare(a))) controls.year.add(new Option(year, year));
+  for (const venue of Array.from(venues).sort((a, b) => a.localeCompare(b))) controls.venue.add(new Option(venue, venue));
+  for (const author of Array.from(authors).sort((a, b) => a.localeCompare(b))) controls.author.add(new Option(author, author));
+
+  for (const name of ["area", "year", "venue", "author", "status"]) {
     const value = params.get(name);
     if (Array.from(controls[name].options).some(option => option.value === value)) controls[name].value = value;
   }
   controls.query.value = params.get("query") || "";
   controls.selected.checked = params.get("selected") === "1";
 
+  function syncUrl() {
+    const next = new URLSearchParams();
+    for (const name of ["area", "year", "venue", "author", "status"]) {
+      if (controls[name].value) next.set(name, controls[name].value);
+    }
+    if (controls.query.value.trim()) next.set("query", controls.query.value.trim());
+    if (controls.selected.checked) next.set("selected", "1");
+    const query = next.toString();
+    history.replaceState(null, "", `${location.pathname}${query ? `?${query}` : ""}${location.hash}`);
+  }
+
   function filter() {
-    const words = normalize(controls.query.value).split(" ");
+    const words = normalize(controls.query.value).split(" ").filter(Boolean);
     const area = controls.area.value;
     let total = 0;
-    for (const { heading, year, lists } of sections) {
-      let sectionCount = 0;
-      for (const { element, entries } of lists) {
-        let listCount = 0;
-        for (const entry of entries) {
-          const matchesArea = !area || entry.tags.includes(area);
-          const selectedForArea = area ? entry.selectedAreas.includes(area) : entry.selectedAreas.length > 0;
-          const matchesSelection = selectedForArea || (matchesArea && entry.selected);
-          const visible = (!controls.year.value || year === controls.year.value)
-            && (controls.selected.checked ? matchesSelection : matchesArea)
-            && (!controls.venue.value || entry.venue === controls.venue.value)
-            && words.every(word => entry.text.includes(word));
-          entry.item.hidden = !visible;
-          if (visible) listCount++;
-        }
-        element.hidden = listCount === 0;
-        sectionCount += listCount;
-      }
-      heading.hidden = sectionCount === 0;
-      total += sectionCount;
+    for (const record of records) {
+      const selectedForArea = area ? record.selectedFor.includes(area) || (record.selected && record.tags.includes(area))
+        : record.selectedFor.length > 0 || record.selected;
+      const matchesArea = !area || record.tags.includes(area);
+      const visible = (controls.selected.checked ? selectedForArea : matchesArea)
+        && (!controls.year.value || record.year === controls.year.value)
+        && (!controls.venue.value || record.venue === controls.venue.value)
+        && (!controls.author.value || record.authorNames.includes(controls.author.value))
+        && (!controls.status.value || record.status === controls.status.value)
+        && words.every(word => record.text.includes(word));
+      record.item.hidden = !visible;
+      if (visible) total++;
+    }
+    const filtered = Boolean(area || controls.year.value || controls.venue.value || controls.author.value
+      || controls.status.value || controls.query.value.trim() || controls.selected.checked);
+    for (const section of yearSections) {
+      const hasResults = Array.from(section.querySelectorAll(".publication-year-list > li")).some(item => !item.hidden);
+      section.hidden = !hasResults;
+      if (hasResults && filtered) section.open = true;
     }
     form.querySelector("[role=status]").textContent = total ? `${total} ${browser.dataset.results}` : browser.dataset.empty;
+    syncUrl();
   }
 
   form.addEventListener("submit", event => event.preventDefault());
   form.addEventListener("input", filter);
+  form.querySelector(".download-bibtex").addEventListener("click", () => {
+    const visible = records.filter(record => !record.item.hidden);
+    if (!visible.length) return;
+    const file = new Blob([visible.map(record => record.citation).join("\n\n") + "\n"], { type: "application/x-bibtex;charset=utf-8" });
+    const url = URL.createObjectURL(file);
+    const link = document.createElement("a");
+    link.href = url;
+    link.download = "msra-shanghai-ai-ml-publications.bib";
+    document.body.append(link);
+    link.click();
+    link.remove();
+    window.setTimeout(() => URL.revokeObjectURL(url), 1000);
+    form.querySelector(".export-status").textContent = `${visible.length} ${browser.dataset.downloaded}`;
+  });
   form.hidden = false;
   filter();
 })();

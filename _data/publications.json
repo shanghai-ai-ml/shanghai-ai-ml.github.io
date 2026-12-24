@@ -1,0 +1,2355 @@
+[
+  {
+    "id": "2027-visualizing-the-invisible-generative-visual-grounding-empowers-universal",
+    "year": 2027,
+    "title": "Visualizing the Invisible: Generative Visual Grounding Empowers Universal EEG Understanding in MLLMs",
+    "authors": "Jun-Yu Pan, Enze Zhang, Bao-liang Lu, Wei-Long Zheng, Dongsheng Li, Yansen Wang.",
+    "venue": "The Fifteenth International Conference on Learning Representations (ICLR)",
+    "status": "accepted",
+    "areas": [
+      "bci"
+    ],
+    "selected": true,
+    "paper_url": "https://openreview.net/pdf?id=7Hlf4ThBes",
+    "include_in_publications": true,
+    "citation_id": "gvg",
+    "citation_author": "Pan et al.",
+    "citation_venue": "ICLR 2027"
+  },
+  {
+    "id": "2027-from-static-descriptions-to-state-dynamics-multi-scale-pretraining-for-e",
+    "year": 2027,
+    "title": "From Static Descriptions to State Dynamics: Multi-Scale Pretraining for EEG Transfer",
+    "authors": "Jun-Yu Pan, Ruicheng Yin, Yansen Wang, Bao-liang Lu, Dongsheng Li, Wei-Long Zheng.",
+    "venue": "The Fifteenth International Conference on Learning Representations (ICLR)",
+    "status": "accepted",
+    "areas": [
+      "bci"
+    ],
+    "selected": false,
+    "paper_url": "https://openreview.net/pdf?id=GHdqwWT2Rp",
+    "include_in_publications": true,
+    "citation_id": "eeg-transfer",
+    "citation_author": "Pan et al.",
+    "citation_venue": "ICLR 2027"
+  },
+  {
+    "id": "2027-safe-at-one-loop-risky-at-another-aligning-safety-across-recurrent-depth",
+    "year": 2027,
+    "title": "Safe at One Loop, Risky at Another: Aligning Safety Across Recurrent Depths in Looped Language Models",
+    "authors": "Yi Wang, Xiuyuan Qi, Dongqi Han, Dongsheng Li, Wenjie Wang.",
+    "venue": "The Fifteenth International Conference on Learning Representations (ICLR)",
+    "status": "accepted",
+    "selected": false,
+    "selected_areas": [
+      "brain-inspired-ai"
+    ],
+    "paper_url": "https://openreview.net/pdf?id=EAhhvhCKgs",
+    "include_in_publications": true
+  },
+  {
+    "id": "2027-safety-alignment-for-agents-via-hindsight-and-foresight-distillation-tre",
+    "year": 2027,
+    "title": "Safety Alignment for Agents via Hindsight and Foresight Distillation Tree",
+    "authors": "JianKui Zhou, Mingzhe Han, Dongsheng Li, Hansu Gu, Peng Zhang, Jing Yao, Xiaoyuan Yi, Jiahao Liu, Ning Gu, Zheng Wen, Tun Lu.",
+    "venue": "The Fifteenth International Conference on Learning Representations (ICLR)",
+    "status": "accepted",
+    "areas": [
+      "ai-agents"
+    ],
+    "selected": false,
+    "selected_areas": [
+      "ai-agents"
+    ],
+    "paper_url": "https://openreview.net/pdf?id=q4e7geBr2y",
+    "include_in_publications": true,
+    "citation_id": "hfd-tree",
+    "citation_author": "Zhou et al.",
+    "citation_venue": "ICLR 2027"
+  },
+  {
+    "id": "2027-historical-self-repair-for-federated-learning-with-delayed-detection-of",
+    "year": 2027,
+    "title": "Historical Self-Repair for Federated Learning with Delayed Detection of Noisy Labels",
+    "authors": "Mingzhe Han, JianKui Zhou, Dongsheng Li, Hansu Gu, Jiahao Liu, Peng Zhang, Ning Gu, Tun Lu.",
+    "venue": "The Fifteenth International Conference on Learning Representations (ICLR)",
+    "status": "accepted",
+    "selected": false,
+    "paper_url": "https://openreview.net/pdf?id=PHOgz5cVMs",
+    "include_in_publications": true
+  },
+  {
+    "id": "2026-what-are-key-factors-for-updates-in-rl-for-llm-reasoning",
+    "year": 2026,
+    "title": "What are Key Factors for Updates in RL for LLM Reasoning?",
+    "authors": "Peidong Wang, Demi Ruohan Wang, Xufang Luo, Jiahang Xu, Xiaocui Yang, Shi Feng, Yuqing Yang, Dongsheng Li.",
+    "venue": "The Fortieth Conference on Neural Information Processing Systems (NeurIPS)",
+    "status": "published",
+    "areas": [
+      "ai-agents"
+    ],
+    "selected": false,
+    "paper_url": "https://openreview.net/pdf?id=8sh5hzkCxK",
+    "include_in_publications": true
+  },
+  {
+    "id": "2026-rebellious-student-reversing-teacher-signals-for-reasoning-exploration-w",
+    "year": 2026,
+    "title": "Rebellious Student: Reversing Teacher Signals for Reasoning Exploration with Self-Distilled RLVR",
+    "authors": "Jeonghye Kim, Jiwon Jeon, Dongsheng Li, Yuqing Yang.",
+    "venue": "The Fortieth Conference on Neural Information Processing Systems (NeurIPS)",
+    "status": "published",
+    "areas": [
+      "ai-agents"
+    ],
+    "selected": false,
+    "paper_url": "https://openreview.net/pdf?id=fPPlV9ktuR",
+    "include_in_publications": true
+  },
+  {
+    "id": "2026-weavebench-a-long-horizon-real-world-benchmark-for-computer-use-agents-w",
+    "year": 2026,
+    "title": "WeaveBench: A Long-Horizon, Real-World Benchmark for Computer-Use Agents with Hybrid Interfaces",
+    "authors": "Wanli Li, Bowen Zhou, Yunyao Yu, Zhou Xu, Yifan Yang, Dongsheng Li, Caihua Shan.",
+    "venue": "The 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+    "status": "published",
+    "areas": [
+      "ai-agents"
+    ],
+    "selected": true,
+    "project_id": "weavebench",
+    "paper_url": "https://arxiv.org/abs/2606.09426",
+    "include_in_publications": true,
+    "citation_id": "weavebench",
+    "citation_author": "Li et al.",
+    "citation_venue": "EMNLP 2026"
+  },
+  {
+    "id": "2026-medcua-bench-a-screenshot-only-benchmark-for-clinical-computer-use-agent",
+    "year": 2026,
+    "title": "MedCUA-Bench: A Screenshot-Only Benchmark for Clinical Computer-Use Agents",
+    "authors": "Jia Yu, Zilong Wang, Xinyang Jiang, Dongsheng Li, Shuo Wang.",
+    "venue": "Findings of the Association for Computational Linguistics: EMNLP (EMNLP Findings)",
+    "status": "published",
+    "areas": [
+      "ai-agents"
+    ],
+    "selected": true,
+    "paper_url": "https://openreview.net/forum?id=gC1m98w7cq",
+    "include_in_publications": true,
+    "citation_id": "medcua",
+    "citation_author": "Yu et al.",
+    "citation_venue": "EMNLP Findings 2026"
+  },
+  {
+    "id": "2026-why-does-self-distillation-sometimes-degrade-the-reasoning-capability-of",
+    "year": 2026,
+    "title": "Why Does Self-Distillation (Sometimes) Degrade the Reasoning Capability of LLMs?",
+    "authors": "Jeonghye Kim, Xufang Luo, Minbeom Kim, Sangmook Lee, Dohyung Kim, Jiwon Jeon, Dongsheng Li, Yuqing Yang.",
+    "venue": "The Third Conference on Language Modeling (COLM)",
+    "status": "published",
+    "areas": [
+      "ai-agents"
+    ],
+    "selected": false,
+    "paper_url": "https://openreview.net/forum?id=Az7guis46K",
+    "include_in_publications": true
+  },
+  {
+    "id": "2026-improving-diffusion-planners-by-self-supervised-action-gating-with-energ",
+    "year": 2026,
+    "title": "Improving Diffusion Planners by Self-Supervised Action Gating with Energies",
+    "authors": "Yuan Lu, Dongqi Han, Yansen Wang, Dongsheng Li.",
+    "venue": "The Forty-third International Conference on Machine Learning (ICML)",
+    "status": "published",
+    "areas": [
+      "ai-agents"
+    ],
+    "selected": false,
+    "selected_areas": [
+      "brain-inspired-ai"
+    ],
+    "project_id": "sage",
+    "paper_url": "https://openreview.net/forum?id=tLW4Tc7Zn9",
+    "include_in_publications": true,
+    "citation_id": "sage",
+    "citation_author": "Lu et al.",
+    "citation_venue": "ICML 2026"
+  },
+  {
+    "id": "2026-kuramoto-oscillatory-phase-encoding-neuro-inspired-synchronization-for-i",
+    "year": 2026,
+    "title": "Kuramoto Oscillatory Phase Encoding: Neuro-inspired Synchronization for Improved Learning Efficiency",
+    "authors": "Mingqing Xiao, Yansen Wang, Dongqi Han, Caihua Shan, Dongsheng Li.",
+    "venue": "The Forty-third International Conference on Machine Learning (ICML)",
+    "status": "published",
+    "areas": [
+      "brain-inspired-ai"
+    ],
+    "selected": true,
+    "project_id": "kope",
+    "paper_url": "https://openreview.net/forum?id=1rSqVUl7l3",
+    "include_in_publications": true,
+    "citation_id": "kope",
+    "citation_author": "Xiao et al.",
+    "citation_venue": "ICML 2026"
+  },
+  {
+    "id": "2026-mitigating-plasticity-loss-through-architectural-design-in-continual-lea",
+    "year": 2026,
+    "title": "Mitigating Plasticity Loss through Architectural Design in Continual Learning",
+    "authors": "Niklas Koeppe, Luiz Felipe Vecchietti, Dongqi Han, Dongsheng Li, Sang Wan Lee.",
+    "venue": "The Forty-third International Conference on Machine Learning (ICML)",
+    "status": "published",
+    "areas": [
+      "brain-inspired-ai"
+    ],
+    "selected": false,
+    "selected_areas": [
+      "brain-inspired-ai"
+    ],
+    "paper_url": "https://openreview.net/forum?id=pAhGjPOlwy",
+    "include_in_publications": true,
+    "citation_id": "plasticity",
+    "citation_author": "Koeppe et al.",
+    "citation_venue": "ICML 2026"
+  },
+  {
+    "id": "2026-stabilized-supralinear-networks-learn-to-switch-coding-strategies-balanc",
+    "year": 2026,
+    "title": "Stabilized Supralinear Networks Learn to Switch Coding Strategies Balancing Cost and Performance",
+    "authors": "Haoyu Albert Wang, Wei P. Dai, Jialun Ma, Jiawei Zhang, Jinqi Liu, Mingchen Jiang, Mingqing Xiao, Yansen Wang, Dongqi Han, Dongsheng Li, Yuguo Yu.",
+    "venue": "The Forty-third International Conference on Machine Learning (ICML)",
+    "status": "published",
+    "areas": [
+      "brain-inspired-ai"
+    ],
+    "selected": false,
+    "selected_areas": [
+      "brain-inspired-ai"
+    ],
+    "paper_url": "https://openreview.net/forum?id=fPX6A4us61",
+    "include_in_publications": true,
+    "citation_id": "supralinear",
+    "citation_author": "Wang et al.",
+    "citation_venue": "ICML 2026"
+  },
+  {
+    "id": "2026-alloc-moe-budget-aware-expert-activation-allocation-for-efficient-mixtur",
+    "year": 2026,
+    "title": "Alloc-MoE: Budget-Aware Expert Activation Allocation for Efficient Mixture-of-Experts Inference",
+    "authors": "Baihui Liu, Kaiyuan Tian, Wei Wang, Zhaoning Zhang, Linbo Qiao, Dongsheng Li.",
+    "venue": "The 64th Annual Meeting of the Association for Computational Linguistics (ACL)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://arxiv.org/abs/2604.08133",
+    "include_in_publications": true
+  },
+  {
+    "id": "2026-grass-gradient-based-adaptive-layer-wise-importance-sampling-for-memory",
+    "year": 2026,
+    "title": "GRASS: Gradient-based Adaptive Layer-wise Importance Sampling for Memory-efficient Large Language Model Fine-tuning",
+    "authors": "Kaiyuan Tian, Yu Tang, Gongqingjian Jiang, Baihui Liu, Yifu Gao, Xialin Su, Linbo Qiao, Dongsheng Li.",
+    "venue": "Findings of the 64th Annual Meeting of the Association for Computational Linguistics (ACL Findings)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://arxiv.org/abs/2604.07808",
+    "include_in_publications": true
+  },
+  {
+    "id": "2026-unigcrec-unified-user-item-quantization-for-generative-cross-domain-reco",
+    "year": 2026,
+    "title": "UniGCRec: Unified User-Item Quantization for Generative Cross-Domain Recommendation",
+    "authors": "Chaoyue Ding, Jiahao Liu, Dongsheng Li, Shengkang Gu, Hansu Gu, Peng Zhang, Ning Gu, Tun Lu.",
+    "venue": "The 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://openreview.net/forum?id=CWqJ77eZGV",
+    "include_in_publications": true
+  },
+  {
+    "id": "2026-drift-aware-incremental-token-adaptation-with-collaborative-semantics-fo",
+    "year": 2026,
+    "title": "Drift-Aware Incremental Token Adaptation with Collaborative Semantics for Generative Recommendation",
+    "authors": "Yuebo Feng, Jiahao Liu, Mingzhe Han, Dongsheng Li, Hansu Gu, Peng Zhang, Tun Lu, Ning Gu.",
+    "venue": "The 49th International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://openreview.net/forum?id=LEGQcEZPd2",
+    "include_in_publications": true
+  },
+  {
+    "id": "2026-llm-based-user-simulation-for-low-knowledge-shilling-attacks-on-recommen",
+    "year": 2026,
+    "title": "LLM-Based User Simulation for Low-Knowledge Shilling Attacks on Recommender Systems",
+    "authors": "Shengkang Gu, Jiahao Liu, Dongsheng Li, Guangping Zhang, Mingzhe Han, Hansu Gu, Peng Zhang, Ning Gu, Li Shang, Tun Lu.",
+    "venue": "The 19th ACM International Conference on Web Search and Data Mining (WSDM)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://arxiv.org/abs/2505.13528",
+    "include_in_publications": true
+  },
+  {
+    "id": "2026-rethinking-flexible-graph-similarity-computation-one-step-alignment-with",
+    "year": 2026,
+    "title": "Rethinking Flexible Graph Similarity Computation: One-step Alignment with Global Guidance",
+    "authors": "Zhouyang Liu, Ning Liu, Yixin Chen, Jiezhong He, Shuai Ma, Dongsheng Li.",
+    "venue": "IEEE International Conference on Data Engineering (ICDE)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://arxiv.org/abs/2504.06533",
+    "include_in_publications": true
+  },
+  {
+    "id": "2026-stability-and-generalization-for-decentralized-markov-sgd",
+    "year": 2026,
+    "title": "Stability and Generalization for Decentralized Markov SGD",
+    "authors": "Jiahuan Wang, Ziqing Wen, Ping Luo, Dongsheng Li, Tao Sun.",
+    "venue": "The 35th International Joint Conference on Artificial Intelligence (IJCAI)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://arxiv.org/abs/2605.01701",
+    "include_in_publications": true
+  },
+  {
+    "id": "2026-federated-parameter-efficient-selective-fine-tuning-for-vision-language",
+    "year": 2026,
+    "title": "Federated Parameter-Efficient Selective Fine-Tuning for Vision-Language Models via Global-Local Masking",
+    "authors": "Wentao Gu, Xinyang Jiang, Junyao Gao, Yuhao Xue, Dongsheng Li, Yanwei Fu, Cairong Zhao.",
+    "venue": "ACM Multimedia (MM)",
+    "status": "published",
+    "selected": false,
+    "include_in_publications": true
+  },
+  {
+    "id": "2026-dynamic-feature-embedding-communication-via-codebook-distillation-for-fe",
+    "year": 2026,
+    "title": "Dynamic Feature-Embedding Communication via Codebook Distillation for Federated Recommendation",
+    "authors": "Mingzhe Han, Jiahao Liu, Dongsheng Li, Jiankui Zhou, Yaqiong Li, Hansu Gu, Peng Zhang, Ning Gu, Tun Lu.",
+    "venue": "The 35th ACM International Conference on Information and Knowledge Management (CIKM)",
+    "status": "published",
+    "selected": false,
+    "include_in_publications": true
+  },
+  {
+    "id": "2026-fedhur-learning-hierarchical-utility-guided-client-relations-for-persona",
+    "year": 2026,
+    "title": "FedHUR: Learning Hierarchical Utility-Guided Client Relations for Personalized Federated Recommendation",
+    "authors": "Mingzhe Han, Jiahao Liu, Dongsheng Li, Jiankui Zhou, Hansu Gu, Peng Zhang, Ning Gu, Tun Lu.",
+    "venue": "The 35th ACM International Conference on Information and Knowledge Management (CIKM)",
+    "status": "published",
+    "selected": false,
+    "include_in_publications": true
+  },
+  {
+    "id": "2026-user-controlled-intent-layers-for-llm-mediated-personalization-a-researc",
+    "year": 2026,
+    "title": "User-Controlled Intent Layers for LLM-Mediated Personalization: A Research Agenda for Recommender Systems",
+    "authors": "Jiahao Liu, Mingzhe Han, Guanming Liu, Weihang Wang, Dongsheng Li, Hansu Gu, Peng Zhang, Tun Lu, Ning Gu.",
+    "venue": "The 20th ACM Conference on Recommender Systems (RecSys)",
+    "status": "published",
+    "selected": false,
+    "include_in_publications": true
+  },
+  {
+    "id": "2026-an-integrated-artificial-intelligence-framework-for-nanomedicine-enginee",
+    "year": 2026,
+    "title": "An Integrated Artificial Intelligence Framework for Nanomedicine Engineering",
+    "authors": "Meichen Dong, Qin Luo, Xinyi Ding, Chaoqi Lu, Ru Zhang, Qingqing Tan, Zhiqing Pang, Defang Ouyang, Dongsheng Li, Jiaxuan Xia, Jianxin Wang.",
+    "venue": "Advanced Science",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://doi.org/10.1002/advs.78125",
+    "include_in_publications": true
+  },
+  {
+    "id": "2026-neural-value-alignment-human-ai-collaboration-under-goal-action-ambiguit",
+    "year": 2026,
+    "title": "Neural Value Alignment: Human-AI Collaboration Under Goal-Action Ambiguity",
+    "authors": "Xin Xu, Yansen Wang, Dongqi Han, Dongsheng Li, Sang Wan Lee.",
+    "venue": "IEEE Transactions on Cybernetics (TCYB)",
+    "status": "accepted",
+    "areas": [
+      "ai-agents",
+      "bci"
+    ],
+    "selected": false,
+    "selected_areas": [
+      "brain-inspired-ai"
+    ],
+    "include_in_publications": true
+  },
+  {
+    "id": "2026-dementia-etiology-diagnosis-via-collaborative-meta-knowledge-enhancement",
+    "year": 2026,
+    "title": "Dementia Etiology Diagnosis via Collaborative Meta Knowledge Enhancement",
+    "authors": "Siyuan Du, Mengxi Chen, Xinyang Jiang, Zilong Wang, Jiangchao Yao, Dongsheng Li, Ya Zhang, Lili Qiu, Yanfeng Wang.",
+    "venue": "IEEE Transactions on Medical Imaging (TMI)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://arxiv.org/abs/2607.22770",
+    "include_in_publications": true
+  },
+  {
+    "id": "2026-a-disease-centric-vision-language-foundation-model-for-precision-oncolog",
+    "year": 2026,
+    "title": "A disease-centric vision-language foundation model for precision oncology in kidney cancer",
+    "authors": "Yuhui Tao, Zhongwei Zhao, Zilong Wang, Xufang Luo, Feng Chen, Kang Wang, Chuanfu Wu, Xue Zhang, Shaoting Zhang, Jiaxi Yao, Xingwei Jin, Xinyang Jiang, Yifan Yang, Dongsheng Li, Lili Qiu, Zhiqiang Shao, Jianming Guo, Nengwang Yu, Ying Xiong, Shuo Wang.",
+    "venue": "Nature Communications",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://www.nature.com/articles/s41467-026-74175-w",
+    "include_in_publications": true
+  },
+  {
+    "id": "2026-mitigating-algorithmic-unfairness-arising-from-forgetfulness-of-medical",
+    "year": 2026,
+    "title": "Mitigating algorithmic unfairness arising from forgetfulness of medical records in clinical artificial intelligence",
+    "authors": "Yixuan Chen, Anshul Thakur, Andrew A. S. Soltan, Yifei Shen, Dongsheng Li, Mingzhi Dong, Li Shang, David A. Clifton, Yujiang Wang.",
+    "venue": "Nature Communications",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://www.nature.com/articles/s41467-026-72601-7",
+    "include_in_publications": true
+  },
+  {
+    "id": "2026-dual-granularity-sinkhorn-distillation-for-enhanced-learning-from-long-t",
+    "year": 2026,
+    "title": "Dual-granularity Sinkhorn Distillation for Enhanced Learning from Long-Tailed Noisy Data",
+    "authors": "Feng Hong, Yu Huang, Zihua Zhao, Zhihan Zhou, Jiangchao Yao, Dongsheng Li, Ya Zhang, Yanfeng Wang.",
+    "venue": "Machine Learning (ML)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://link.springer.com/article/10.1007/s10994-025-06987-8",
+    "include_in_publications": true
+  },
+  {
+    "id": "2026-person-identity-shift-for-privacy-preserving-person-re-identification",
+    "year": 2026,
+    "title": "Person Identity Shift for Privacy-Preserving Person Re-identification",
+    "authors": "Shuguang Dou, Xinyang Jiang, Qingsong Zhao, Yansen Wang, Dongsheng Li, Cairong Zhao.",
+    "venue": "Science China Information Sciences (SCIS)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://link.springer.com/article/10.1007/s11432-023-4583-x",
+    "include_in_publications": true
+  },
+  {
+    "id": "2026-prompt-disentanglement-via-language-guidance-and-representation-alignmen",
+    "year": 2026,
+    "title": "Prompt Disentanglement via Language Guidance and Representation Alignment for Domain Generalization",
+    "authors": "De Cheng, Zhipeng Xu, Xinyang Jiang, Dongsheng Li, Nannan Wang, Xinbo Gao.",
+    "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://arxiv.org/abs/2507.02288",
+    "include_in_publications": true
+  },
+  {
+    "id": "2026-actprompt-in-domain-feature-adaptation-via-action-cues-for-video-tempora",
+    "year": 2026,
+    "title": "ActPrompt: In-Domain Feature Adaptation via Action Cues for Video Temporal Grounding",
+    "authors": "Yubin Wang, Xinyang Jiang, De Cheng, Dongsheng Li, Cairong Zhao.",
+    "venue": "IEEE Transactions on Image Processing (TIP)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://arxiv.org/abs/2408.06622",
+    "include_in_publications": true
+  },
+  {
+    "id": "2026-exploring-interpretability-for-visual-prompt-tuning-with-cross-layer-con",
+    "year": 2026,
+    "title": "Exploring Interpretability for Visual Prompt Tuning with Cross-layer Concepts",
+    "authors": "Yubin Wang, XINYANG JIANG, De Cheng, Xiangqian Zhao, Zilong Wang, Dongsheng Li, Cairong Zhao.",
+    "venue": "The Fourteenth International Conference on Learning Representations (ICLR)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://openreview.net/pdf?id=NHP2Y8IVMU",
+    "include_in_publications": true
+  },
+  {
+    "id": "2026-trade-in-minutes-rationality-driven-agentic-system-for-quantitative-fina",
+    "year": 2026,
+    "title": "Trade in Minutes! Rationality-Driven Agentic System for Quantitative Financial Trading",
+    "authors": "Zifan Song, Kaitao Song, Guosheng Hu, Ding Qi, Junyao Gao, Xiaohua Wang, Dongsheng Li, Cairong Zhao.",
+    "venue": "The Fourteenth International Conference on Learning Representations (ICLR)",
+    "status": "published",
+    "areas": [
+      "ai-agents"
+    ],
+    "selected": false,
+    "selected_areas": [
+      "ai-agents"
+    ],
+    "paper_url": "https://openreview.net/pdf?id=ROEwZAxqyS",
+    "include_in_publications": true,
+    "citation_id": "timi",
+    "citation_author": "Song et al.",
+    "citation_venue": "ICLR 2026"
+  },
+  {
+    "id": "2026-joint-adaptation-of-uni-modal-foundation-models-for-multi-modal-alzheime",
+    "year": 2026,
+    "title": "Joint Adaptation of Uni-modal Foundation Models for Multi-modal Alzheimer's Disease Diagnosis",
+    "authors": "Wentao Gu, Yuquan Li, XINYANG JIANG, Zilong Wang, Dongsheng Li, Zehui Li, Zijian Dong, Cairong Zhao.",
+    "venue": "The Fourteenth International Conference on Learning Representations (ICLR)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://openreview.net/pdf?id=gPTjQxC74G",
+    "include_in_publications": true
+  },
+  {
+    "id": "2026-online-pseudo-zeroth-order-training-of-neuromorphic-spiking-neural-netwo",
+    "year": 2026,
+    "title": "Online Pseudo-Zeroth-Order Training of Neuromorphic Spiking Neural Networks",
+    "authors": "Mingqing Xiao, Qingyan Meng, Zongpeng Zhang, Di He, Dongsheng Li, Zhouchen Lin.",
+    "venue": "The Fourteenth International Conference on Learning Representations (ICLR)",
+    "status": "published",
+    "areas": [
+      "brain-inspired-ai"
+    ],
+    "selected": false,
+    "selected_areas": [
+      "brain-inspired-ai"
+    ],
+    "paper_url": "https://openreview.net/pdf?id=6ZietpbPoB",
+    "include_in_publications": true,
+    "citation_id": "pseudo-zeroth",
+    "citation_author": "Xiao et al.",
+    "citation_venue": "ICLR 2026"
+  },
+  {
+    "id": "2026-egobrain-synergizing-minds-and-eyes-for-human-action-understanding",
+    "year": 2026,
+    "title": "EgoBrain: Synergizing Minds and Eyes For Human Action Understanding",
+    "authors": "Nie Lin, Yansen Wang, Dongqi Han, Weibang Jiang, Jingyuan Li, Ryosuke Furuta, Yoichi Sato, Dongsheng Li.",
+    "venue": "The Fourteenth International Conference on Learning Representations (ICLR)",
+    "status": "published",
+    "areas": [
+      "bci"
+    ],
+    "selected": true,
+    "selected_areas": [
+      "brain-inspired-ai"
+    ],
+    "paper_url": "https://openreview.net/pdf?id=DGcoJINQ7P",
+    "include_in_publications": true,
+    "citation_id": "egobrain",
+    "citation_author": "Lin et al.",
+    "citation_venue": "ICLR 2026"
+  },
+  {
+    "id": "2026-exploratory-memory-augmented-llm-agent-via-hybrid-on-and-off-policy-opti",
+    "year": 2026,
+    "title": "Exploratory Memory-Augmented LLM Agent via Hybrid On- and Off-Policy Optimization",
+    "authors": "Zeyuan Liu, Jeonghye Kim, Xufang Luo, Dongsheng Li, Yuqing Yang.",
+    "venue": "The Fourteenth International Conference on Learning Representations (ICLR)",
+    "status": "published",
+    "areas": [
+      "ai-agents"
+    ],
+    "selected": false,
+    "selected_areas": [
+      "ai-agents"
+    ],
+    "project_id": "empo2",
+    "paper_url": "https://openreview.net/pdf?id=UOzxviKVFO",
+    "include_in_publications": true,
+    "citation_id": "empo2",
+    "citation_author": "Liu et al.",
+    "citation_venue": "ICLR 2026"
+  },
+  {
+    "id": "2026-reasoning-driven-multimodal-llm-for-domain-generalization",
+    "year": 2026,
+    "title": "Reasoning-Driven Multimodal LLM for Domain Generalization",
+    "authors": "Zhipeng Xu, Zilong Wang, XINYANG JIANG, Dongsheng Li, De Cheng, Nannan Wang.",
+    "venue": "The Fourteenth International Conference on Learning Representations (ICLR)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://openreview.net/pdf?id=psJiUopUt7",
+    "include_in_publications": true
+  },
+  {
+    "id": "2026-do-not-let-low-probability-tokens-over-dominate-in-rl-for-llms",
+    "year": 2026,
+    "title": "Do Not Let Low-Probability Tokens Over-Dominate in RL for LLMs",
+    "authors": "Zhihe Yang, Xufang Luo, Zilong Wang, Dongqi Han, Zhiyuan He, Dongsheng Li, Yunjian Xu.",
+    "venue": "The Fourteenth International Conference on Learning Representations (ICLR)",
+    "status": "published",
+    "areas": [
+      "ai-agents"
+    ],
+    "selected": false,
+    "selected_areas": [
+      "brain-inspired-ai"
+    ],
+    "paper_url": "https://openreview.net/pdf?id=FOnAdLo0tM",
+    "include_in_publications": true
+  },
+  {
+    "id": "2026-improving-diffusion-models-for-class-imbalanced-training-data-via-capaci",
+    "year": 2026,
+    "title": "Improving Diffusion Models for Class-imbalanced Training Data via Capacity Manipulation",
+    "authors": "Feng Hong, Jiangchao Yao, Yifei Shen, Dongsheng Li, Ya Zhang, Yanfeng Wang.",
+    "venue": "The Fourteenth International Conference on Learning Representations (ICLR)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://openreview.net/pdf?id=wSGle6ag5I",
+    "include_in_publications": true
+  },
+  {
+    "id": "2026-improving-long-context-summarization-with-multi-granularity-retrieval-op",
+    "year": 2026,
+    "title": "Improving Long-Context Summarization with Multi-Granularity Retrieval Optimization",
+    "authors": "Xueyu Chen, Kaitao Song, Zifan Song, Dongsheng Li, Cairong Zhao.",
+    "venue": "The Fortieth AAAI Conference on Artificial Intelligence (AAAI)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://openreview.net/pdf?id=IUMprDq14f",
+    "include_in_publications": true
+  },
+  {
+    "id": "2025-mitigate-position-bias-in-llms-via-scaling-a-single-hidden-states-channe",
+    "year": 2025,
+    "title": "Mitigate Position Bias in LLMs via Scaling a Single Hidden States Channel",
+    "authors": "Yijiong Yu, Huiqiang Jiang, Xufang Luo, Qianhui Wu, Chin-Yew Lin, Dongsheng Li, Yuqing Yang, Yongfeng Huang, Lili Qiu.",
+    "venue": "Findings of the Association for Computational Linguistics (ACL Findings)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://openreview.net/forum?id=c7MyXVhCH4",
+    "include_in_publications": true
+  },
+  {
+    "id": "2025-oracle-moe-locality-preserving-routing-in-the-oracle-space-for-memory-co",
+    "year": 2025,
+    "title": "Oracle-MoE: Locality-preserving Routing in the Oracle Space for Memory-constrained Large Language Model Inference",
+    "authors": "Jixian Zhou, Fang Dong, Ruijun Huang, Hengjie Cao, Mengyi Chen, Yifeng Yang, Anrui Chen, Mingzhi Dong, Yujiang Wang, Dongsheng Li, David A. Clifton, Qin Lv, Rui Zhu, Chun Zhang, Fan Yang, Li Shang.",
+    "venue": "The Forty-second International Conference on Machine Learning (ICML)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://openreview.net/forum?id=wn6WHREK9k",
+    "include_in_publications": true
+  },
+  {
+    "id": "2025-fedcia-federated-collaborative-information-aggregation-for-privacy-prese",
+    "year": 2025,
+    "title": "FedCIA: Federated Collaborative Information Aggregation for Privacy-Preserving Recommendation",
+    "authors": "Mingzhe Han, Dongsheng Li, Jiafeng Xia, Jiahao Liu, Hansu Gu, Peng Zhang, Ning Gu, Tun Lu.",
+    "venue": "The 48th International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://arxiv.org/abs/2504.14208",
+    "include_in_publications": true
+  },
+  {
+    "id": "2025-improving-llm-powered-recommendations-with-personalized-information",
+    "year": 2025,
+    "title": "Improving LLM-powered Recommendations with Personalized Information",
+    "authors": "Jiahao Liu, Xueshuo Yan, Dongsheng Li, Guangping Zhang, Hansu Gu, Peng Zhang, Tun Lu, Li Shang, Ning Gu.",
+    "venue": "The 48th International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://arxiv.org/abs/2502.13845",
+    "include_in_publications": true
+  },
+  {
+    "id": "2025-agentcf-memory-enhanced-llm-based-agents-for-popularity-aware-cross-doma",
+    "year": 2025,
+    "title": "AgentCF++: Memory-enhanced LLM-based Agents for Popularity-aware Cross-domain Recommendations",
+    "authors": "Jiahao Liu, Shengkang Gu, Dongsheng Li, Guangping Zhang, Mingzhe Han, Hansu Gu, Peng Zhang, Tun Lu, Li Shang, Ning Gu.",
+    "venue": "The 48th International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)",
+    "status": "published",
+    "areas": [
+      "ai-agents"
+    ],
+    "selected": false,
+    "paper_url": "https://arxiv.org/abs/2502.13843",
+    "include_in_publications": true
+  },
+  {
+    "id": "2025-unbiased-collaborative-filtering-with-fair-sampling",
+    "year": 2025,
+    "title": "Unbiased Collaborative Filtering with Fair Sampling",
+    "authors": "Jiahao Liu, Dongsheng Li, Hansu Gu, Peng Zhang, Tun Lu, Li Shang, Ning Gu.",
+    "venue": "The 48th International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://arxiv.org/abs/2502.13840",
+    "include_in_publications": true
+  },
+  {
+    "id": "2025-recosim-a-universal-accurate-and-scalable-simulation-framework-for-onlin",
+    "year": 2025,
+    "title": "RECOSIM: A Universal, Accurate, and Scalable Simulation Framework for Online Community Recommendations",
+    "authors": "Guangping Zhang, Dongsheng Li, Hansu Gu, Peng Zhang, Tun Lu, Li Shang, Ning Gu.",
+    "venue": "ACM Transactions on Information Systems (TOIS)",
+    "status": "published",
+    "areas": [
+      "ai-agents"
+    ],
+    "selected": false,
+    "paper_url": "https://dl.acm.org/doi/10.1145/3768342",
+    "include_in_publications": true
+  },
+  {
+    "id": "2025-evalagent-towards-evaluating-news-recommender-systems-with-llm-based-age",
+    "year": 2025,
+    "title": "EvalAgent: Towards Evaluating News Recommender Systems with LLM-based Agents",
+    "authors": "Guangping Zhang, Peng Zhang, Jiahao Liu, Zhuoheng Li, Dongsheng Li, Hansu Gu, Tun Lu, Ning Gu.",
+    "venue": "The 34th ACM International Conference on Information and Knowledge Management (CIKM)",
+    "status": "published",
+    "areas": [
+      "ai-agents"
+    ],
+    "selected": false,
+    "selected_areas": [
+      "ai-agents"
+    ],
+    "paper_url": "https://dl.acm.org/doi/10.1145/3746252.3761127",
+    "include_in_publications": true,
+    "citation_id": "evalagent",
+    "citation_author": "Zhang et al.",
+    "citation_venue": "CIKM 2025"
+  },
+  {
+    "id": "2025-aotree-aspect-order-tree-based-model-for-explainable-recommendation",
+    "year": 2025,
+    "title": "AOTree: Aspect Order Tree-based Model for Explainable Recommendation",
+    "authors": "Wenxin Zhao, Peng Zhang, Hansu Gu, Dongsheng Li, Tun Lu, Ning Gu.",
+    "venue": "The International AAAI Conference on Web and Social Media (ICWSM)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://arxiv.org/abs/2407.19937",
+    "include_in_publications": true
+  },
+  {
+    "id": "2025-addressing-popularity-discrepancy-in-collaborative-filtering",
+    "year": 2025,
+    "title": "Addressing Popularity Discrepancy in Collaborative Filtering",
+    "authors": "Cizhou Yu, Dongsheng Li, Hansu Gu, Peng Zhang, Ning Gu, Tun Lu.",
+    "venue": "Knowledge and Information Systems (KAIS)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://doi.org/10.1007/s10115-025-02426-1",
+    "include_in_publications": true
+  },
+  {
+    "id": "2025-filtering-discomforting-recommendations-with-large-language-models",
+    "year": 2025,
+    "title": "Filtering Discomforting Recommendations with Large Language Models",
+    "authors": "Jiahao Liu, Yiyang Shao, Peng Zhang, Dongsheng Li, Hansu Gu, Chao Chen, Longzhi Du, Tun Lu, Ning Gu.",
+    "venue": "The Web Conference (WWW)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://openreview.net/forum?id=T2iIppZjhp",
+    "include_in_publications": true
+  },
+  {
+    "id": "2025-oracle-guided-dynamic-user-preference-modeling-for-sequential-recommenda",
+    "year": 2025,
+    "title": "Oracle-guided Dynamic User Preference Modeling for Sequential Recommendation",
+    "authors": "Jiafeng Xia, Dongsheng Li, Hansu Gu, Tun Lu, Peng Zhang, Li Shang, Ning Gu.",
+    "venue": "The 18th ACM International Conference on Web Search and Data Mining (WSDM)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://arxiv.org/abs/2412.00813",
+    "include_in_publications": true
+  },
+  {
+    "id": "2025-denoising-reuse-exploiting-inter-frame-motion-consistency-for-efficient",
+    "year": 2025,
+    "title": "Denoising Reuse: Exploiting Inter-frame Motion Consistency for Efficient Video Generation",
+    "authors": "Chenyu Wang, Shuo Yan, Yixuan Chen, Xianwei Wang, Yujiang Wang, Mingzhi Dong, Xiaochen Yang, Dongsheng Li, Rui Zhu, David A. Clifton, Robert P. Dick, Qin Lv, Fan Yang, Tun Lu, Ning Gu, Li Shang.",
+    "venue": "IEEE Transactions on Circuits and Systems for Video Technology (TCSVT)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://arxiv.org/abs/2409.12532",
+    "include_in_publications": true
+  },
+  {
+    "id": "2025-toward-relative-positional-encoding-in-spiking-transformers",
+    "year": 2025,
+    "title": "Toward Relative Positional Encoding in Spiking Transformers",
+    "authors": "Changze Lv, Yansen Wang, Dongqi Han, Yifei Shen, Xiaoqing Zheng, Xuanjing Huang, Dongsheng Li.",
+    "venue": "The Thirty-ninth Conference on Neural Information Processing Systems (NeurIPS). 2025 (Spotlight)",
+    "status": "published",
+    "areas": [
+      "brain-inspired-ai"
+    ],
+    "selected": true,
+    "paper_url": "https://openreview.net/pdf?id=MDWJlTWZHH",
+    "include_in_publications": true,
+    "citation_id": "relative-position",
+    "citation_author": "Lv et al.",
+    "citation_venue": "NeurIPS 2025 (Spotlight)"
+  },
+  {
+    "id": "2025-chain-of-model-learning-for-language-model",
+    "year": 2025,
+    "title": "Chain-of-Model Learning for Language Model",
+    "authors": "Xiaohua Wang, Kaitao Song, Xu Tan, Huiqiang Jiang, Chengruidong Zhang, Yongliang Shen, Cen LU, Zihao Li, Zifan Song, Caihua Shan, Yansen Wang, Kan Ren, Xiaoqing Zheng, Tao Qin, Yuqing Yang, Dongsheng Li, Lili Qiu.",
+    "venue": "The Thirty-ninth Conference on Neural Information Processing Systems (NeurIPS)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://openreview.net/pdf?id=sbmYVM4zRr",
+    "include_in_publications": true
+  },
+  {
+    "id": "2025-accelerating-block-coordinate-descent-for-llm-finetuning-via-landscape-e",
+    "year": 2025,
+    "title": "Accelerating Block Coordinate Descent for LLM Finetuning via Landscape Expansion",
+    "authors": "Qijun Luo, Yifei Shen, Liangzu Peng, Dongsheng Li, Xiao Li.",
+    "venue": "The Thirty-ninth Conference on Neural Information Processing Systems (NeurIPS)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://openreview.net/pdf?id=DBybUx7ARy",
+    "include_in_publications": true
+  },
+  {
+    "id": "2025-learning-to-instruct-for-visual-instruction-tuning",
+    "year": 2025,
+    "title": "Learning to Instruct for Visual Instruction Tuning",
+    "authors": "Zhihan Zhou, Feng Hong, Jiaan Luo, Yushi Ye, Jiangchao Yao, Dongsheng Li, Bo Han, Ya Zhang, Yanfeng Wang.",
+    "venue": "The Thirty-ninth Conference on Neural Information Processing Systems (NeurIPS)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://openreview.net/pdf?id=NQSWkmjODD",
+    "include_in_publications": true
+  },
+  {
+    "id": "2025-simsort-a-data-driven-framework-for-spike-sorting-by-large-scale-electro",
+    "year": 2025,
+    "title": "SimSort: A Data-Driven Framework for Spike Sorting by Large-Scale Electrophysiology Simulation",
+    "authors": "Yimu Zhang, Dongqi Han, Yansen Wang, Zhenning Lv, Yu Gu, Dongsheng Li.",
+    "venue": "The Thirty-ninth Conference on Neural Information Processing Systems (NeurIPS)",
+    "status": "published",
+    "areas": [
+      "bci"
+    ],
+    "selected": false,
+    "selected_areas": [
+      "brain-inspired-ai"
+    ],
+    "paper_url": "https://openreview.net/pdf?id=IwjkwtkPGb",
+    "include_in_publications": true,
+    "citation_id": "simsort",
+    "citation_author": "Zhang et al.",
+    "citation_venue": "NeurIPS 2025"
+  },
+  {
+    "id": "2025-omni-dna-a-genomic-model-supporting-sequence-understanding-long-context",
+    "year": 2025,
+    "title": "Omni-DNA: A Genomic Model Supporting Sequence Understanding, Long-context, and Textual Annotation",
+    "authors": "Zehui Li, Vallijah Subasri, Yifei Shen, Dongsheng Li, Wentao Gu, Guy-Bart Stan, Yiren Zhao, Caihua Shan.",
+    "venue": "The Thirty-ninth Conference on Neural Information Processing Systems (NeurIPS)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://openreview.net/pdf?id=qfP6IDxOrA",
+    "include_in_publications": true
+  },
+  {
+    "id": "2025-ea-has-bench-and-language-enhanced-shrinkage-search-for-energy-aware-nas",
+    "year": 2025,
+    "title": "EA-HAS-Bench and Language-Enhanced Shrinkage Search for Energy-aware NAS",
+    "authors": "Cairong Zhao, Shuguang Dou, Jiale Zhao, Xinyang Jiang, Junyao Gao, Yuge Zhang, Bo Li, Dongsheng Li.",
+    "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)",
+    "status": "published",
+    "selected": false,
+    "include_in_publications": true
+  },
+  {
+    "id": "2025-causal-disentanglement-for-single-cell-representations-and-controllable",
+    "year": 2025,
+    "title": "Causal disentanglement for single-cell representations and controllable counterfactual generation",
+    "authors": "Yicheng Gao, Kejing Dong, Caihua Shan, Dongsheng Li, Qi Liu.",
+    "venue": "Nature Communications",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://www.biorxiv.org/content/10.1101/2024.12.11.628077v1.full",
+    "include_in_publications": true
+  },
+  {
+    "id": "2025-lab-in-the-loop-machine-learning-for-brain-targeting-delivery-system-des",
+    "year": 2025,
+    "title": "Lab-in-the-loop Machine Learning for Brain-Targeting Delivery System Design",
+    "authors": "Qiujun Qiu, Shiyi Li, Jixian Zhang, Jixiang Chen, Xinyi Ding, Shengyao Liu, Jianyong Sheng, Zhiqing Pang, Ru Zhang, Anni Wang, Meichen Dong, Meng Zhang, Miaomiao Zhang, Tun Lu, Ning Gu, Shuigeng Zhou, Defang Ouyang, Dongsheng Li, Shuangjia Zheng, Jianxin Wang.",
+    "venue": "Cell Biomaterials",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://www.sciencedirect.com/science/article/pii/S3050562325001217",
+    "include_in_publications": true
+  },
+  {
+    "id": "2025-visrl-intention-driven-visual-perception-via-reinforced-reasoning",
+    "year": 2025,
+    "title": "VisRL: Intention-Driven Visual Perception via Reinforced Reasoning",
+    "authors": "Zhangquan Chen, Xufang Luo, Dongsheng Li.",
+    "venue": "The 2025 International Conference on Computer Vision (ICCV)",
+    "status": "published",
+    "areas": [
+      "ai-agents"
+    ],
+    "selected": false,
+    "paper_url": "https://arxiv.org/abs/2503.07523",
+    "include_in_publications": true
+  },
+  {
+    "id": "2025-habitizing-diffusion-planning-for-efficient-and-effective-decision-makin",
+    "year": 2025,
+    "title": "Habitizing Diffusion Planning for Efficient and Effective Decision Making",
+    "authors": "Haofei Lu, Yifei Shen, Dongsheng Li, Junliang Xing, Dongqi Han.",
+    "venue": "The Forty-second International Conference on Machine Learning (ICML)",
+    "status": "published",
+    "areas": [
+      "brain-inspired-ai"
+    ],
+    "selected": true,
+    "paper_url": "https://arxiv.org/abs/2502.06401",
+    "include_in_publications": true,
+    "citation_id": "habi",
+    "citation_author": "Lu et al.",
+    "citation_venue": "ICML 2025"
+  },
+  {
+    "id": "2025-mapsparse-accelerating-pre-filling-for-long-context-visual-language-mode",
+    "year": 2025,
+    "title": "MAPSparse: Accelerating Pre-filling for Long-Context Visual Language Models via Modality-Aware Permutation Sparse Attention",
+    "authors": "Yucheng Li, Huiqiang Jiang, Chengruidong Zhang, Qianhui Wu, Xufang Luo, Surin Ahn, Amir H. Abdi, Dongsheng Li, Jianfeng Gao, Yuqing Yang, Lili Qiu.",
+    "venue": "The Forty-second International Conference on Machine Learning (ICML)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://openreview.net/pdf?id=me6PfbATWM",
+    "include_in_publications": true
+  },
+  {
+    "id": "2025-mitigating-hallucinations-in-large-vision-language-models-via-dpo-on-pol",
+    "year": 2025,
+    "title": "Mitigating Hallucinations in Large Vision-Language Models via DPO: On-Policy Data Hold the Key",
+    "authors": "Zhihe Yang, Xufang Luo, Dongqi Han, Yunjian Xu, Dongsheng Li.",
+    "venue": "The 2025 Conference on Computer Vision and Pattern Recognition (CVPR). 2025 (oral)",
+    "status": "published",
+    "selected": false,
+    "selected_areas": [
+      "brain-inspired-ai"
+    ],
+    "paper_url": "https://openreview.net/pdf?id=Xk4ruacBjo",
+    "include_in_publications": true
+  },
+  {
+    "id": "2025-adversarial-domain-prompt-tuning-and-generation-for-single-domain-genera",
+    "year": 2025,
+    "title": "Adversarial Domain Prompt Tuning and Generation for Single Domain Generalization",
+    "authors": "Zhipeng Xu, De Cheng, XINYANG JIANG, Nannan Wang, Dongsheng Li, Xinbo Gao.",
+    "venue": "The 2025 Conference on Computer Vision and Pattern Recognition (CVPR)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://openreview.net/pdf?id=YDtYyUjn3G",
+    "include_in_publications": true
+  },
+  {
+    "id": "2025-easytool-enhancing-llm-based-agents-with-concise-tool-instruction",
+    "year": 2025,
+    "title": "EASYTOOL: Enhancing LLM-based Agents with Concise Tool Instruction",
+    "authors": "Siyu Yuan, Kaitao Song, Jiangjie Chen, Xu Tan, Yongliang Shen, Kan Ren, Dongsheng Li, Deqing Yang.",
+    "venue": "The 2025 Annual Conference of the Nations of the Americas Chapter of the ACL (NAACL)",
+    "status": "published",
+    "areas": [
+      "ai-agents"
+    ],
+    "selected": false,
+    "selected_areas": [
+      "ai-agents"
+    ],
+    "code_url": "https://github.com/microsoft/JARVIS/tree/main/easytool",
+    "paper_url": "https://openreview.net/pdf?id=B9pxstB1tB",
+    "include_in_publications": true,
+    "citation_id": "easytool",
+    "citation_author": "Yuan et al.",
+    "citation_venue": "NAACL 2025"
+  },
+  {
+    "id": "2025-evoagent-towards-automatic-multi-agent-generation-via-evolutionary-algor",
+    "year": 2025,
+    "title": "EvoAgent: Towards Automatic Multi-Agent Generation via Evolutionary Algorithms",
+    "authors": "Siyu Yuan, Kaitao Song, Jiangjie Chen, Xu Tan, Dongsheng Li, Deqing Yang.",
+    "venue": "The 2025 Annual Conference of the Nations of the Americas Chapter of the ACL (NAACL)",
+    "status": "published",
+    "areas": [
+      "ai-agents"
+    ],
+    "selected": false,
+    "selected_areas": [
+      "ai-agents"
+    ],
+    "project_id": "evoagent",
+    "paper_url": "https://openreview.net/pdf?id=QPRpTAxPJM",
+    "include_in_publications": true,
+    "citation_id": "evoagent",
+    "citation_author": "Yuan et al.",
+    "citation_venue": "NAACL 2025"
+  },
+  {
+    "id": "2025-how-do-large-language-models-understand-graph-patterns-a-benchmark-for-g",
+    "year": 2025,
+    "title": "How Do Large Language Models Understand Graph Patterns? A Benchmark for Graph Pattern Comprehension",
+    "authors": "Xinnan Dai, Haohao Qu, Yifei Shen, Bohang Zhang, Qihao Wen, Wenqi Fan, Dongsheng Li, Jiliang Tang, Caihua Shan.",
+    "venue": "The Thirteenth International Conference on Learning Representations (ICLR)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://openreview.net/pdf?id=CkKEuLmRnr",
+    "include_in_publications": true
+  },
+  {
+    "id": "2025-sharedcontextbench-how-lossy-are-long-context-methods-in-kv-cache-reuse",
+    "year": 2025,
+    "title": "SharedContextBench: How Lossy are Long-context Methods in KV Cache Reuse",
+    "authors": "YUCHENG LI, Huiqiang Jiang, Qianhui Wu, Xufang Luo, Surin Ahn, Chengruidong Zhang, Amir H. Abdi, Dongsheng Li, Jianfeng Gao, Yuqing Yang, Lili Qiu.",
+    "venue": "The Thirteenth International Conference on Learning Representations (ICLR)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://openreview.net/pdf?id=gkUyYcY1W9",
+    "include_in_publications": true
+  },
+  {
+    "id": "2025-secom-on-memory-construction-and-retrieval-for-personalized-conversation",
+    "year": 2025,
+    "title": "SeCom: On Memory Construction and Retrieval for Personalized Conversational Agents",
+    "authors": "Zhuoshi Pan, Qianhui Wu, Huiqiang Jiang, Xufang Luo, Hao Cheng, Dongsheng Li, Yuqing Yang, Chin-Yew Lin, H. Vicky Zhao, Lili Qiu, Jianfeng Gao.",
+    "venue": "The Thirteenth International Conference on Learning Representations (ICLR)",
+    "status": "published",
+    "areas": [
+      "ai-agents"
+    ],
+    "selected": false,
+    "selected_areas": [
+      "ai-agents"
+    ],
+    "paper_url": "https://openreview.net/pdf?id=xKDZAW0He3",
+    "include_in_publications": true,
+    "citation_id": "secom",
+    "citation_author": "Pan et al.",
+    "citation_venue": "ICLR 2025"
+  },
+  {
+    "id": "2025-neurolm-a-universal-multi-task-foundation-model-for-bridging-the-gap-bet",
+    "year": 2025,
+    "title": "NeuroLM: A Universal Multi-task Foundation Model for Bridging the Gap between Language and EEG Signals",
+    "authors": "Weibang Jiang, Yansen Wang, Bao-liang Lu, Dongsheng Li.",
+    "venue": "The Thirteenth International Conference on Learning Representations (ICLR)",
+    "status": "published",
+    "areas": [
+      "bci"
+    ],
+    "selected": true,
+    "project_id": "neurolm",
+    "paper_url": "https://openreview.net/pdf?id=Io9yFt7XH7",
+    "include_in_publications": true,
+    "citation_id": "neurolm",
+    "citation_author": "Jiang et al.",
+    "citation_venue": "ICLR 2025"
+  },
+  {
+    "id": "2025-pmoe-prompting-diverse-experts-together-wins-more-in-visual-adaptation",
+    "year": 2025,
+    "title": "pMoE: Prompting Diverse Experts Together Wins More in Visual Adaptation",
+    "authors": "Shentong Mo, Xufang Luo, Dongsheng Li.",
+    "venue": "The Thirteenth International Conference on Learning Representations (ICLR)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://openreview.net/pdf?id=scozdyKzET",
+    "include_in_publications": true
+  },
+  {
+    "id": "2025-what-makes-a-good-diffusion-planner-for-decision-making",
+    "year": 2025,
+    "title": "What Makes a Good Diffusion Planner for Decision Making?",
+    "authors": "Haofei Lu, Dongqi Han, Yifei Shen, Dongsheng Li.",
+    "venue": "The Thirteenth International Conference on Learning Representations (ICLR). 2025 (Spotlight)",
+    "status": "published",
+    "areas": [
+      "ai-agents"
+    ],
+    "selected": false,
+    "selected_areas": [
+      "brain-inspired-ai"
+    ],
+    "paper_url": "https://openreview.net/pdf?id=7BQkXXM8Fy",
+    "include_in_publications": true,
+    "citation_id": "diffusion-planner",
+    "citation_author": "Lu et al.",
+    "citation_venue": "ICLR 2025 (Spotlight)"
+  },
+  {
+    "id": "2025-dreamdistribution-prompt-distribution-learning-for-text-to-image-diffusi",
+    "year": 2025,
+    "title": "DreamDistribution: Prompt Distribution Learning for Text-to-Image Diffusion Models",
+    "authors": "Brian Nlong Zhao, Yuhang Xiao, Jiashu Xu, XINYANG JIANG, Yifan Yang, Dongsheng Li, Laurent Itti, Vibhav Vineet, Yunhao Ge.",
+    "venue": "The Thirteenth International Conference on Learning Representations (ICLR)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://openreview.net/pdf?id=oQoQ4u6MQC",
+    "include_in_publications": true
+  },
+  {
+    "id": "2025-translating-mental-imaginations-into-characters-with-codebooks-and-dynam",
+    "year": 2025,
+    "title": "Translating Mental Imaginations into Characters with Codebooks and Dynamics-Enhanced Decoding",
+    "authors": "Jingyuan Li, Yansen Wang, Nie Lin, Dongsheng Li.",
+    "venue": "2025 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+    "status": "published",
+    "areas": [
+      "bci"
+    ],
+    "selected": false,
+    "paper_url": "https://arxiv.org/pdf/2409.16816",
+    "include_in_publications": true
+  },
+  {
+    "id": "2024-personalized-progression-modelling-and-prediction-in-parkinsons-disease",
+    "year": 2024,
+    "title": "Personalized progression modelling and prediction in Parkinson’s disease with a novel multi-modal graph approach",
+    "authors": "Jie Lian, Xufang Luo, Caihua Shan, Dongqi Han, Chencheng Zhang, Varut Vardhanabhuti, Dongsheng Li, Lili Qiu.",
+    "venue": "npj Parkinson's Disease",
+    "status": "published",
+    "selected": false,
+    "selected_areas": [
+      "brain-inspired-ai"
+    ],
+    "paper_url": "https://www.nature.com/articles/s41531-024-00832-w.pdf",
+    "include_in_publications": true
+  },
+  {
+    "id": "2024-understanding-and-improving-training-free-loss-based-diffusion-guidance",
+    "year": 2024,
+    "title": "Understanding and Improving Training-free Loss-based Diffusion Guidance",
+    "authors": "Yifei Shen, XINYANG JIANG, Yifan Yang, Yezhen Wang, Dongqi Han, Dongsheng Li.",
+    "venue": "The Thirty-eighth Conference on Neural Information Processing Systems (NeurIPS)",
+    "status": "published",
+    "selected": false,
+    "selected_areas": [
+      "brain-inspired-ai"
+    ],
+    "paper_url": "https://openreview.net/pdf?id=Eu80DGuOcs",
+    "include_in_publications": true
+  },
+  {
+    "id": "2024-can-graph-learning-improve-planning-in-llm-based-agents",
+    "year": 2024,
+    "title": "Can Graph Learning Improve Planning in LLM-based Agents?",
+    "authors": "Xixi Wu, Yifei Shen, Caihua Shan, Kaitao Song, Hong Cheng, Siwei Wang, Wei Chen, Jiarui Feng, Bohang Zhang, Yun Xiong, Dongsheng Li.",
+    "venue": "The Thirty-eighth Conference on Neural Information Processing Systems (NeurIPS)",
+    "status": "published",
+    "areas": [
+      "ai-agents"
+    ],
+    "selected": false,
+    "selected_areas": [
+      "ai-agents"
+    ],
+    "paper_url": "https://openreview.net/pdf?id=bmoS6Ggw4j",
+    "include_in_publications": true,
+    "citation_id": "graph-planning",
+    "citation_author": "Wu et al.",
+    "citation_venue": "NeurIPS 2024"
+  },
+  {
+    "id": "2024-advancing-spiking-neural-networks-for-sequential-modeling-through-centra",
+    "year": 2024,
+    "title": "Advancing Spiking Neural Networks for Sequential Modeling through Central Pattern Generators",
+    "authors": "Changze Lv, Dongqi Han, Yansen Wang, Xiaoqing Zheng, Xuanjing Huang, Dongsheng Li.",
+    "venue": "The Thirty-eighth Conference on Neural Information Processing Systems (NeurIPS). 2024 (Spotlight)",
+    "status": "published",
+    "areas": [
+      "brain-inspired-ai"
+    ],
+    "selected": false,
+    "selected_areas": [
+      "brain-inspired-ai"
+    ],
+    "project_id": "cpg-snn",
+    "paper_url": "https://openreview.net/pdf?id=kQMyiDWbOG",
+    "include_in_publications": true,
+    "citation_id": "cpg-snn",
+    "citation_author": "Lv et al.",
+    "citation_venue": "NeurIPS 2024 (Spotlight)"
+  },
+  {
+    "id": "2024-eeg2video-towards-decoding-dynamic-visual-perception-from-eeg-signals",
+    "year": 2024,
+    "title": "EEG2Video: Towards Decoding Dynamic Visual Perception from EEG Signals",
+    "authors": "Xuanhao Liu, Yan-Kai Liu, Yansen Wang, Kan Ren, Hanwen Shi, Zilong Wang, Dongsheng Li, Bao-liang Lu, Wei-Long Zheng.",
+    "venue": "The Thirty-eighth Conference on Neural Information Processing Systems (NeurIPS)",
+    "status": "published",
+    "areas": [
+      "bci"
+    ],
+    "selected": true,
+    "paper_url": "https://openreview.net/pdf?id=RfsfRn9OFd",
+    "include_in_publications": true,
+    "citation_id": "eeg2video",
+    "citation_author": "Liu et al.",
+    "citation_venue": "NeurIPS 2024"
+  },
+  {
+    "id": "2024-towards-editing-time-series",
+    "year": 2024,
+    "title": "Towards Editing Time Series",
+    "authors": "Baoyu Jing, Shuqi Gu, Tianyu Chen, Zhiyu Yang, Dongsheng Li, Jingrui He, Kan Ren.",
+    "venue": "The Thirty-eighth Conference on Neural Information Processing Systems (NeurIPS)",
+    "status": "published",
+    "areas": [
+      "bci"
+    ],
+    "selected": false,
+    "paper_url": "https://openreview.net/pdf?id=qu5NTwZtxA",
+    "include_in_publications": true
+  },
+  {
+    "id": "2024-once-read-is-enough-finetuning-free-language-models-with-cluster-guided",
+    "year": 2024,
+    "title": "Once Read is Enough: Finetuning-free Language Models with Cluster-guided Sparse Experts for Long-tail Domain Knowledge",
+    "authors": "Fang Dong, Mengyi Chen, Jixian Zhou, Yubin Shi, Yixuan Chen, Mingzhi Dong, Yujiang Wang, Dongsheng Li, Xiaochen Yang, Rui Zhu, Robert P. Dick, Qin Lv, Fan Yang, Tun Lu, Ning Gu, Li Shang.",
+    "venue": "The Thirty-eighth Conference on Neural Information Processing Systems (NeurIPS)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://openreview.net/pdf?id=manHbkpIW6",
+    "include_in_publications": true
+  },
+  {
+    "id": "2024-minference-1-0-accelerating-pre-filling-for-long-context-llms-via-dynami",
+    "year": 2024,
+    "title": "MInference 1.0: Accelerating Pre-filling for Long-Context LLMs via Dynamic Sparse Attention",
+    "authors": "Huiqiang Jiang, YUCHENG LI, Chengruidong Zhang, Qianhui Wu, Xufang Luo, Surin Ahn, Zhenhua Han, Amir H. Abdi, Dongsheng Li, Chin-Yew Lin, Yuqing Yang, Lili Qiu.",
+    "venue": "The Thirty-eighth Conference on Neural Information Processing Systems (NeurIPS). 2024 (Spotlight)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://openreview.net/pdf?id=fPBACAbqSN",
+    "include_in_publications": true
+  },
+  {
+    "id": "2024-taskbench-benchmarking-large-language-models-for-task-automation",
+    "year": 2024,
+    "title": "TaskBench: Benchmarking Large Language Models for Task Automation",
+    "authors": "Yongliang Shen, Kaitao Song, Xu Tan, Wenqi Zhang, Kan Ren, Siyu Yuan, Weiming Lu, Dongsheng Li, Yueting Zhuang.",
+    "venue": "The Thirty-eighth Conference on Neural Information Processing Systems (NeurIPS)",
+    "status": "published",
+    "areas": [
+      "ai-agents"
+    ],
+    "selected": true,
+    "code_url": "https://github.com/microsoft/JARVIS/tree/main/taskbench",
+    "paper_url": "https://openreview.net/pdf?id=bAxUA5r3Ss",
+    "include_in_publications": true,
+    "citation_id": "taskbench",
+    "citation_author": "Shen et al.",
+    "citation_venue": "NeurIPS 2024"
+  },
+  {
+    "id": "2024-ai-powered-omics-based-drug-pair-discovery-for-pyroptosis-therapy-target",
+    "year": 2024,
+    "title": "AI-powered omics-based drug pair discovery for pyroptosis therapy targeting triple-negative breast cancer",
+    "authors": "Boshu Ouyang, Caihua Shan, Shun Shen, Xinnan Dai, Qingwang Chen, Xiaomin Su, Yongbin Cao, Xifeng Qin, Ying He, Siyu Wang, Ruizhe Xu, Ruining Hu, Leming Shi, Tun Lu, Wuli Yang, Shaojun Peng, Jun Zhang, Jianxin Wang, Dongsheng Li & Zhiqing Pang.",
+    "venue": "Nature Communications",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://www.nature.com/articles/s41467-024-51980-9.pdf",
+    "include_in_publications": true
+  },
+  {
+    "id": "2024-automated-contrastive-learning-strategy-search-for-time-series",
+    "year": 2024,
+    "title": "Automated Contrastive Learning Strategy Search for Time Series",
+    "authors": "Baoyu Jing, Yansen Wang, Guoxin Sui, Jing Hong, Jingrui He, Yuqing Yang, Dongsheng Li, Kan Ren.",
+    "venue": "The 33rd ACM International Conference on Information and Knowledge Management (CIKM)",
+    "status": "published",
+    "areas": [
+      "bci"
+    ],
+    "selected": false,
+    "paper_url": "https://arxiv.org/abs/2403.12641",
+    "include_in_publications": true
+  },
+  {
+    "id": "2024-online-video-quality-enhancement-with-spatial-temporal-look-up-tables",
+    "year": 2024,
+    "title": "Online Video Quality Enhancement with Spatial-Temporal Look-up Tables",
+    "authors": "Zefan Qu, Xinyang Jiang, Yifan Yang, Dongsheng Li, Cairong Zhao.",
+    "venue": "European Conference on Computer Vision (ECCV)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://arxiv.org/pdf/2311.13616",
+    "include_in_publications": true
+  },
+  {
+    "id": "2024-unified-medical-image-pre-training-in-language-guided-common-semantic-sp",
+    "year": 2024,
+    "title": "Unified Medical Image Pre-training in Language-Guided Common Semantic Space",
+    "authors": "Xiaoxuan He, Yifan Yang, Xinyang Jiang, Xufang Luo, Haoji Hu, Siyun Zhao, Dongsheng Li, Yuqing Yang, Lili Qiu.",
+    "venue": "European Conference on Computer Vision (ECCV)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://arxiv.org/pdf/2311.14851",
+    "include_in_publications": true
+  },
+  {
+    "id": "2024-rah-recsys-assistant-human-a-human-centered-recommendation-framework-wit",
+    "year": 2024,
+    "title": "RAH! RecSys-Assistant-Human: A Human-Centered Recommendation Framework with LLM Agents",
+    "authors": "Yubo Shu, Haonan Zhang, Hansu Gu, Peng Zhang, Tun Lu, Dongsheng Li, Ning Gu.",
+    "venue": "IEEE Transactions on Computational Social Systems (TCCS)",
+    "status": "published",
+    "areas": [
+      "ai-agents"
+    ],
+    "selected": false,
+    "paper_url": "https://arxiv.org/abs/2308.09904",
+    "include_in_publications": true
+  },
+  {
+    "id": "2024-simulating-news-recommendation-ecosystems-for-insights-and-implications",
+    "year": 2024,
+    "title": "Simulating News Recommendation Ecosystems for Insights and Implications",
+    "authors": "Guangping Zhang, Dongsheng Li, Hansu Gu, Tun Lu, Li Shang, Ning Gu.",
+    "venue": "IEEE Transactions on Computational Social Systems (TCCS)",
+    "status": "published",
+    "areas": [
+      "ai-agents"
+    ],
+    "selected": false,
+    "paper_url": "https://arxiv.org/abs/2305.14103",
+    "include_in_publications": true
+  },
+  {
+    "id": "2024-heterogeneous-graph-neural-network-with-personalized-and-adaptive-divers",
+    "year": 2024,
+    "title": "Heterogeneous Graph Neural Network with Personalized and Adaptive Diversity for News Recommendation",
+    "authors": "Guangping Zhang, Dongsheng Li, Hansu Gu, Tun Lu, Ning Gu.",
+    "venue": "ACM Transactions on the Web (TWEB)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://dl.acm.org/doi/pdf/10.1145/3649886",
+    "include_in_publications": true
+  },
+  {
+    "id": "2024-knowledge-enhanced-personalized-hierarchical-attention-network-for-seque",
+    "year": 2024,
+    "title": "Knowledge-enhanced Personalized Hierarchical Attention Network for Sequential Recommendation",
+    "authors": "Chao Yang, Shuqi Ruan, Dongsheng Li.",
+    "venue": "World Wide Web (WWWJ)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://link.springer.com/article/10.1007/s11280-024-01236-9",
+    "include_in_publications": true
+  },
+  {
+    "id": "2024-unlocking-the-potential-t1-weighed-mri-as-a-powerful-predictor-of-levodo",
+    "year": 2024,
+    "title": "Unlocking the potential: T1-weighed MRI as a powerful predictor of levodopa response in Parkinson’s disease",
+    "authors": "Junyi Yan, Xufang Luo, Jiahang Xu, Dongsheng Li, Lili Qiu, Dianyou Li, Peng Cao, Chencheng Zhang.",
+    "venue": "Insights into Imaging",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://link.springer.com/content/pdf/10.1186/s13244-024-01690-z.pdf",
+    "include_in_publications": true
+  },
+  {
+    "id": "2024-synergizing-habits-and-goals-with-variational-bayes",
+    "year": 2024,
+    "title": "Synergizing habits and goals with variational Bayes",
+    "authors": "Dongqi Han, Kenji Doya, Dongsheng Li, Jun Tani.",
+    "venue": "Nature Communications",
+    "status": "published",
+    "areas": [
+      "brain-inspired-ai"
+    ],
+    "selected": true,
+    "project_id": "habit-goal-synergy",
+    "paper_url": "https://www.nature.com/articles/s41467-024-48577-7",
+    "include_in_publications": true,
+    "citation_id": "habit-goal-synergy",
+    "citation_author": "Han et al.",
+    "citation_venue": "Nature Communications 2024"
+  },
+  {
+    "id": "2024-re-id-leak-membership-inference-attacks-against-person-re-identification",
+    "year": 2024,
+    "title": "Re-ID-leak: Membership Inference Attacks Against Person Re-identification",
+    "authors": "Junyao Gao, Xinyang Jiang, Shuguang Dou, Dongsheng Li, Duoqian Miao, Cairong Zhao.",
+    "venue": "International Journal of Computer Vision (IJCV)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://link.springer.com/article/10.1007/s11263-024-02115-6?utm_source=rct_congratemailt&utm_medium=email&utm_campaign=nonoa_20240522&utm_content=10.1007%2Fs11263-024-02115-6",
+    "include_in_publications": true
+  },
+  {
+    "id": "2024-resurrecting-label-propagation-for-graphs-with-heterophily-and-label-noi",
+    "year": 2024,
+    "title": "Resurrecting Label Propagation for Graphs with Heterophily and Label Noise",
+    "authors": "Yao Cheng, Caihua Shan, Yifei Shen, Xiang Li, Siqiang Luo, Dongsheng Li.",
+    "venue": "The 2024 ACM SIGKDD International Conference on Knowledge Discovery and Data Mining (KDD)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://openreview.net/pdf?id=qhZ5H9I82e",
+    "include_in_publications": true
+  },
+  {
+    "id": "2024-improving-large-language-models-in-event-relation-logical-prediction",
+    "year": 2024,
+    "title": "Improving Large Language Models in Event Relation Logical Prediction",
+    "authors": "Meiqi Chen, Yubo Ma, Kaitao Song, Yixin Cao, Yan Zhang, Dongsheng Li.",
+    "venue": "The 62nd Annual Meeting of the Association for Computational Linguistics (ACL)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://openreview.net/pdf?id=r5G96ErNRN",
+    "include_in_publications": true
+  },
+  {
+    "id": "2024-longllmlingua-accelerating-and-enhancing-llms-in-long-context-scenarios",
+    "year": 2024,
+    "title": "LongLLMLingua: Accelerating and Enhancing LLMs in Long Context Scenarios via Prompt Compression",
+    "authors": "Huiqiang Jiang, Qianhui Wu, Xufang Luo, Dongsheng Li, Chin-Yew Lin, Yuqing Yang, Lili Qiu.",
+    "venue": "The 62nd Annual Meeting of the Association for Computational Linguistics (ACL)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://openreview.net/attachment?id=BA37Z2kidS&name=pdf",
+    "include_in_publications": true
+  },
+  {
+    "id": "2024-efficient-and-effective-time-series-forecasting-with-spiking-neural-netw",
+    "year": 2024,
+    "title": "Efficient and Effective Time-Series Forecasting with Spiking Neural Networks",
+    "authors": "Changze Lv, Yansen Wang, Dongqi Han, Xiaoqing Zheng, Xuanjing Huang, Dongsheng Li.",
+    "venue": "The Forty-first International Conference on Machine Learning (ICML)",
+    "status": "published",
+    "areas": [
+      "brain-inspired-ai"
+    ],
+    "selected": false,
+    "selected_areas": [
+      "brain-inspired-ai"
+    ],
+    "paper_url": "https://arxiv.org/abs/2402.01533",
+    "include_in_publications": true,
+    "citation_id": "seqsnn",
+    "citation_author": "Lv et al.",
+    "citation_venue": "ICML 2024"
+  },
+  {
+    "id": "2024-mlcopilot-unleashing-the-power-of-large-language-models-in-solving-machi",
+    "year": 2024,
+    "title": "MLCopilot: Unleashing the Power of Large Language Models in Solving Machine Learning Tasks (Outstanding Paper)",
+    "authors": "Lei Zhang, Yuge Zhang, Kan Ren, Dongsheng Li, Yuqing Yang.",
+    "venue": "The 18th Conference of the European Chapter of the Association for Computational Linguistics (EACL)",
+    "status": "published",
+    "areas": [
+      "ai-agents"
+    ],
+    "selected": false,
+    "include_in_publications": true
+  },
+  {
+    "id": "2024-hierarchical-recognizing-vector-graphics-and-a-new-chart-based-vector-gr",
+    "year": 2024,
+    "title": "Hierarchical Recognizing Vector Graphics and A New Chart-based Vector Graphics Dataset",
+    "authors": "Shuguang Dou, Xinyang Jiang, Lu Liu, Lu Ying, Caihua Shan, Yifei Shen, Xuanyi Dong, Yun Wang, Dongsheng Li, Cairong Zhao.",
+    "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://ieeexplore.ieee.org/document/10508965/",
+    "include_in_publications": true
+  },
+  {
+    "id": "2024-llms-can-find-mathematical-reasoning-mistakes-by-pedagogical-chain-of-th",
+    "year": 2024,
+    "title": "LLMs can Find Mathematical Reasoning Mistakes by Pedagogical Chain-of-Thought",
+    "authors": "Zhuoxuan Jiang, Haoyuan Peng, Shanshan Feng, Fan Li, Dongsheng Li.",
+    "venue": "The 33rd International Joint Conference on Artificial Intelligence (IJCAI)",
+    "status": "published",
+    "selected": false,
+    "include_in_publications": true
+  },
+  {
+    "id": "2024-disentangled-prompt-representation-for-domain-generalization",
+    "year": 2024,
+    "title": "Disentangled Prompt Representation for Domain Generalization",
+    "authors": "De Cheng, Zhipeng Xu, Xinyang Jiang, Nannan Wang, Dongsheng Li, Xinbo Gao.",
+    "venue": "The IEEE / CVF Computer Vision and Pattern Recognition Conference (CVPR)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://openreview.net/pdf?id=v8lKIijVwe",
+    "include_in_publications": true
+  },
+  {
+    "id": "2024-online-streaming-video-super-resolution-with-convolutional-look-up-table",
+    "year": 2024,
+    "title": "Online Streaming Video Super-Resolution with Convolutional Look-Up Table",
+    "authors": "Guanghao Yin, Zefan Qu, Xinyang Jiang, Zhenhua Han, Ningxin Zheng, Huan Yang, Xiaohong Liu, Yuqing Yang, Dongsheng Li, Lili Qiu.",
+    "venue": "IEEE Transactions on Image Processing (TIP)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://arxiv.org/pdf/2303.00334.pdf",
+    "include_in_publications": true
+  },
+  {
+    "id": "2024-addressing-signal-delay-in-deep-reinforcement-learning",
+    "year": 2024,
+    "title": "Addressing Signal Delay in Deep Reinforcement Learning",
+    "authors": "Wei Wang, Dongqi Han, Xufang Luo, Dongsheng Li.",
+    "venue": "The Twelfth International Conference on Learning Representations (ICLR). 2024 (Spotlight)",
+    "status": "published",
+    "selected": false,
+    "selected_areas": [
+      "brain-inspired-ai"
+    ],
+    "paper_url": "https://openreview.net/pdf?id=Z8UfDs4J46",
+    "include_in_publications": true
+  },
+  {
+    "id": "2024-training-free-multi-objective-diffusion-model-for-3d-molecule-generation",
+    "year": 2024,
+    "title": "Training-free Multi-objective Diffusion Model for 3D Molecule Generation",
+    "authors": "Xu Han, Caihua Shan, Yifei Shen, Can Xu, Han Yang, Xiang Li, Dongsheng Li.",
+    "venue": "The Twelfth International Conference on Learning Representations (ICLR)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://openreview.net/pdf?id=X41c4uB4k0",
+    "include_in_publications": true
+  },
+  {
+    "id": "2024-cnn-kernels-can-be-the-best-shapelets",
+    "year": 2024,
+    "title": "CNN Kernels Can Be the Best Shapelets",
+    "authors": "Eric Qu, Yansen Wang, Xufang Luo, Wenqiang He, Kan Ren, Dongsheng Li.",
+    "venue": "The Twelfth International Conference on Learning Representations (ICLR)",
+    "status": "published",
+    "areas": [
+      "bci"
+    ],
+    "selected": false,
+    "paper_url": "https://openreview.net/pdf?id=O8ouVV8PjF",
+    "include_in_publications": true
+  },
+  {
+    "id": "2024-learning-domain-invariant-prompt-for-vision-language-models",
+    "year": 2024,
+    "title": "Learning Domain Invariant Prompt for Vision-Language Models",
+    "authors": "Cairong Zhao, Yubin Wang, Xinyang Jiang, Yifei Shen, Kaitao Song, Dongsheng Li, Duoqian Miao.",
+    "venue": "IEEE Transactions on Image Processing (TIP)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://arxiv.org/pdf/2212.04196.pdf",
+    "include_in_publications": true
+  },
+  {
+    "id": "2024-large-language-models-empowered-autonomous-edge-ai-for-connected-intelli",
+    "year": 2024,
+    "title": "Large Language Models Empowered Autonomous Edge AI for Connected Intelligence",
+    "authors": "Yifei Shen, Jiawei Shao, Xinjie Zhang, Zehong Lin, Hao Pan, Dongsheng Li, Jun Zhang, Khaled B. Letaief.",
+    "venue": "IEEE Communications Magazine",
+    "status": "published",
+    "areas": [
+      "ai-agents"
+    ],
+    "selected": false,
+    "paper_url": "https://arxiv.org/pdf/2307.02779.pdf",
+    "include_in_publications": true
+  },
+  {
+    "id": "2024-hierarchical-graph-signal-processing-for-collaborative-filtering",
+    "year": 2024,
+    "title": "Hierarchical Graph Signal Processing for Collaborative Filtering",
+    "authors": "Jiafeng Xia, Dongsheng Li, Hansu Gu, Tun Lu, Peng Zhang, Li Shang, Ning Gu.",
+    "venue": "The Web Conference (WWW)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://openreview.net/pdf?id=XD6KrbzNnk",
+    "include_in_publications": true
+  },
+  {
+    "id": "2024-neural-kalman-filtering-for-robust-temporal-recommendation",
+    "year": 2024,
+    "title": "Neural Kalman Filtering for Robust Temporal Recommendation",
+    "authors": "Jiafeng Xia, Dongsheng Li, Hansu Gu, Tun Lu, Peng Zhang and Ning Gu.",
+    "venue": "The 17th ACM International Conference Web Search and Data Mining (WSDM)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://dl.acm.org/doi/pdf/10.1145/3616855.3635837",
+    "include_in_publications": true
+  },
+  {
+    "id": "2024-learning-hierarchical-prompt-with-structured-linguistic-knowledge-for-vi",
+    "year": 2024,
+    "title": "Learning Hierarchical Prompt with Structured Linguistic Knowledge for Vision-Language Models",
+    "authors": "Yubin Wang, Xinyang Jiang, De Cheng, Dongsheng Li, Cairong Zhao.",
+    "venue": "The Thirty-Eighth AAAI Conference on Artificial Intelligence (AAAI)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://arxiv.org/pdf/2312.06323.pdf",
+    "include_in_publications": true
+  },
+  {
+    "id": "2023-hugginggpt-solving-ai-tasks-with-chatgpt-and-its-friends-in-hugging-face",
+    "year": 2023,
+    "title": "HuggingGPT: Solving AI Tasks with ChatGPT and its Friends in Hugging Face",
+    "authors": "Yongliang Shen, Kaitao Song, Xu Tan, Dongsheng Li, Weiming Lu, Yueting Zhuang.",
+    "venue": "The Thirty-seventh Conference on Neural Information Processing Systems (NeurIPS)",
+    "status": "published",
+    "areas": [
+      "ai-agents"
+    ],
+    "selected": true,
+    "project_id": "hugginggpt",
+    "code_url": "https://github.com/microsoft/JARVIS",
+    "paper_url": "https://openreview.net/attachment?id=yHdTscY6Ci&name=pdf",
+    "include_in_publications": true,
+    "citation_id": "hugginggpt",
+    "citation_author": "Shen et al.",
+    "citation_venue": "NeurIPS 2023"
+  },
+  {
+    "id": "2023-contiformer-continuous-time-transformer-for-irregular-time-series-modeli",
+    "year": 2023,
+    "title": "ContiFormer: Continuous-Time Transformer for Irregular Time Series Modeling",
+    "authors": "Yuqi Chen, Kan Ren, Yansen Wang, Yuchen Fang, Weiwei Sun, Dongsheng Li.",
+    "venue": "The Thirty-seventh Conference on Neural Information Processing Systems (NeurIPS)",
+    "status": "published",
+    "areas": [
+      "bci"
+    ],
+    "selected": false,
+    "paper_url": "https://openreview.net/attachment?id=YJDz4F2AZu&name=pdf",
+    "include_in_publications": true
+  },
+  {
+    "id": "2023-train-faster-perform-better-modular-adaptive-training-in-over-parameteri",
+    "year": 2023,
+    "title": "Train Faster, Perform Better: Modular Adaptive Training in Over-Parameterized Models",
+    "authors": "Yubin Shi, Yixuan Chen, Mingzhi Dong, Xiaochen Yang, Dongsheng Li, Yujiang Wang, Robert P. Dick, Qin Lv, Yingying Zhao, Fan Yang, Tun Lu, Ning Gu, Li Shang.",
+    "venue": "The Thirty-seventh Conference on Neural Information Processing Systems (NeurIPS)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://openreview.net/attachment?id=dWDEBW2raJ&name=pdf",
+    "include_in_publications": true
+  },
+  {
+    "id": "2023-learning-topology-agnostic-eeg-representations-with-geometry-aware-model",
+    "year": 2023,
+    "title": "Learning Topology-Agnostic EEG Representations with Geometry-Aware Modeling",
+    "authors": "Ke Yi, Yansen Wang, Kan Ren, Dongsheng Li.",
+    "venue": "The Thirty-seventh Conference on Neural Information Processing Systems (NeurIPS)",
+    "status": "published",
+    "areas": [
+      "bci"
+    ],
+    "selected": false,
+    "paper_url": "https://openreview.net/attachment?id=hiOUySN0ub&name=pdf",
+    "include_in_publications": true,
+    "citation_id": "mmm",
+    "citation_author": "Yi et al.",
+    "citation_venue": "NeurIPS 2023"
+  },
+  {
+    "id": "2023-autoseqrec-autoencoder-for-efficient-sequential-recommendation",
+    "year": 2023,
+    "title": "AutoSeqRec: Autoencoder for Efficient Sequential Recommendation",
+    "authors": "Sijia Liu, Jiahao Liu, Hansu Gu, Dongsheng Li, Tun Lu, Peng Zhang and Ning Gu.",
+    "venue": "The 32nd ACM International Conference on Information and Knowledge Management (CIKM)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://arxiv.org/pdf/2308.06878.pdf",
+    "include_in_publications": true
+  },
+  {
+    "id": "2023-towards-deeper-lighter-and-interpretable-cross-network-for-ctr-predictio",
+    "year": 2023,
+    "title": "Towards Deeper, Lighter and Interpretable Cross Network for CTR Prediction",
+    "authors": "Fangye Wang, Hansu Gu, Dongsheng Li, Tun Lu, Peng Zhang and Ning Gu.",
+    "venue": "The 32nd ACM International Conference on Information and Knowledge Management (CIKM)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://arxiv.org/pdf/2311.04635.pdf",
+    "include_in_publications": true
+  },
+  {
+    "id": "2023-adamedgraph-adaboosting-graph-neural-networks-for-personalized-medicine",
+    "year": 2023,
+    "title": "AdaMedGraph: Adaboosting Graph Neural Networks for Personalized Medicine",
+    "authors": "Jie Lian, Xufang Luo, Caihua Shan, Dongqi Han, Varut Vardhanabhuti, Dongsheng Li.",
+    "venue": "Machine Learning for Health (ML4H)",
+    "status": "published",
+    "selected": false,
+    "selected_areas": [
+      "brain-inspired-ai"
+    ],
+    "paper_url": "https://arxiv.org/pdf/2311.14304.pdf",
+    "include_in_publications": true
+  },
+  {
+    "id": "2023-end-to-end-word-level-pronunciation-assessment-with-mask-pre-training",
+    "year": 2023,
+    "title": "End-to-End Word-Level Pronunciation Assessment with MASK Pre-training",
+    "authors": "Yukang Liang, Kaitao Song, Shaoguang Mao, Huiqiang Jiang, Luna Qiu, Yuqing Yang, Dongsheng Li, Linli Xu, Lili Qiu.",
+    "venue": "The 24th INTERSPEECH Conference (INTERSPEECH)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://arxiv.org/pdf/2306.02682.pdf",
+    "include_in_publications": true
+  },
+  {
+    "id": "2023-protecting-the-future-neonatal-seizure-detection-with-spatial-temporal-m",
+    "year": 2023,
+    "title": "Protecting the Future: Neonatal Seizure Detection with Spatial-Temporal Modeling",
+    "authors": "Ziyue Li, Yuchen Fang, You Li, Kan Ren, Yansen Wang, Xufang Luo, Juanyong Duan, Congrui Huang, Dongsheng Li, Lili Qiu.",
+    "venue": "IEEE International Conference on Systems, Man, and Cybernetics (SMC)",
+    "status": "published",
+    "areas": [
+      "bci"
+    ],
+    "selected": false,
+    "paper_url": "https://arxiv.org/pdf/2307.05382.pdf",
+    "include_in_publications": true,
+    "citation_id": "statenet",
+    "citation_author": "Li et al.",
+    "citation_venue": "IEEE SMC 2023"
+  },
+  {
+    "id": "2023-unsupervised-video-anomaly-detection-for-stereotypical-behaviours-in-aut",
+    "year": 2023,
+    "title": "Unsupervised Video Anomaly Detection for Stereotypical Behaviours in Autism",
+    "authors": "Jiaqi Gao, Xinyang Jiang, Yuqing Yang, Dongsheng Li, Lili Qiu.",
+    "venue": "IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://arxiv.org/pdf/2302.13748.pdf",
+    "include_in_publications": true
+  },
+  {
+    "id": "2023-leveraging-pretrained-representations-with-task-related-keywords-for-alz",
+    "year": 2023,
+    "title": "Leveraging Pretrained Representations with Task-related Keywords for Alzheimer's Disease Detection",
+    "authors": "Jinchao Li, Kaitao Song, Junan Li, Bo Zheng, Dongsheng Li, Xixin Wu, Xunying Liu, Helen Meng.",
+    "venue": "IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://arxiv.org/pdf/2303.08019.pdf",
+    "include_in_publications": true
+  },
+  {
+    "id": "2023-a-hierarchical-regression-chain-framework-for-affective-vocal-burst-reco",
+    "year": 2023,
+    "title": "A Hierarchical Regression Chain Framework for Affective Vocal Burst Recognition",
+    "authors": "Jinchao Li, Xixin Wu, Kaitao Song, Dongsheng Li, Xunying Liu, Helen Meng.",
+    "venue": "IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://arxiv.org/pdf/2303.08027.pdf",
+    "include_in_publications": true
+  },
+  {
+    "id": "2023-invisible-backdoor-attack-with-dynamic-triggers-against-person-re-identi",
+    "year": 2023,
+    "title": "Invisible Backdoor Attack with Dynamic Triggers against Person Re-identification",
+    "authors": "Wenli Sun, Xinyang Jiang, Shuguang Dou, Dongsheng Li, Douqian Miao, Cheng Deng, Cairong Zhao.",
+    "venue": "IEEE Transactions on Information Forensics and Security (TIFS)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://arxiv.org/pdf/2211.10933.pdf",
+    "include_in_publications": true
+  },
+  {
+    "id": "2023-a-time-aware-self-attention-based-neural-network-model-for-sequential-re",
+    "year": 2023,
+    "title": "A Time-aware Self-attention Based Neural Network Model for Sequential Recommendation",
+    "authors": "Yihu Zhang, Bo Yang, Haodong Liu, Dongsheng Li.",
+    "venue": "Applied Soft Computing (ASOC)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://doi.org/10.1016/j.asoc.2022.109894",
+    "include_in_publications": true
+  },
+  {
+    "id": "2023-triple-structural-information-modelling-for-accurate-explainable-and-int",
+    "year": 2023,
+    "title": "Triple Structural Information Modelling for Accurate, Explainable and Interactive Recommendation",
+    "authors": "Jiahao Liu, Dongsheng Li, Hansu Gu, Tun Lu, Peng Zhang, Li Shang and Ning Gu.",
+    "venue": "The 46th International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://arxiv.org/pdf/2304.11528.pdf",
+    "include_in_publications": true
+  },
+  {
+    "id": "2023-learning-multi-agent-intention-aware-communication-for-optimal-multi-ord",
+    "year": 2023,
+    "title": "Learning Multi-Agent Intention-Aware Communication for Optimal Multi-Order Execution in Finance",
+    "authors": "Yuchen Fang, Zhenggang Tang, Kan Ren, Weiqing Liu, Li Zhao, Jiang Bian, Dongsheng Li, Weinan Zhang, Yong Yu, Tie-Yan Liu.",
+    "venue": "The 29th SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+    "status": "published",
+    "areas": [
+      "ai-agents"
+    ],
+    "selected": false,
+    "selected_areas": [
+      "ai-agents"
+    ],
+    "paper_url": "https://arxiv.org/pdf/2307.03119.pdf",
+    "include_in_publications": true,
+    "citation_id": "multi-order",
+    "citation_author": "Fang et al.",
+    "citation_venue": "KDD 2023"
+  },
+  {
+    "id": "2023-towards-understanding-omission-in-dialogue-summarization",
+    "year": 2023,
+    "title": "Towards Understanding Omission in Dialogue Summarization",
+    "authors": "Yicheng Zou, Kaitao Song, Xu Tan, Zhongkai Fu, Tao Gui, Qi Zhang and Dongsheng Li.",
+    "venue": "The 61st Annual Meeting of the Association for Computational Linguistics (ACL)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://arxiv.org/pdf/2211.07145.pdf",
+    "include_in_publications": true
+  },
+  {
+    "id": "2023-diffusionner-boundary-diffusion-for-named-entity-recognition",
+    "year": 2023,
+    "title": "DiffusionNER: Boundary Diffusion for Named Entity Recognition",
+    "authors": "Yongliang Shen, Kaitao Song, Xu Tan, Dongsheng Li, Weiming Lu and Yueting Zhuang.",
+    "venue": "The 61st Annual Meeting of the Association for Computational Linguistics (ACL)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://arxiv.org/pdf/2305.13298.pdf",
+    "include_in_publications": true
+  },
+  {
+    "id": "2023-circuitnet-a-generic-neural-network-to-realize-universal-circuit-motif-m",
+    "year": 2023,
+    "title": "CircuitNet: A Generic Neural Network to Realize Universal Circuit Motif Modeling",
+    "authors": "Yansen Wang, Xinyang Jiang, Kan Ren, Caihua Shan, Xufang Luo, Dongqi Han, Kaitao Song, Yifei Shen, Dongsheng Li.",
+    "venue": "The Fortieth International Conference on Machine Learning (ICML)",
+    "status": "published",
+    "areas": [
+      "brain-inspired-ai"
+    ],
+    "selected": true,
+    "project_id": "circuitnet",
+    "paper_url": "https://openreview.net/pdf?id=Fl9q5z40e3",
+    "include_in_publications": true,
+    "citation_id": "circuitnet",
+    "citation_author": "Wang et al.",
+    "citation_venue": "ICML 2023"
+  },
+  {
+    "id": "2023-online-video-super-resolution-with-convolutional-kernel-bypass-grafts",
+    "year": 2023,
+    "title": "Online Video Super-Resolution with Convolutional Kernel Bypass Grafts",
+    "authors": "Jun Xiao, Xinyang Jiang, Ningxin Zheng, Huan Yang, Yifan Yang, Yuqing Yang, Dongsheng Li, Kin-Man Lam.",
+    "venue": "IEEE Transactions on Multimedia (TMM)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://arxiv.org/pdf/2208.02470.pdf",
+    "include_in_publications": true
+  },
+  {
+    "id": "2023-personalized-graph-signal-processing-for-collaborative-filtering",
+    "year": 2023,
+    "title": "Personalized Graph Signal Processing for Collaborative Filtering",
+    "authors": "Jiahao Liu, Dongsheng Li, Hansu Gu, Tun Lu, Peng Zhang, Li Shang and Ning Gu.",
+    "venue": "The Web Conference (WWW)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://arxiv.org/pdf/2302.02113.pdf",
+    "include_in_publications": true
+  },
+  {
+    "id": "2023-self-supervised-semi-implicit-graph-variational-auto-encoders-with-maski",
+    "year": 2023,
+    "title": "Self-supervised Semi-implicit Graph Variational Auto-encoders with Masking",
+    "authors": "Xiang Li, Tiandi Ye, Caihua Shan, Dongsheng Li and Ming Gao.",
+    "venue": "The Web Conference (WWW)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://arxiv.org/pdf/2301.12458.pdf",
+    "include_in_publications": true
+  },
+  {
+    "id": "2023-simple-specialized-model-sample-matching-for-domain-generalization",
+    "year": 2023,
+    "title": "SIMPLE: Specialized Model-Sample Matching for Domain Generalization",
+    "authors": "Ziyue Li, Kan Ren, XINYANG JIANG, Yifei Shen, Haipeng Zhang, Dongsheng Li.",
+    "venue": "The 11th International Conference on Learning Representations (ICLR)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://openreview.net/pdf?id=BqrPeZ_e5P",
+    "include_in_publications": true
+  },
+  {
+    "id": "2023-ea-has-bench-energy-aware-hyperparameter-and-architecture-search-benchma",
+    "year": 2023,
+    "title": "EA-HAS-Bench: Energy-aware Hyperparameter and Architecture Search Benchmark",
+    "authors": "Shuguang Dou, XINYANG JIANG, Cai Rong Zhao, Dongsheng Li.",
+    "venue": "The 11th International Conference on Learning Representations (ICLR). 2023 (Spotlight)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://openreview.net/pdf?id=n-bvaLSCC78",
+    "include_in_publications": true
+  },
+  {
+    "id": "2023-over-parameterized-model-optimization-with-polyak-l-ojasiewicz-condition",
+    "year": 2023,
+    "title": "Over-parameterized Model Optimization with Polyak-{\\L}ojasiewicz Condition",
+    "authors": "Yixuan Chen, Yubin Shi, Mingzhi Dong, Xiaochen Yang, Dongsheng Li, Yujiang Wang, Robert Dick, Qin Lv, Yingying Zhao, Fan Yang, Ning Gu, Li Shang.",
+    "venue": "The 11th International Conference on Learning Representations (ICLR)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://openreview.net/pdf?id=aBIpZvMdS56",
+    "include_in_publications": true
+  },
+  {
+    "id": "2023-explaining-temporal-graph-models-through-an-explorer-navigator-framework",
+    "year": 2023,
+    "title": "Explaining Temporal Graph Models through an Explorer-Navigator Framework",
+    "authors": "Wenwen Xia, Mincai Lai, Caihua Shan, Yao Zhang, Xinnan Dai, Xiang Li, Dongsheng Li.",
+    "venue": "The 11th International Conference on Learning Representations (ICLR)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://openreview.net/pdf?id=BR_ZhvcYbGJ",
+    "include_in_publications": true
+  },
+  {
+    "id": "2023-data-continuity-matters-improving-sequence-modeling-with-lipschitz-regul",
+    "year": 2023,
+    "title": "Data Continuity Matters: Improving Sequence Modeling with Lipschitz Regularizer",
+    "authors": "Eric Qu, Xufang Luo, Dongsheng Li.",
+    "venue": "The 11th International Conference on Learning Representations (ICLR). 2023 (Spotlight)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://openreview.net/pdf?id=27uBgHuoSQ",
+    "include_in_publications": true
+  },
+  {
+    "id": "2023-cl4ctr-a-contrastive-learning-framework-for-ctr-prediction",
+    "year": 2023,
+    "title": "CL4CTR: A Contrastive Learning Framework for CTR Prediction",
+    "authors": "Fangye Wang, Yingxu Wang, Dongsheng Li, Hansu Gu, Tun Lu, Peng Zhang, Ning Gu.",
+    "venue": "The 16th ACM International Conference on Web Search and Data Mining (WSDM)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://arxiv.org/pdf/2212.00522.pdf",
+    "include_in_publications": true
+  },
+  {
+    "id": "2023-towards-inference-efficient-deep-ensemble-learning",
+    "year": 2023,
+    "title": "Towards Inference Efficient Deep Ensemble Learning",
+    "authors": "Ziyue Li, Kan Ren, Yifan Yang, Xinyang Jiang, Yuqing Yang, Dongsheng Li.",
+    "venue": "The 37th AAAI Conference on Artificial Intelligence (AAAI)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://arxiv.org/pdf/2301.12378.pdf",
+    "include_in_publications": true
+  },
+  {
+    "id": "2023-adaptive-policy-learning-for-offline-to-online-reinforcement-learning",
+    "year": 2023,
+    "title": "Adaptive Policy Learning for Offline-to-Online Reinforcement Learning",
+    "authors": "Han Zheng, Xufang Luo, Pengfei Wei, Xuan Song, Dongsheng Li, Jing Jiang.",
+    "venue": "The 37th AAAI Conference on Artificial Intelligence (AAAI)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://arxiv.org/pdf/2303.07693.pdf",
+    "include_in_publications": true
+  },
+  {
+    "id": "2023-learning-decomposed-spatial-relations-for-multi-variate-time-series-mode",
+    "year": 2023,
+    "title": "Learning Decomposed Spatial Relations for Multi-Variate Time-Series Modeling",
+    "authors": "Yuchen Fang, Kan Ren, Caihua Shan, Yifei Shen, You Li, Weinan Zhang, Yong Yu, Dongsheng Li.",
+    "venue": "The 37th AAAI Conference on Artificial Intelligence (AAAI)",
+    "status": "published",
+    "areas": [
+      "bci"
+    ],
+    "selected": false,
+    "paper_url": "https://www.microsoft.com/en-us/research/uploads/prod/2023/02/2023-AAAI-Learning-Decomposed-Spatial-Relations-for-Multi-Variate-Time-Series-Modeling.pdf",
+    "include_in_publications": true
+  },
+  {
+    "id": "2023-similarity-distribution-based-membership-inference-attack-on-person-re-i",
+    "year": 2023,
+    "title": "Similarity Distribution based Membership Inference Attack on Person Re-identification",
+    "authors": "Junyao Gao, Xinyang Jiang, Huishuai Zhang, Yifan Yang, Shuguang Dou, Dongsheng Li, Duoqian Miao, Cheng Deng, Cairong Zhao.",
+    "venue": "The 37th AAAI Conference on Artificial Intelligence (AAAI)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://arxiv.org/pdf/2211.15918.pdf",
+    "include_in_publications": true
+  },
+  {
+    "id": "2022-unveiling-causal-attention-in-dogs-eyes-with-smart-eyewear",
+    "year": 2022,
+    "title": "Unveiling Causal Attention in Dogs' Eyes with Smart Eyewear",
+    "authors": "Yingying Zhao, Ning Li, Wentao Pan, Yujiang Wang, Mingzhi Dong, Xianghua Ding, Qin Lv, Robert P. Dick, Dongsheng Li, Fan Yang, Tun Lu, Ning Gu, Li Shang.",
+    "venue": "ACM Interactive Mobile Wearable & Ubiquitous Technologies (IMWUT), Vol. 6, No. 4",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://dl.acm.org/doi/pdf/10.1145/3569490",
+    "include_in_publications": true
+  },
+  {
+    "id": "2022-parameter-free-dynamic-graph-embedding-for-link-prediction",
+    "year": 2022,
+    "title": "Parameter-free Dynamic Graph Embedding for Link Prediction",
+    "authors": "Jiahao Liu, Dongsheng Li, Hansu Gu, Tun Lu, Peng Zhang, Ning Gu.",
+    "venue": "The Thirty-sixth Conference on Neural Information Processing Systems (NeurIPS)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "http://recmind.cn/papers/freegem_nips22.pdf",
+    "include_in_publications": true
+  },
+  {
+    "id": "2022-improving-hypernasality-estimation-with-automatic-speech-recognition-in",
+    "year": 2022,
+    "title": "Improving Hypernasality Estimation with Automatic Speech Recognition in Cleft Palate Speech",
+    "authors": "Kaitao Song, Teng Wan, Bixia Wang, Huiqiang Jiang, Luna Qiu, Jiahang Xu, Liping Jiang, Qun Lou, Yuqing Yang, Dongsheng Li, Xudong Wang, Lili Qiu.",
+    "venue": "The 23rd Interspeech Conference (INTERSPEECH)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://arxiv.org/pdf/2208.05122.pdf",
+    "include_in_publications": true
+  },
+  {
+    "id": "2022-metabolic-characterization-of-hypertrophic-cardiomyopathy-in-human-heart",
+    "year": 2022,
+    "title": "Metabolic characterization of hypertrophic cardiomyopathy in human heart",
+    "authors": "Wenmin Wang, Jizheng Wang, Ke Yao, Shuiyun Wang, Meng Nie, Yizi Zhao, Bohong Wang, Huanhuan Pang, Jingjing Xu, Guixin Wu, Minjie Lu, Nan Tang, Chunmei Qi, Hengzhi Pei, Xufang Luo, Dongsheng Li, Tianshu Yang, Qing Sun, Xiang Wei, Yan Li, Dingsheng Jiang, Peng Li, Lei Song, Zeping Hu.",
+    "venue": "Nature Cardiovascular Research",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://www.researchgate.net/publication/360493842_Metabolic_characterization_of_hypertrophic_cardiomyopathy_in_human_heart#fullTextFileContent",
+    "include_in_publications": true
+  },
+  {
+    "id": "2022-transcormer-transformer-for-sentence-scoring-with-sliding-language-model",
+    "year": 2022,
+    "title": "Transcormer: Transformer for Sentence Scoring with Sliding Language Modeling",
+    "authors": "Kaitao Song, Yichong Leng, Xu Tan, Yicheng Zou, Tao Qin, Dongsheng Li.",
+    "venue": "The Thirty-sixth Conference on Neural Information Processing Systems (NeurIPS)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://arxiv.org/pdf/2205.12986.pdf",
+    "include_in_publications": true
+  },
+  {
+    "id": "2022-vrl3-a-data-driven-framework-for-visual-deep-reinforcement-learning",
+    "year": 2022,
+    "title": "VRL3: A Data-Driven Framework for Visual Deep Reinforcement Learning",
+    "authors": "Che Wang, Xufang Luo, Keith W. Ross, Dongsheng Li.",
+    "venue": "The Thirty-sixth Conference on Neural Information Processing Systems (NeurIPS)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://arxiv.org/pdf/2202.10324.pdf",
+    "include_in_publications": true
+  },
+  {
+    "id": "2022-bootstrapped-transformer-for-offline-reinforcement-learning",
+    "year": 2022,
+    "title": "Bootstrapped Transformer for Offline Reinforcement Learning",
+    "authors": "Kerong Wang, Hanye Zhao, Xufang Luo, Kan Ren, Weinan Zhang, Dongsheng Li.",
+    "venue": "The Thirty-sixth Conference on Neural Information Processing Systems (NeurIPS)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://arxiv.org/pdf/2206.08569.pdf",
+    "include_in_publications": true
+  },
+  {
+    "id": "2022-reinforcement-learning-with-automated-auxiliary-loss-search",
+    "year": 2022,
+    "title": "Reinforcement Learning with Automated Auxiliary Loss Search",
+    "authors": "Tairan He, Yuge Zhang, Kan Ren, Che Wang, Minghuan Liu, Weinan Zhang, Dongsheng Li, Yuqing Yang.",
+    "venue": "The Thirty-sixth Conference on Neural Information Processing Systems (NeurIPS)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "https://arxiv.org/pdf/2210.06041.pdf",
+    "include_in_publications": true
+  },
+  {
+    "id": "2022-cmmd-cross-metric-multi-dimensional-root-cause-analysis",
+    "year": 2022,
+    "title": "CMMD: Cross-Metric Multi-Dimensional Root Cause Analysis",
+    "authors": "Shifu Yan, Caihua Shan, Wenyi Yang, Bixiong Xu, Dongsheng Li, Lili Qiu, Jie Tong, Qi Zhang.",
+    "venue": "The 28th ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "http://recmind.cn/papers/cmmd_kdd22.pdf",
+    "include_in_publications": true
+  },
+  {
+    "id": "2022-enhancing-ctr-prediction-with-context-aware-feature-representation-learn",
+    "year": 2022,
+    "title": "Enhancing CTR Prediction with Context-Aware Feature Representation Learning",
+    "authors": "Fangye Wang, Yingxu Wang, Dongsheng Li, Hansu Gu, Tun Lu, Peng Zhang, Ning Gu.",
+    "venue": "The 45th International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "http://recmind.cn/papers/frnet_sigir22.pdf",
+    "include_in_publications": true
+  },
+  {
+    "id": "2022-finding-global-homophily-in-graph-neural-networks-when-meeting-heterophi",
+    "year": 2022,
+    "title": "Finding Global Homophily in Graph Neural Networks When Meeting Heterophily",
+    "authors": "Xiang Li, Renyu Zhu, Yao Cheng, Caihua Shan, Siqiang Luo, Dongsheng Li, Weining Qian.",
+    "venue": "The 39th International Conference on Machine Learning (ICML)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "http://recmind.cn/papers/glognn_icml22.pdf",
+    "include_in_publications": true
+  },
+  {
+    "id": "2022-towards-applicable-reinforcement-learning-improving-the-generalization-a",
+    "year": 2022,
+    "title": "Towards Applicable Reinforcement Learning: Improving the Generalization and Sample Efficiency with Policy Ensemble",
+    "authors": "Zhengyu Yang, Kan Ren, Xufang Luo, Minghuan Liu, Weiqing Liu, Jiang Bian, Weinan Zhang, Dongsheng Li.",
+    "venue": "The 31st International Joint Conference on Artificial Intelligence (IJCAI)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "http://recmind.cn/papers/policyens_ijcai22.pdf",
+    "include_in_publications": true
+  },
+  {
+    "id": "2022-rendernet-unified-2d-3d-recognizer-with-latent-space-rendering",
+    "year": 2022,
+    "title": "RenderNet: Unified 2D/3D Recognizer with Latent Space Rendering",
+    "authors": "Ruoxi Shi, Xinyang Jiang, Caihua Shan, Yansen Wang, Dongsheng Li.",
+    "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR). 2022 (Oral)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "http://recmind.cn/papers/rendernet_cvpr22.pdf",
+    "include_in_publications": true
+  },
+  {
+    "id": "2022-variational-oracle-guiding-for-reinforcement-learning",
+    "year": 2022,
+    "title": "Variational oracle guiding for reinforcement learning",
+    "authors": "Dongqi Han, Tadashi Kozuno, Xufang Luo, Zhao-Yun Chen, Kenji Doya, Yuqing Yang, Dongsheng Li.",
+    "venue": "The Tenth International Conference on Learning Representations (ICLR)",
+    "status": "published",
+    "selected": false,
+    "selected_areas": [
+      "brain-inspired-ai"
+    ],
+    "paper_url": "http://recmind.cn/papers/vlog_iclr22.pdf",
+    "include_in_publications": true
+  },
+  {
+    "id": "2022-recursive-disentanglement-network",
+    "year": 2022,
+    "title": "Recursive Disentanglement Network",
+    "authors": "Yixuan Chen, Yubin Shi, Dongsheng Li, Yujiang Wang, Mingzhi Dong, Yingying Zhao, Robert Dick, Qin Lv, Fan Yang, Li Shang.",
+    "venue": "The Tenth International Conference on Learning Representations (ICLR)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "http://recmind.cn/papers/recurd_iclr22.pdf",
+    "include_in_publications": true
+  },
+  {
+    "id": "2022-fire-fast-incremental-recommendation-with-graph-signal-processing",
+    "year": 2022,
+    "title": "FIRE: Fast Incremental Recommendation with Graph Signal Processing",
+    "authors": "Jiafeng Xia, Dongsheng Li, Hansu Gu, Jiahao Liu, Tun Lu and Ning Gu.",
+    "venue": "The Web Conference (WWW)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "http://recmind.cn/papers/fire_www22.pdf",
+    "include_in_publications": true
+  },
+  {
+    "id": "2022-cross-modal-ambiguity-learning-for-multimodal-fake-news-detection",
+    "year": 2022,
+    "title": "Cross-Modal Ambiguity Learning for Multimodal Fake News Detection",
+    "authors": "Yixuan Chen, Dongsheng Li, Peng Zhang, Jie Sui, Qin Lv, Lu Tun and Li Shang.",
+    "venue": "The Web Conference (WWW)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "http://recmind.cn/papers/cafe_www22.pdf",
+    "include_in_publications": true
+  },
+  {
+    "id": "2022-mindsim-user-simulator-for-news-recommenders",
+    "year": 2022,
+    "title": "MINDSim: User Simulator for News Recommenders",
+    "authors": "Xufang Luo, Zheng Liu, Shitao Xiao, Xing Xie and Dongsheng Li.",
+    "venue": "The Web Conference (WWW)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "http://recmind.cn/papers/mindsim_www22.pdf",
+    "include_in_publications": true
+  },
+  {
+    "id": "2022-accurate-and-explainable-recommendation-via-review-rationalization",
+    "year": 2022,
+    "title": "Accurate and Explainable Recommendation via Review Rationalization",
+    "authors": "Sicheng Pan, Dongsheng Li, Hansu Gu, Tun Lu, Xufang Luo and Ning Gu.",
+    "venue": "The Web Conference (WWW)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "http://recmind.cn/papers/r3_www22.pdf",
+    "include_in_publications": true
+  },
+  {
+    "id": "2022-neural-piecewise-constant-delay-differential-equations",
+    "year": 2022,
+    "title": "Neural Piecewise-Constant Delay Differential Equations",
+    "authors": "Qunxi Zhu, Yifei Shen, Dongsheng Li, Wei Lin.",
+    "venue": "Thirty-Sixth AAAI Conference on Artificial Intelligence (AAAI)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "http://recmind.cn/papers/npcdde_aaai22.pdf",
+    "include_in_publications": true
+  },
+  {
+    "id": "2022-invariant-information-bottleneck-for-domain-generalization",
+    "year": 2022,
+    "title": "Invariant Information Bottleneck for Domain Generalization",
+    "authors": "Bo Li, Yifei Shen, Yezhen Wang, Wenzhen Zhu, Colorado J. Reed, Jun Zhang, Dongsheng Li, Kurt Keutzer, Han Zhao.",
+    "venue": "Thirty-Sixth AAAI Conference on Artificial Intelligence (AAAI)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "http://recmind.cn/papers/iib_aaai22.pdf",
+    "include_in_publications": true
+  },
+  {
+    "id": "2021-predicting-the-effect-of-confinement-on-the-covid-19-spread-using-machin",
+    "year": 2021,
+    "title": "Predicting the effect of confinement on the COVID-19 spread using machine learning enriched with satellite air pollution observations.",
+    "authors": "Xing, X., Xiong, Y., Yang, R., Wang, R., Wang, W., Kan, H., Lu, T., Li, D., Cao, J., Peñuelas, J., Ciais, P., Bauer, N., Boucher, O., Balkanski, Y., Hauglustaine, D., Brasseur, G., Morawska, L., Janssens. I.A., Wang, X., Sardans, J., Wang, Y., Deng, Y., Wang, L., Chen, J., Tang, X., Zhang, R.",
+    "venue": "Proceedings of the National Academy of Sciences (PNAS)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "http://recmind.cn/papers/PNAS21.pdf",
+    "include_in_publications": true
+  },
+  {
+    "id": "2021-recognizing-vector-graphics-without-rasterization",
+    "year": 2021,
+    "title": "Recognizing Vector Graphics without Rasterization",
+    "authors": "Xinyang Jiang, Lu Liu, Caihua Shan, Yifei Shen, Xuanyi Dong, Dongsheng Li.",
+    "venue": "The 2021 Conference on Neural Information Processing Systems (NeurIPS)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "http://recmind.cn/papers/yolat_nips21.pdf",
+    "include_in_publications": true
+  },
+  {
+    "id": "2021-reinforcement-learning-enhanced-explainer-for-graph-neural-networks",
+    "year": 2021,
+    "title": "Reinforcement Learning Enhanced Explainer for Graph Neural Networks",
+    "authors": "Caihua Shan, Yifei Shen, Yao Zhang, Xiang Li, Dongsheng Li.",
+    "venue": "The 2021 Conference on Neural Information Processing Systems (NeurIPS)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "http://recmind.cn/papers/explainer_nips21.pdf",
+    "include_in_publications": true
+  },
+  {
+    "id": "2021-towards-generating-real-world-time-series-data",
+    "year": 2021,
+    "title": "Towards Generating Real-World Time Series Data",
+    "authors": "Hengzhi Pei, Kan Ren, Yuqing Yang, Chang Liu, Tao Qin, and Dongsheng Li.",
+    "venue": "The 21st IEEE International Conference on Data Mining (ICDM)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "http://recmind.cn/papers/RTSGAN_icdm21.pdf",
+    "include_in_publications": true
+  },
+  {
+    "id": "2021-how-powerful-is-graph-convolution-for-recommendation",
+    "year": 2021,
+    "title": "How Powerful is Graph Convolution for Recommendation?",
+    "authors": "Yifei Shen, Yongji Wu, Yao Zhang, Caihua Shan, Jun Zhang, B. Khaled Letaief and Dongsheng Li.",
+    "venue": "The 30th ACM International Conference on Information and Knowledge Management (CIKM)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "http://recmind.cn/papers/GCN_cikm21.pdf",
+    "include_in_publications": true
+  },
+  {
+    "id": "2021-cope-modeling-continuous-propagation-and-evolution-on-interaction-graph",
+    "year": 2021,
+    "title": "CoPE: Modeling Continuous Propagation and Evolution on Interaction Graph",
+    "authors": "Yao Zhang, Yun Xiong, Dongsheng Li, Caihua Shan, Kan Ren and Yangyong Zhu.",
+    "venue": "The 30th ACM International Conference on Information and Knowledge Management (CIKM)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "http://recmind.cn/papers/CoPE_cikm21.pdf",
+    "include_in_publications": true
+  },
+  {
+    "id": "2021-energy-based-open-world-uncertainty-modeling-for-confidence-calibration",
+    "year": 2021,
+    "title": "Energy-Based Open-World Uncertainty Modeling for Confidence Calibration",
+    "authors": "Yezhen Wang, Bo Li, Tong Che, Kaiyang Zhou, Ziwei Liu, Dongsheng Li.",
+    "venue": "International Conference on Computer Vision (ICCV)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "http://recmind.cn/papers/EOW_iccv21.pdf",
+    "include_in_publications": true
+  },
+  {
+    "id": "2021-a-reinforcement-learning-based-energy-efficient-framework-for-multi-task",
+    "year": 2021,
+    "title": "A Reinforcement-Learning-Based Energy-Efficient Framework for Multi-Task Video Analytics Pipeline",
+    "authors": "Yingying Zhao, Mingzhi Dong, Yujiang Wang, Da Feng, Qin Lv, Robert Dick, Dongsheng Li, Tun Lu, Ning Gu, Li Shang.",
+    "venue": "IEEE Transactions on Multimedia (TMM)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "http://recmind.cn/papers/mtva_tmm21.pdf",
+    "include_in_publications": true
+  },
+  {
+    "id": "2021-learning-invariant-representations-and-risks-for-semi-supervised-domain",
+    "year": 2021,
+    "title": "Learning Invariant Representations and Risks for Semi-supervised Domain Adaptation",
+    "authors": "Bo Li, Yezhen Wang, Shanghang Zhang, Dongsheng Li, Trevor Darrell, Kurt Keutzer, Han Zhao.",
+    "venue": "The Conference on Computer Vision and Pattern Recognition (CVPR)",
+    "status": "published",
+    "selected": false,
+    "paper_url": "http://recmind.cn/papers/lirr_cvpr21.pdf",
+    "include_in_publications": true
+  },
+  {
+    "id": "project-navigate-by-abstraction",
+    "citation_id": "navigate-by-abstraction",
+    "citation_author": "Lu et al.",
+    "citation_venue": "2026, under review",
+    "year": 2026,
+    "title": "Navigate By Abstraction: Learning Accurate Quadruped Navigation on Rough Terrain",
+    "authors": "Yuanjie Lu, Dongqi Han, Zhenyu Hou, Dongsheng Li, Chengzhi Mao, Xuesu Xiao",
+    "venue": "Under review",
+    "status": "under_review",
+    "paper_url": "https://navigate-by-abstraction.github.io/nba-official-website/",
+    "areas": [
+      "brain-inspired-ai"
+    ],
+    "project_id": "navigate-by-abstraction",
+    "include_in_publications": false
+  },
+  {
+    "id": "project-marla",
+    "citation_id": "marla",
+    "citation_author": "Chen et al.",
+    "citation_venue": "medRxiv 2026 (preprint)",
+    "year": 2026,
+    "title": "MARLA: An Autonomous Agent for Medical AI Research and Development",
+    "authors": "",
+    "venue": "medRxiv",
+    "status": "preprint",
+    "paper_url": "https://www.medrxiv.org/content/10.64898/2026.08.21.26361049v2.full.pdf",
+    "areas": [
+      "ai-agents"
+    ],
+    "project_id": "marla",
+    "include_in_publications": false
+  }
+]

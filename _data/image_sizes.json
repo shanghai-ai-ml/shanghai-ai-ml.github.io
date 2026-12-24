@@ -1,0 +1,346 @@
+{
+  "/img/research-areas/ai-agents.svg": {
+    "width": 1200,
+    "height": 675,
+    "webp": []
+  },
+  "/img/research-areas/bci.svg": {
+    "width": 1200,
+    "height": 675,
+    "webp": []
+  },
+  "/img/research-areas/brain-inspired-ai.svg": {
+    "width": 1200,
+    "height": 675,
+    "webp": []
+  },
+  "/img/agent/EMPO2_figure_4.png": {
+    "width": 1206,
+    "height": 336,
+    "webp": [
+      {
+        "src": "/img/agent/EMPO2_figure_4.480.webp",
+        "width": 480,
+        "height": 134
+      },
+      {
+        "src": "/img/agent/EMPO2_figure_4.960.webp",
+        "width": 960,
+        "height": 267
+      }
+    ]
+  },
+  "/img/agent/EvoAgent_figure_1.png": {
+    "width": 904,
+    "height": 1084,
+    "webp": [
+      {
+        "src": "/img/agent/EvoAgent_figure_1.480.webp",
+        "width": 480,
+        "height": 576
+      }
+    ]
+  },
+  "/img/agent/MARLA_overview.svg": {
+    "width": 600,
+    "height": 332,
+    "webp": []
+  },
+  "/img/agent/overview.jpg": {
+    "width": 1246,
+    "height": 1240,
+    "webp": [
+      {
+        "src": "/img/agent/overview.480.webp",
+        "width": 480,
+        "height": 478
+      },
+      {
+        "src": "/img/agent/overview.960.webp",
+        "width": 960,
+        "height": 955
+      }
+    ]
+  },
+  "/img/ai_brain/CPG_PE_figure_1.png": {
+    "width": 1191,
+    "height": 555,
+    "webp": [
+      {
+        "src": "/img/ai_brain/CPG_PE_figure_1.480.webp",
+        "width": 480,
+        "height": 224
+      },
+      {
+        "src": "/img/ai_brain/CPG_PE_figure_1.960.webp",
+        "width": 960,
+        "height": 447
+      }
+    ]
+  },
+  "/img/ai_brain/CircuitNet_overview.png": {
+    "width": 1686,
+    "height": 488,
+    "webp": [
+      {
+        "src": "/img/ai_brain/CircuitNet_overview.480.webp",
+        "width": 480,
+        "height": 139
+      },
+      {
+        "src": "/img/ai_brain/CircuitNet_overview.960.webp",
+        "width": 960,
+        "height": 278
+      },
+      {
+        "src": "/img/ai_brain/CircuitNet_overview.1440.webp",
+        "width": 1440,
+        "height": 417
+      }
+    ]
+  },
+  "/img/ai_brain/EEG2Video_figure_4.png": {
+    "width": 1201,
+    "height": 766,
+    "webp": [
+      {
+        "src": "/img/ai_brain/EEG2Video_figure_4.480.webp",
+        "width": 480,
+        "height": 306
+      },
+      {
+        "src": "/img/ai_brain/EEG2Video_figure_4.960.webp",
+        "width": 960,
+        "height": 612
+      }
+    ]
+  },
+  "/img/ai_brain/EgoBrain_figure_3.png": {
+    "width": 1268,
+    "height": 637,
+    "webp": [
+      {
+        "src": "/img/ai_brain/EgoBrain_figure_3.480.webp",
+        "width": 480,
+        "height": 241
+      },
+      {
+        "src": "/img/ai_brain/EgoBrain_figure_3.960.webp",
+        "width": 960,
+        "height": 482
+      }
+    ]
+  },
+  "/img/ai_brain/KoPE_figure_1.png": {
+    "width": 1249,
+    "height": 568,
+    "webp": [
+      {
+        "src": "/img/ai_brain/KoPE_figure_1.480.webp",
+        "width": 480,
+        "height": 218
+      },
+      {
+        "src": "/img/ai_brain/KoPE_figure_1.960.webp",
+        "width": 960,
+        "height": 437
+      }
+    ]
+  },
+  "/img/ai_brain/NC_figure_1.png": {
+    "width": 2431,
+    "height": 1755,
+    "webp": [
+      {
+        "src": "/img/ai_brain/NC_figure_1.480.webp",
+        "width": 480,
+        "height": 347
+      },
+      {
+        "src": "/img/ai_brain/NC_figure_1.960.webp",
+        "width": 960,
+        "height": 693
+      },
+      {
+        "src": "/img/ai_brain/NC_figure_1.1440.webp",
+        "width": 1440,
+        "height": 1040
+      }
+    ]
+  },
+  "/img/ai_brain/NeuroLM_model.png": {
+    "width": 1241,
+    "height": 721,
+    "webp": [
+      {
+        "src": "/img/ai_brain/NeuroLM_model.480.webp",
+        "width": 480,
+        "height": 279
+      },
+      {
+        "src": "/img/ai_brain/NeuroLM_model.960.webp",
+        "width": 960,
+        "height": 558
+      }
+    ]
+  },
+  "/img/ai_brain/SAGE_figure_1.png": {
+    "width": 1365,
+    "height": 606,
+    "webp": [
+      {
+        "src": "/img/ai_brain/SAGE_figure_1.480.webp",
+        "width": 480,
+        "height": 213
+      },
+      {
+        "src": "/img/ai_brain/SAGE_figure_1.960.webp",
+        "width": 960,
+        "height": 426
+      }
+    ]
+  },
+  "/img/ai_brain/SimSort_figure_1.png": {
+    "width": 1201,
+    "height": 451,
+    "webp": [
+      {
+        "src": "/img/ai_brain/SimSort_figure_1.480.webp",
+        "width": 480,
+        "height": 180
+      },
+      {
+        "src": "/img/ai_brain/SimSort_figure_1.960.webp",
+        "width": 960,
+        "height": 360
+      }
+    ]
+  },
+  "/img/related-work/agent-evaluation-medical-ai.jpg": {
+    "width": 1024,
+    "height": 576,
+    "webp": [
+      {
+        "src": "/img/related-work/agent-evaluation-medical-ai.480.webp",
+        "width": 480,
+        "height": 270
+      },
+      {
+        "src": "/img/related-work/agent-evaluation-medical-ai.960.webp",
+        "width": 960,
+        "height": 540
+      }
+    ]
+  },
+  "/img/related-work/agent-memory-safety.jpg": {
+    "width": 1024,
+    "height": 576,
+    "webp": [
+      {
+        "src": "/img/related-work/agent-memory-safety.480.webp",
+        "width": 480,
+        "height": 270
+      },
+      {
+        "src": "/img/related-work/agent-memory-safety.960.webp",
+        "width": 960,
+        "height": 540
+      }
+    ]
+  },
+  "/img/related-work/agent-planning-tools.svg": {
+    "width": 1024,
+    "height": 576,
+    "webp": []
+  },
+  "/img/related-work/eeg-perception-actions.svg": {
+    "width": 1024,
+    "height": 576,
+    "webp": []
+  },
+  "/img/related-work/eeg-transfer.jpg": {
+    "width": 1024,
+    "height": 576,
+    "webp": [
+      {
+        "src": "/img/related-work/eeg-transfer.480.webp",
+        "width": 480,
+        "height": 270
+      },
+      {
+        "src": "/img/related-work/eeg-transfer.960.webp",
+        "width": 960,
+        "height": 540
+      }
+    ]
+  },
+  "/img/related-work/habit-goal-decisions.jpg": {
+    "width": 1024,
+    "height": 576,
+    "webp": [
+      {
+        "src": "/img/related-work/habit-goal-decisions.480.webp",
+        "width": 480,
+        "height": 270
+      },
+      {
+        "src": "/img/related-work/habit-goal-decisions.960.webp",
+        "width": 960,
+        "height": 540
+      }
+    ]
+  },
+  "/img/related-work/multi-agent-collaboration.jpg": {
+    "width": 1024,
+    "height": 576,
+    "webp": [
+      {
+        "src": "/img/related-work/multi-agent-collaboration.480.webp",
+        "width": 480,
+        "height": 270
+      },
+      {
+        "src": "/img/related-work/multi-agent-collaboration.960.webp",
+        "width": 960,
+        "height": 540
+      }
+    ]
+  },
+  "/img/related-work/neural-circuits.jpg": {
+    "width": 1024,
+    "height": 576,
+    "webp": [
+      {
+        "src": "/img/related-work/neural-circuits.480.webp",
+        "width": 480,
+        "height": 270
+      },
+      {
+        "src": "/img/related-work/neural-circuits.960.webp",
+        "width": 960,
+        "height": 540
+      }
+    ]
+  },
+  "/img/related-work/neural-events.jpg": {
+    "width": 1024,
+    "height": 576,
+    "webp": [
+      {
+        "src": "/img/related-work/neural-events.480.webp",
+        "width": 480,
+        "height": 270
+      },
+      {
+        "src": "/img/related-work/neural-events.960.webp",
+        "width": 960,
+        "height": 540
+      }
+    ]
+  },
+  "/img/related-work/spiking-sequences.svg": {
+    "width": 1024,
+    "height": 576,
+    "webp": []
+  }
+}

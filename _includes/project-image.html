@@ -1,3 +1,8 @@
 <figure>
-  <img src="{{ include.project.image }}" alt="{{ include.project.image_alt[include.lang] | escape }}"{% if include.lazy %} loading="lazy"{% endif %}>
+  {% assign image_alt = include.project.image_alt[include.lang] %}
+  {% unless image_alt %}{% assign image_alt = include.project.summary[include.lang] %}{% endunless %}
+  {% assign related_copy = site.data.ui[include.lang].related %}
+  <button class="media-zoom" type="button" aria-label="{{ related_copy.view_image }}" data-close-label="{{ related_copy.close_image | escape }}" data-image-viewer data-full-src="{{ include.project.image }}" data-image-alt="{{ image_alt | escape }}">
+    {% include responsive-image.html image=include.project.image alt=image_alt sizes="(max-width: 680px) 100vw, 40vw" loading=include.loading %}
+  </button>
 </figure>

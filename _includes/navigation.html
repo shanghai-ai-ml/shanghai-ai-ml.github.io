@@ -1,6 +1,7 @@
 {% assign nav_lang = page.lang | default: site.lang %}
 {% if nav_lang == "zh-CN" %}{% assign nav_prefix = "/zh" %}{% else %}{% assign nav_prefix = "" %}{% endif %}
-<a href="{{ nav_prefix }}/">{% if nav_prefix == "" %}Home{% else %}首页{% endif %}</a>
+{% assign nav_copy = site.data.ui[nav_lang].nav %}
+<a href="{{ nav_prefix }}/">{{ nav_copy.home }}</a>
 <details class="research-menu">
   <summary>{% if nav_prefix == "" %}Research{% else %}研究方向{% endif %}</summary>
   <div class="research-menu-links">
@@ -9,12 +10,8 @@
     {% endfor %}
   </div>
 </details>
-{% if nav_prefix == "" %}
-  <a href="/pub">Publications</a>
-  <a href="/about">About Us</a>
-  <a class="language-switch" href="{{ page.alternate_url | default: '/zh/' }}" lang="zh-CN" hreflang="zh-CN">中文</a>
-{% else %}
-  <a href="/zh/publications/">论文发表</a>
-  <a href="/zh/about/">关于我们</a>
-  <a class="language-switch" href="{{ page.alternate_url | default: '/' }}" lang="en" hreflang="en">English</a>
-{% endif %}
+  <a href="{{ nav_prefix }}/news/">{{ nav_copy.news }}</a>
+  <a href="{% if nav_prefix == '' %}/pub{% else %}/zh/publications/{% endif %}">{{ nav_copy.publications }}</a>
+  <a href="{{ nav_prefix }}/{% if nav_prefix == '' %}about{% else %}about/{% endif %}">{{ nav_copy.about }}</a>
+  <a href="{{ nav_prefix }}/#join">{{ nav_copy.join }}</a>
+  <a class="language-switch" href="{% if page.alternate_url %}{{ page.alternate_url }}{% elsif nav_prefix == '' %}/zh/{% else %}/{% endif %}" lang="{% if nav_prefix == '' %}zh-CN{% else %}en{% endif %}" hreflang="{% if nav_prefix == '' %}zh-CN{% else %}en{% endif %}">{{ nav_copy.language }}</a>
