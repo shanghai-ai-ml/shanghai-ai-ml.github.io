@@ -1,12 +1,12 @@
 ---
 layout: related-work
-papers: [circuitnet, kope, supralinear, plasticity, seqsnn, cpg-snn, relative-position, pseudo-zeroth, habit-goal-synergy, diffusion-planner, habi, sage]
+papers: [circuitnet, kope, supralinear, plasticity, seqsnn, cpg-snn, relative-position, pseudo-zeroth, habit-goal-synergy, diffusion-planner, habi, sage, navigate-by-abstraction]
 area: brain-inspired-ai
 lang: zh-CN
 permalink: /zh/brain-inspired-ai/related-work/
 alternate_url: /brain-inspired-ai/related-work/
 title: 从神经节律到习惯形成
-intro: 神经元如何协调活动，脉冲如何表示时间，熟练的动作又为何不必每次都重新规划？我们从这三个问题出发，研究如何让模型减少计算开销，同时保留学习新任务和应对变化的能力。
+intro: 神经元如何协调活动，脉冲如何表示时间，熟练的动作又为何不必每次都重新规划？我们研究这些机制如何改进学习和决策，也探索如何用学习得到的模型帮助机器人在崎岖地形中导航。
 ---
 
 ## 神经元如何连接，又如何协调活动？
@@ -30,3 +30,16 @@ SeqSNN{% include research-citation.html id="seqsnn" %} 利用脉冲神经元的�
 变分贝叶斯模型{% include research-citation.html id="habit-goal-synergy" %} 描述了两者如何协同：习惯让我们根据当前情境预判下一步动作，明确的目标则可以修正这一预判。
 
 扩散规划器的系统研究{% include research-citation.html id="diffusion-planner" %} 考察哪些设计会影响计划生成的质量。面对熟悉的情境，Habi{% include research-citation.html id="habi" %} 向较慢的规划器学习快速策略，减少反复规划的开销。面对新生成的方案，SAGE{% include research-citation.html id="sage" %} 评估状态转移的可行性，无需重新训练规划器就能筛选动作。
+
+## 崎岖地形中的具身导航
+{: #embodied-navigation}
+
+Navigate By Abstraction（NBA）{% include research-citation.html id="navigate-by-abstraction" %} 研究四足机器人如何在崎岖地形的狭窄空间中导航。它不假设机器人能精确执行运动指令，也不把机器人简化为固定形状，而是结合地形和运动策略预测机身姿态与关节角度，让规划器优先检查最可能发生碰撞的部位。
+
+这与习惯和规划方向的工作互为补充：Habi 学习快速策略，减少重复规划；SAGE 学习判断候选状态转移是否可行；NBA 把可行性判断带到实体机器人上，进一步考虑地形如何改变全身运动。
+
+### 仿真与实机演示
+
+{% include research-video-demos.html project_id="navigate-by-abstraction" %}
+
+[在官方项目页查看更多实验与交互回放](https://navigate-by-abstraction.github.io/nba-official-website/#experiments)。

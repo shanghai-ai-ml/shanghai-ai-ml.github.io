@@ -38,7 +38,7 @@
   additional_featured_projects:
     - cpg-snn
     - habit-goal-synergy
-    - sage
+    - navigate-by-abstraction
   en:
     title: Brain-Inspired AI
     tagline: Learning from the Brain
@@ -47,12 +47,14 @@
       - Neural circuits, oscillatory synchronization, and learning plasticity
       - Spiking networks and biologically inspired sequence encoding
       - Habit formation, goal-directed behavior, and adaptive diffusion planning
+      - Learned whole-body models for embodied navigation
     work: >-
       CircuitNet compares neural circuit motifs, and KoPE uses the principle of oscillatory synchronization to improve learning efficiency in vision models.
       We also study how network architecture affects plasticity in continual learning.
       CPG-PE draws on biological rhythms to encode sequence position in spiking networks, alongside work on relative positional encoding and time-series forecasting.
       In decision-making, our variational Bayes model combines habits with goal-directed planning.
       Habi learns a faster decision policy from a diffusion planner, while SAGE uses learned transition energies to screen for feasible actions.
+      Navigate By Abstraction brings learned feasibility checks to quadruped navigation by predicting how the robot's body moves over uneven terrain.
   zh-CN:
     title: 类脑智能
     tagline: 从大脑学习
@@ -61,10 +63,12 @@
       - 神经回路模体、振荡同步与学习可塑性
       - 脉冲神经网络与生物启发的序列编码
       - 习惯形成、目标导向行为与自适应扩散规划
+      - 面向具身导航的全身运动建模
     work: >-
       CircuitNet 比较不同神经回路模体，KoPE 借鉴振荡同步来提高视觉模型的学习效率；我们也研究网络结构如何影响持续学习的可塑性。
       CPG-PE 借鉴生物节律，为脉冲网络编码序列位置；我们也探索脉冲网络的相对位置编码和时序预测。
       在决策方面，我们用变分贝叶斯融合习惯与目标导向规划。Habi 从扩散规划器学习更快的决策策略，SAGE 则利用学习得到的状态转移能量筛选可行动作。
+      Navigate By Abstraction 将可行性判断拓展到四足机器人导航，通过预测机器人在崎岖地形上的全身运动辅助规划。
   legacy_en: /ai_brain
   legacy_zh: /zh/ai-brain/
 - id: ai-agents

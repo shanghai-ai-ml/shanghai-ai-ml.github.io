@@ -1,0 +1,7 @@
+{%- assign video_url = include.base_url | append: "static/videos/" | append: include.video.clip | append: ".mp4" -%}
+<video class="research-video" controls playsinline preload="none"
+  aria-label="{{ include.video.label[include.lang] | escape }}"
+  poster="{{ include.base_url }}static/posters/{{ include.video.clip }}.jpg"
+  src="{{ video_url }}">
+  <a href="{{ video_url }}">{{ include.video.label[include.lang] | escape }}</a>
+</video>

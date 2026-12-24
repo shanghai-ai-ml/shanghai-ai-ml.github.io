@@ -1,0 +1,7 @@
+{% assign demo_project = site.data.projects[include.project_id] %}
+{% for demo in demo_project.demos %}
+<figure class="research-illustration">
+  {% include research-video.html video=demo base_url=demo_project.official_url lang=page.lang %}
+  <figcaption>{{ demo.label[page.lang] | escape }}</figcaption>
+</figure>
+{% endfor %}

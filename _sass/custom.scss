@@ -75,6 +75,7 @@ body { max-width: 1200px; font-family: "Segoe UI", "Microsoft YaHei", system-ui,
 .related-references li { margin-block-end: .5rem; overflow-wrap: anywhere; }
 .research-illustration { width: min(88.89%, 32rem); margin: 1rem auto; }
 .research-illustration img { display: block; width: 100%; height: auto; border-radius: .65rem; }
+.research-video { display: block; width: 100%; border-radius: .65rem; }
 .research-illustration figcaption {
   display: flex;
   justify-content: safe center;
@@ -146,5 +147,5 @@ body { max-width: 1200px; font-family: "Segoe UI", "Microsoft YaHei", system-ui,
 
 @media (max-width: 680px) {
   .research-grid, .research-highlight, .publication-filters { grid-template-columns: 1fr; }
-  .research-highlight img { max-width: 16rem; }
+  .research-highlight img, .research-highlight .research-video { max-width: 16rem; }
 }

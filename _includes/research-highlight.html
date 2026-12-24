@@ -1,14 +1,25 @@
 {% assign highlight = site.data.projects[include.project_id] %}
 {% capture local_project_url %}{{ include.prefix }}/projects/{{ include.project_id }}/{% endcapture %}
 {% assign highlight_url = highlight.project_url | default: local_project_url %}
-<article class="research-highlight{% unless highlight.image %} research-highlight-text{% endunless %}">
-  {% if highlight.image %}{% include project-image.html project=highlight lang=include.lang lazy=true %}{% endif %}
+{% if highlight.related_work_url %}
+  {% assign highlight_url = highlight.related_work_url | prepend: include.prefix %}
+{% endif %}
+<article class="research-highlight{% unless highlight.image or highlight.video %} research-highlight-text{% endunless %}">
+  {% if highlight.video %}
+    {% include research-video.html video=highlight.video base_url=highlight.official_url lang=include.lang %}
+  {% elsif highlight.image %}
+    {% include project-image.html project=highlight lang=include.lang lazy=true %}
+  {% endif %}
   <div>
-    <p class="research-eyebrow">{{ highlight.venue }}</p>
+    <p class="research-eyebrow">{{ highlight.status[include.lang] | default: highlight.venue }}</p>
     <h3><a href="{{ highlight_url }}">{{ highlight.name }}</a></h3>
     <p>{{ highlight.summary[include.lang] }}</p>
-    <a href="{{ highlight.paper }}">{% if include.prefix == "" %}Paper{% else %}论文{% endif %}</a>
+    {% if highlight.paper %}
+      <a href="{{ highlight.paper }}">{% if include.prefix == "" %}Paper{% else %}论文{% endif %}</a>
+    {% elsif highlight.official_url %}
+      <a href="{{ highlight.official_url }}">{% if include.prefix == "" %}Official project{% else %}官方项目页{% endif %}</a>
+    {% endif %}
     {% if highlight.code %} · <a href="{{ highlight.code }}">{% if include.prefix == "" %}Code{% else %}代码{% endif %}</a>{% endif %}
-    · <a href="{{ highlight_url }}">{% if include.prefix == "" %}Project{% else %}项目{% endif %}</a>
+    · <a href="{{ highlight_url }}">{% if highlight.related_work_url %}{% if include.prefix == "" %}More demos{% else %}更多演示{% endif %}{% elsif include.prefix == "" %}Project{% else %}项目{% endif %}</a>
   </div>
 </article>

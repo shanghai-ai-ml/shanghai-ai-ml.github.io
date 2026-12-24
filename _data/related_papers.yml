@@ -18,6 +18,7 @@ habit-goal-synergy: ["Han et al.", "Synergizing habits and goals with variationa
 diffusion-planner: ["Lu et al.", "What Makes a Good Diffusion Planner for Decision Making?", "ICLR 2025 (Spotlight)", "https://openreview.net/forum?id=7BQkXXM8Fy"]
 habi: ["Lu et al.", "Habitizing Diffusion Planning for Efficient and Effective Decision Making", "ICML 2025", "https://arxiv.org/abs/2502.06401"]
 sage: ["Lu et al.", "Improving Diffusion Planners by Self-Supervised Action Gating with Energies", "ICML 2026"]
+navigate-by-abstraction: ["Lu et al.", "Navigate By Abstraction: Learning Accurate Quadruped Navigation on Rough Terrain", "2026, under review", "https://navigate-by-abstraction.github.io/nba-official-website/"]
 hugginggpt: ["Shen et al.", "HuggingGPT: Solving AI Tasks with ChatGPT and its Friends in Hugging Face", "NeurIPS 2023"]
 easytool: ["Yuan et al.", "EASYTOOL: Enhancing LLM-based Agents with Concise Tool Instruction", "NAACL 2025", "https://openreview.net/forum?id=B9pxstB1tB"]
 graph-planning: ["Wu et al.", "Can Graph Learning Improve Planning in LLM-based Agents?", "NeurIPS 2024", "https://openreview.net/forum?id=bmoS6Ggw4j"]

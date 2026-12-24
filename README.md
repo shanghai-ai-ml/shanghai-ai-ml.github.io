@@ -33,6 +33,8 @@ Released under the [MIT License](license.md).
 
 KoPE, Synergizing Habits and Goals, and SAGE each use a crop of Figure 1 from their respective papers: [Xiao et al. (2026)](https://proceedings.mlr.press/v306/xiao26r.html), [Han et al. (2024)](https://www.nature.com/articles/s41467-024-48577-7#Fig1), and [Lu et al. (2026)](https://proceedings.mlr.press/v306/lu26l.html). These figures are licensed separately under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The CPG-PE highlight uses Figure 1 from [Lv et al. (2024)](https://openreview.net/pdf?id=kQMyiDWbOG).
 
+The Navigate By Abstraction videos and posters are served directly from the [official project site](https://navigate-by-abstraction.github.io/nba-official-website/) and are not stored in this repository.
+
 ### AI Agents figure credits
 
 EvoAgent uses Figure 1 from [Yuan et al. (2025)](https://aclanthology.org/2025.naacl-long.315/), and EMPO² uses Figure 4 from [Liu et al. (2026)](https://openreview.net/forum?id=UOzxviKVFO). Both figures are cropped and licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The MARLA diagram is an original illustration based on [Chen et al. (2026), version 2](https://www.medrxiv.org/content/10.64898/2026.08.21.26361049v2).

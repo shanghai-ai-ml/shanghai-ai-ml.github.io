@@ -91,6 +91,34 @@ habit-goal-synergy:
   summary:
     en: This work uses variational Bayes to combine habitual responses with flexible, goal-directed planning in a single decision-making model.
     zh-CN: 这项研究用变分贝叶斯将习惯性反应与灵活的目标导向规划融入同一个决策模型。
+navigate-by-abstraction:
+  name: "Navigate By Abstraction: Learning Accurate Quadruped Navigation on Rough Terrain"
+  official_url: https://navigate-by-abstraction.github.io/nba-official-website/
+  related_work_url: /brain-inspired-ai/related-work/#embodied-navigation
+  status:
+    en: Under review · 2026
+    zh-CN: 审稿中 · 2026
+  video:
+    clip: hero_outdoor
+    label:
+      en: Outdoor quadruped navigation
+      zh-CN: 四足机器人户外导航
+  demos:
+    - clip: sim_demo_stairs
+      label:
+        en: Whole-body prediction on stairs
+        zh-CN: 楼梯场景中的全身运动预测
+    - clip: real_rock_v6_himloco_nba
+      label:
+        en: Rocky terrain with HIMLoco
+        zh-CN: 使用 HIMLoco 穿越岩石地形
+    - clip: real_forest
+      label:
+        en: Navigation on a forest path
+        zh-CN: 林间小径实机导航
+  summary:
+    en: NBA predicts how a quadruped's body and joints move on uneven terrain, so the planner can check the body parts most likely to collide in tight spaces.
+    zh-CN: NBA 预测四足机器人在崎岖地形上的机身与关节运动，让规划器在狭窄空间中优先检查最可能发生碰撞的部位。
 sage:
   name: Adaptive Decision Making (SAGE)
   paper: https://proceedings.mlr.press/v306/lu26l.html
