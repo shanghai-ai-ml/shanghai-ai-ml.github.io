@@ -1,11 +1,10 @@
 <header id="header" class="parent justify-spaceBetween site-research-header">
   <div class="inner w100 research-header">
-    <span class="research-brand">
-      {% assign current_lang = page.lang | default: site.lang %}
-      <a href="{% if current_lang == 'zh-CN' %}/zh/{% else %}/{% endif %}">
-        MSRA {% if current_lang == 'zh-CN' %}上海 AI/ML 组{% else %}Shanghai AI/ML{% endif %}
-      </a>
-    </span>
+    {% assign current_lang = page.lang | default: site.lang %}
+    <a class="research-brand" href="{% if current_lang == 'zh-CN' %}/zh/{% else %}/{% endif %}">
+      <img src="{{ '/img/research-logo.svg' | relative_url }}" alt="" width="32" height="32">
+      <span>MSRA {% if current_lang == 'zh-CN' %}上海 AI/ML 组{% else %}Shanghai AI/ML{% endif %}</span>
+    </a>
     <nav id="nav-links" aria-label="{% if current_lang == 'zh-CN' %}主导航{% else %}Main navigation{% endif %}">
       {% include navigation.html %}
       

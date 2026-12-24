@@ -17,7 +17,13 @@ a:focus-visible, button:focus-visible, summary:focus-visible, select:focus-visib
 }
 
 #header.site-research-header { height: auto; margin-bottom: clamp(1.25rem, 3vw, 2.5rem); position: sticky; top: 0; z-index: 5; background: rgba(255, 255, 255, .96); backdrop-filter: blur(12px); }
-.research-brand { font-size: clamp(1.15rem, 2.5vw, 1.65rem); }
+#header .research-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+  font-size: clamp(1.15rem, 2.5vw, 1.65rem);
+}
+.research-brand img { flex: none; margin: 0; }
 .research-header {
   display: flex;
   justify-content: space-between;
