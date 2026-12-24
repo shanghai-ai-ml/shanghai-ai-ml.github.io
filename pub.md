@@ -362,7 +362,7 @@ alternate_url: /zh/publications/
                         <br>The 48th International ACM SIGIR Conference on Research and Development in Information Retrieval <a>(SIGIR)</a>. 2025
                         <br />
 </li>
-<li data-areas="ai-agents" data-selected-areas="ai-agents"><a href="https://arxiv.org/abs/2502.13843">
+<li data-areas="ai-agents"><a href="https://arxiv.org/abs/2502.13843">
 					AgentCF++: Memory-enhanced LLM-based Agents for Popularity-aware Cross-domain Recommendations
 					</a>
                         <br>Jiahao Liu, Shengkang Gu, Dongsheng Li, Guangping Zhang, Mingzhe Han, Hansu Gu, Peng Zhang, Tun Lu, Li Shang, Ning Gu.
@@ -705,7 +705,7 @@ alternate_url: /zh/publications/
                         <br />
                     </li>
                     <!-- Journals 2024 -->
-                    <li data-areas="ai-agents" data-selected-areas="ai-agents"><a href="https://arxiv.org/abs/2308.09904">
+                    <li data-areas="ai-agents"><a href="https://arxiv.org/abs/2308.09904">
                         RAH! RecSys-Assistant-Human: A Human-Centered Recommendation Framework with LLM Agents
                     </a>
                         <br>Yubo Shu, Haonan Zhang, Hansu Gu, Peng Zhang, Tun Lu, Dongsheng Li, Ning Gu.
