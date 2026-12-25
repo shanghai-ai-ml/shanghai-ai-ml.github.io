@@ -3,7 +3,7 @@
     {% assign current_lang = page.lang | default: site.lang %}
     <a class="research-brand" href="{% if current_lang == 'zh-CN' %}/zh/{% else %}/{% endif %}">
       <img src="{{ '/img/research-logo.svg' | relative_url }}" alt="" width="32" height="32">
-      <span>MSRA {% if current_lang == 'zh-CN' %}上海 AI/ML 组{% else %}Shanghai AI/ML Group{% endif %}</span>
+      <span>{% if current_lang == 'zh-CN' %}MSRA上海人工智能组{% else %}MSRA Shanghai AI/ML Group{% endif %}</span>
     </a>
     <nav id="nav-links" aria-label="{% if current_lang == 'zh-CN' %}主导航{% else %}Main navigation{% endif %}">
       {% include navigation.html %}
