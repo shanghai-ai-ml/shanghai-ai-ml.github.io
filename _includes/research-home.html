@@ -37,10 +37,17 @@
 
   <section class="research-section research-band">
     <h2>{{ home_copy.highlights }}</h2>
-    {% for area in site.data.research %}
-      {% include research-highlight.html project_id=area.featured_project lang=home_lang prefix=home_prefix %}
+    {% assign home_highlight_ids = site.data.research | map: "featured_project" | push: "habit-goal-synergy" %}
+    {% assign home_highlight_papers = site.data.publications | where_exp: "paper", "home_highlight_ids contains paper.project_id" | sort: "year" | reverse %}
+    {% assign dated_highlight_ids = home_highlight_papers | map: "project_id" | uniq %}
+    {% for project_id in dated_highlight_ids %}
+      {% include research-highlight.html project_id=project_id lang=home_lang prefix=home_prefix %}
     {% endfor %}
-    {% include research-highlight.html project_id="habit-goal-synergy" lang=home_lang prefix=home_prefix %}
+    {% for project_id in home_highlight_ids %}
+      {% unless dated_highlight_ids contains project_id %}
+        {% include research-highlight.html project_id=project_id lang=home_lang prefix=home_prefix %}
+      {% endunless %}
+    {% endfor %}
   </section>
 
   <section class="research-section">
