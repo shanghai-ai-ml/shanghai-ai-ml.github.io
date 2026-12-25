@@ -1,0 +1,11 @@
+{% assign paper_ids = "2026-what-are-key-factors-for-updates-in-rl-for-llm-reasoning,2026-rebellious-student-reversing-teacher-signals-for-reasoning-exploration-w" | split: "," %}
+<ul class="selected-publications">
+  {% for paper_id in paper_ids %}
+    {% assign paper = site.data.publications | where: "id", paper_id | first %}
+    <li>
+      <a href="{{ paper.paper_url | escape }}">{{ paper.title | escape }}</a>
+      <span class="publication-authors">{{ paper.authors | escape }}</span>
+      {{ paper.venue | escape }}. {{ paper.year }}
+    </li>
+  {% endfor %}
+</ul>
