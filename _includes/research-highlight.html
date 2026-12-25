@@ -13,7 +13,7 @@
   {% endif %}
   <div>
     <p class="research-eyebrow">{{ highlight.status[include.lang] | default: highlight.venue }}</p>
-    <h3><a href="{{ highlight_url }}">{{ highlight.name }}</a></h3>
+    <h3><a href="{{ highlight_url }}">{{ include.title | default: highlight.name }}</a></h3>
     <p>{{ highlight.summary[include.lang] }}</p>
     {% if highlight.paper %}
       <a href="{{ highlight.paper }}">{{ labels.project.paper }}</a>

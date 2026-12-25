@@ -41,7 +41,18 @@
     {% assign home_highlight_papers = site.data.publications | where_exp: "paper", "home_highlight_ids contains paper.project_id" | sort: "year" | reverse %}
     {% assign dated_highlight_ids = home_highlight_papers | map: "project_id" | uniq %}
     {% for project_id in dated_highlight_ids %}
-      {% include research-highlight.html project_id=project_id lang=home_lang prefix=home_prefix %}
+      {% assign home_highlight_title = nil %}
+      {% case project_id %}
+        {% when "kope" %}
+          {% if home_lang == "zh-CN" %}{% assign home_highlight_title = "从脑节律中学习（KoPE）" %}{% else %}{% assign home_highlight_title = "Learning from Brain Rhythms (KoPE)" %}{% endif %}
+        {% when "neurolm" %}
+          {% if home_lang == "zh-CN" %}{% assign home_highlight_title = "脑信号基础模型（NeuroLM）" %}{% else %}{% assign home_highlight_title = "A Foundation Model for Brain Signals (NeuroLM)" %}{% endif %}
+        {% when "habit-goal-synergy" %}
+          {% if home_lang == "zh-CN" %}{% assign home_highlight_title = "习惯与目标协同：变分贝叶斯" %}{% else %}{% assign home_highlight_title = "Synergizing Habits and Goals with Variational Bayes" %}{% endif %}
+        {% when "hugginggpt" %}
+          {% if home_lang == "zh-CN" %}{% assign home_highlight_title = "连接大语言模型与 AI 专家（HuggingGPT）" %}{% else %}{% assign home_highlight_title = "Connecting Language Models with AI Experts (HuggingGPT)" %}{% endif %}
+      {% endcase %}
+      {% include research-highlight.html project_id=project_id lang=home_lang prefix=home_prefix title=home_highlight_title %}
     {% endfor %}
     {% for project_id in home_highlight_ids %}
       {% unless dated_highlight_ids contains project_id %}
