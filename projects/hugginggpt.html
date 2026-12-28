@@ -21,6 +21,28 @@ HuggingGPT handles this in four stages. The language model **plans** the subtask
 
 **Can a usable plan still fail?** In a human evaluation of **130 requests**, the GPT-3.5 controller had a **91.22%** planning pass rate, while **63.08%** of requests were ultimately resolved. A plan that passes the planning check does not guarantee the right model, valid inputs or a useful final answer. The two rates alone cannot identify which later step caused a failure.
 
+<table class="project-results">
+  <caption>Table 8 (selected results). GPT-3.5 human evaluation.</caption>
+  <thead>
+    <tr><th scope="col">Metric</th><th scope="col">Rate</th></tr>
+  </thead>
+  <tbody>
+    <tr><th scope="row">Task planning pass rate</th><td>91.22%</td></tr>
+    <tr><th scope="row">Model selection pass rate</th><td>93.89%</td></tr>
+    <tr><th scope="row">Final response success rate</th><td>63.08%</td></tr>
+  </tbody>
+</table>
+
 **What helps the planner?** When the prompt examples covered 10 rather than 2 task types, GPT-3.5's planning F1 on graph-structured requests rose from **43.42 to 64.24**. The evaluation scored task types, not their arguments. It shows how varied examples help the planner identify required tools, not that every tool call will execute correctly.
 
-[Paper: Tables 7–8, ablation and human evaluation](https://arxiv.org/html/2303.17580v4#S4.SS4)
+<table class="project-results">
+  <caption>Table 7 (selected results). GPT-3.5 planning with different prompt examples.</caption>
+  <thead>
+    <tr><th scope="col">Task types in examples</th><th scope="col">Graph task planning F1</th></tr>
+  </thead>
+  <tbody>
+    <tr><th scope="row">2</th><td>43.42</td></tr>
+    <tr><th scope="row">6</th><td>58.51</td></tr>
+    <tr><th scope="row">10</th><td>64.24</td></tr>
+  </tbody>
+</table>

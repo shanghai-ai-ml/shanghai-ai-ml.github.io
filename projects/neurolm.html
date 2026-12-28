@@ -23,6 +23,17 @@ With the tokenizer fixed, the model learns to predict the next set of EEG codes 
 
 The gap depended on the task. On TUEV event classification, balanced accuracy was **46.79% versus 64.09%**, respectively. The shared model came much closer on abnormality detection. These results demonstrate the convenience of a single model across tasks, but also show where task-specific training still has an advantage.
 
+<table class="project-results">
+  <caption>Table 2 (selected results). Mean balanced accuracy by benchmark.</caption>
+  <thead>
+    <tr><th scope="col">Model</th><th scope="col">TUAB</th><th scope="col">TUEV</th></tr>
+  </thead>
+  <tbody>
+    <tr><th scope="row">NeuroLM-XL</th><td>79.69%</td><td>46.79%</td></tr>
+    <tr><th scope="row">LaBraM-Base</th><td>81.40%</td><td>64.09%</td></tr>
+  </tbody>
+</table>
+
 **Does the order of answers matter?** Shuffling multiple-choice options during tuning had little effect on TUEV and HMC but hurt performance on TUSL. With only 245 samples, TUSL provides limited evidence about robustness to different prompts.
 
-[Paper: Tables 1–2 and Figure 5](https://arxiv.org/html/2409.00101v3#S3)
+{% include research-illustration.html image="/img/ai_brain/NeuroLM_figure_5.png" alt="Balanced accuracy, Cohen's kappa and weighted F1 with and without option shuffling on TUEV, HMC and TUSL." caption="Figure 5. The effect of shuffling answer options is most pronounced on TUSL." sizes="(max-width: 720px) 90vw, 42rem" %}

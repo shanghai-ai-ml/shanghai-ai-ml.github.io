@@ -173,7 +173,6 @@ a:focus-visible, button:focus-visible, summary:focus-visible, select:focus-visib
 .research-highlight .media-zoom { max-height: 14rem; }
 .research-highlight .media-zoom img { margin: 0; width: 100%; max-height: 14rem; object-fit: contain; }
 .research-highlight .research-video-play img { object-fit: cover; }
-.project-image-credit { margin-top: .75rem; color: #395673; font-size: .85rem; line-height: 1.4; }
 .research-detail .research-hero, .research-project .research-hero { border-top: 4px solid var(--research-accent); }
 .research-project figure { margin: 2rem 0; }
 .research-project figure img { max-height: 28rem; object-fit: contain; }
@@ -182,6 +181,16 @@ a:focus-visible, button:focus-visible, summary:focus-visible, select:focus-visib
 .project-details ul { padding-inline-start: 1.4em; }
 .project-details li + li { margin-top: .5rem; }
 .project-details a { text-decoration: underline; }
+.project-details .research-illustration { width: 100%; margin: 1rem 0 1.5rem; }
+.project-details .research-illustration img { max-height: none; }
+.project-details .research-illustration figcaption { display: block; white-space: normal; text-align: center; }
+.project-results { width: 100%; margin: 1rem 0 1.5rem; border-collapse: collapse; font-size: .9rem; }
+.project-results caption { padding-bottom: .45rem; color: #395673; text-align: start; }
+.project-results th, .project-results td { padding: .5rem; border-bottom: 1px solid var(--color-border); }
+.project-results th { text-align: start; }
+.project-results td { text-align: end; font-variant-numeric: tabular-nums; }
+.project-results thead th { background: var(--color-surface); }
+.project-results thead th:not(:first-child) { text-align: end; }
 .news-list { list-style: none; padding: 0; }
 .news-list li { padding: .65rem 0; border-bottom: 1px solid #d5dfe8; }
 .news-list time { display: inline-block; min-width: 8rem; color: #395673; font-size: .9rem; }
@@ -224,7 +233,6 @@ a:focus-visible, button:focus-visible, summary:focus-visible, select:focus-visib
 .download-bibtex { grid-column: 1 / -1; padding: .4rem .65rem; border: 1px solid var(--color-link); border-radius: .35rem; background: #fff; color: var(--color-link); cursor: pointer; font: inherit; }
 .publication-search, .publication-status { grid-column: 1 / -1; }
 .publication-status { margin: 0; }
-.research-highlight .project-image-credit { grid-column: 1 / -1; }
 .related-work-layout { display: grid; grid-template-columns: minmax(11rem, 15rem) minmax(0, 1fr); gap: clamp(1rem, 4vw, 3rem); }
 .related-toc { position: sticky; top: 6rem; align-self: start; max-height: calc(100vh - 7rem); overflow: auto; padding: .9rem; border: 1px solid var(--color-border); border-radius: .6rem; background: #fff; font-size: .9rem; }
 .related-toc summary { cursor: pointer; font-weight: 600; }

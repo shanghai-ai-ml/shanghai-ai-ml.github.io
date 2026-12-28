@@ -21,8 +21,10 @@ The agent combines the two estimates, giving more weight to the more precise one
 
 **Practice reduces deliberation.** In a simulated T-maze, the left exit initially offered the larger reward. As the agent repeatedly found it, the habitual estimate became more precise. The agent needed fewer planning iterations before acting. This measures computation per decision, not just how many moves it took to reach the exit.
 
+{% include research-illustration.html image="/img/ai_brain/NC_figure_2.jpg" alt="Figure 2 shows the T-maze and how movement, rewards and planning change with training. Panel h plots planning iterations." caption="Figure 2. In panel (h), planning iterations fall with practice and rise after the reward changes." sizes="(max-width: 720px) 90vw, 42rem" %}
+
 **What happens when the reward disappears?** The researchers removed the left reward after **80,000, 160,000 or 320,000** training steps. The longer the agent had practiced, the longer it persisted with the old response before adapting to the right exit.
 
-The same confidence that saves computation on a familiar route can delay a change of course. These simulations offer a testable explanation of the trade-off; they do not directly establish how the brain implements it.
+{% include research-illustration.html image="/img/ai_brain/NC_figure_3.jpg" alt="Figure 3 compares readaptation after three training durations. Panel e shows that more prior training increases the steps to readapt." caption="Figure 3. Panel (e) compares the steps needed to reach 80% of optimal performance after the reward changes." sizes="(max-width: 720px) 90vw, 42rem" %}
 
-[Paper: T-maze experiments, Figures 2–3](https://pmc.ncbi.nlm.nih.gov/articles/PMC11525633/#Fig2)
+The same confidence that saves computation on a familiar route can delay a change of course. These simulations offer a testable explanation of the trade-off; they do not directly establish how the brain implements it.

@@ -23,6 +23,17 @@ contributions:
 
 两者的差距随任务变化。在 TUEV 脑电事件分类中，二者的平衡准确率分别为 **46.79% 和 64.09%**，差距明显大于异常检测任务。共享模型的优势是减少切换任务时需要维护的模型数量；在精细事件分类上，专门训练的模型仍有明显优势。
 
+<table class="project-results">
+  <caption>表 2（节选）：各数据集上的平均平衡准确率。</caption>
+  <thead>
+    <tr><th scope="col">模型</th><th scope="col">TUAB</th><th scope="col">TUEV</th></tr>
+  </thead>
+  <tbody>
+    <tr><th scope="row">NeuroLM-XL</th><td>79.69%</td><td>46.79%</td></tr>
+    <tr><th scope="row">LaBraM-Base</th><td>81.40%</td><td>64.09%</td></tr>
+  </tbody>
+</table>
+
 **选项顺序会影响结果吗？** 训练时打乱选择题的选项顺序，对 TUEV 和 HMC 的表现影响较小，却使 TUSL 的表现下降。TUSL 仅有 245 个样本，因此还不能据此认定模型在小样本任务中也能稳定应对提问方式的变化。
 
-[论文依据：表 1–2 和图 5](https://arxiv.org/html/2409.00101v3#S3)
+{% include research-illustration.html image="/img/ai_brain/NeuroLM_figure_5.png" alt="对比打乱和不打乱选项顺序时，TUEV、HMC 和 TUSL 上的平衡准确率、Cohen’s kappa 与加权 F1。" caption="图 5：打乱选项顺序对 TUSL 的影响最明显。" sizes="(max-width: 720px) 90vw, 42rem" %}

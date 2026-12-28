@@ -147,6 +147,33 @@
       }
     ]
   },
+  "/img/ai_brain/KoPE_figure_2c.png": {
+    "width": 810,
+    "height": 665,
+    "webp": [
+      {
+        "src": "/img/ai_brain/KoPE_figure_2c.480.webp",
+        "width": 480,
+        "height": 394
+      }
+    ]
+  },
+  "/img/ai_brain/KoPE_figure_3.png": {
+    "width": 1210,
+    "height": 525,
+    "webp": [
+      {
+        "src": "/img/ai_brain/KoPE_figure_3.480.webp",
+        "width": 480,
+        "height": 208
+      },
+      {
+        "src": "/img/ai_brain/KoPE_figure_3.960.webp",
+        "width": 960,
+        "height": 417
+      }
+    ]
+  },
   "/img/ai_brain/NC_figure_1.png": {
     "width": 2431,
     "height": 1755,
@@ -165,6 +192,49 @@
         "src": "/img/ai_brain/NC_figure_1.1440.webp",
         "width": 1440,
         "height": 1040
+      }
+    ]
+  },
+  "/img/ai_brain/NC_figure_2.jpg": {
+    "width": 800,
+    "height": 390,
+    "webp": [
+      {
+        "src": "/img/ai_brain/NC_figure_2.480.webp",
+        "width": 480,
+        "height": 234
+      }
+    ]
+  },
+  "/img/ai_brain/NC_figure_3.jpg": {
+    "width": 700,
+    "height": 555,
+    "webp": [
+      {
+        "src": "/img/ai_brain/NC_figure_3.480.webp",
+        "width": 480,
+        "height": 381
+      }
+    ]
+  },
+  "/img/ai_brain/NeuroLM_figure_5.png": {
+    "width": 1612,
+    "height": 476,
+    "webp": [
+      {
+        "src": "/img/ai_brain/NeuroLM_figure_5.480.webp",
+        "width": 480,
+        "height": 142
+      },
+      {
+        "src": "/img/ai_brain/NeuroLM_figure_5.960.webp",
+        "width": 960,
+        "height": 283
+      },
+      {
+        "src": "/img/ai_brain/NeuroLM_figure_5.1440.webp",
+        "width": 1440,
+        "height": 425
       }
     ]
   },

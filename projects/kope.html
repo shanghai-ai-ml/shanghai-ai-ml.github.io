@@ -21,8 +21,21 @@ The model uses these phases to rotate the query and key vectors in self-attentio
 
 **Learning from fewer images.** On ImageNet-1K, with comparable training compute, KoPE reached similar accuracy to a standard ViT using about **20% less training data**. Rotation alone did not reproduce the gain when the researchers removed the Kuramoto dynamics. This comparison points to the evolving interactions as the important part of the method.
 
+{% include research-illustration.html image="/img/ai_brain/KoPE_figure_2c.png" alt="Accuracy of ViT and ViT with KoPE at 40%, 60%, 80% and 100% of the ImageNet-1K training data." caption="Figure 2(c). ImageNet-1K validation accuracy at different training-data fractions." sizes="(max-width: 720px) 90vw, 42rem" %}
+
+{% include research-illustration.html image="/img/ai_brain/KoPE_figure_3.png" alt="Early and late ImageNet training curves for ViT, rotation without Kuramoto dynamics, and full KoPE." caption="Figure 3. Rotation alone tracks the ViT baseline; the full KoPE model improves accuracy." sizes="(max-width: 720px) 90vw, 42rem" %}
+
 **Grouping pixels into objects.** On ADE20K with the same SETR-PUP segmentation head, adding KoPE to ViT-B raised mean intersection over union (mIoU) from **44.10% to 46.94%**. The 2.84-point gain shows that the improvement extends to locating regions within an image, not just assigning the image a label.
 
-The data savings do not mean that each forward pass is cheaper. The phase update adds about 20% more floating-point operations in the paper's typical ViT configuration.
+<table class="project-results">
+  <caption>Table 2 (selected rows). ADE20K validation with SETR-PUP.</caption>
+  <thead>
+    <tr><th scope="col">Backbone</th><th scope="col">mIoU</th><th scope="col">Pixel accuracy</th></tr>
+  </thead>
+  <tbody>
+    <tr><th scope="row">ViT-B</th><td>44.10%</td><td>81.58%</td></tr>
+    <tr><th scope="row">ViT-B + KoPE</th><td>46.94%</td><td>82.45%</td></tr>
+  </tbody>
+</table>
 
-[Paper: Figures 2–3, Table 2 and Section 3](https://proceedings.mlr.press/v306/xiao26r.html)
+The data savings do not mean that each forward pass is cheaper. The phase update adds about 20% more floating-point operations in the paper's typical ViT configuration.

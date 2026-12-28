@@ -21,6 +21,28 @@ HuggingGPT 将这个过程分成四步。首先，大语言模型**规划任务*
 
 **计划通过了，任务就能完成吗？** 在覆盖 **130 个请求**的人工评测中，使用 GPT-3.5 作为控制器时，任务规划通过率为 **91.22%**，最终请求解决率为 **63.08%**。即使计划可行，系统仍须选对模型、传入有效参数，并给出有用的回答。仅凭这两个比例，不能判断失败具体发生在哪一步。
 
+<table class="project-results">
+  <caption>表 8（节选）：GPT-3.5 的人工评测结果。</caption>
+  <thead>
+    <tr><th scope="col">指标</th><th scope="col">比例</th></tr>
+  </thead>
+  <tbody>
+    <tr><th scope="row">任务规划通过率</th><td>91.22%</td></tr>
+    <tr><th scope="row">模型选择通过率</th><td>93.89%</td></tr>
+    <tr><th scope="row">最终请求解决率</th><td>63.08%</td></tr>
+  </tbody>
+</table>
+
 **什么样的示例有助于规划？** 当提示中的示例从覆盖 2 种任务扩展到 10 种时，GPT-3.5 在图结构任务上的规划 F1 分数从 **43.42 提升至 64.24**。这项评测只考察子任务类型，不检查调用参数。结果说明，多样化的示例有助于识别需要哪些工具，但不能保证每次调用都正确。
 
-[论文依据：表 7–8，消融实验与人工评测](https://arxiv.org/html/2303.17580v4#S4.SS4)
+<table class="project-results">
+  <caption>表 7（节选）：提示示例多样性对 GPT-3.5 规划的影响。</caption>
+  <thead>
+    <tr><th scope="col">示例覆盖的任务类型数</th><th scope="col">图结构任务规划 F1</th></tr>
+  </thead>
+  <tbody>
+    <tr><th scope="row">2</th><td>43.42</td></tr>
+    <tr><th scope="row">6</th><td>58.51</td></tr>
+    <tr><th scope="row">10</th><td>64.24</td></tr>
+  </tbody>
+</table>

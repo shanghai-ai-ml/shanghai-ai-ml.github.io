@@ -21,8 +21,21 @@ contributions:
 
 **用更少的图像学习。** 在 ImageNet-1K 上，训练计算量相近时，加入 KoPE 的模型在**训练数据减少约 20%** 的情况下，仍达到了与普通 ViT 相近的准确率。去掉库拉莫托动力学、只保留向量旋转后，实验未能复现这一收益。这说明关键在于图像块之间持续变化的相互作用。
 
+{% include research-illustration.html image="/img/ai_brain/KoPE_figure_2c.png" alt="使用 40%、60%、80% 和 100% 的 ImageNet-1K 训练数据时，普通 ViT 与加入 KoPE 的 ViT 的准确率对比。" caption="图 2(c)：使用不同比例训练数据时，模型在 ImageNet-1K 验证集上的准确率。" sizes="(max-width: 720px) 90vw, 42rem" %}
+
+{% include research-illustration.html image="/img/ai_brain/KoPE_figure_3.png" alt="普通 ViT、只保留旋转的模型与完整 KoPE 模型在训练早期和后期的准确率曲线。" caption="图 3：仅使用旋转时表现与普通 ViT 接近；完整的 KoPE 提高了准确率。" sizes="(max-width: 720px) 90vw, 42rem" %}
+
 **从识别物体到划分区域。** 在 ADE20K 语义分割任务中，使用相同的 SETR-PUP 分割头时，ViT-B 加入 KoPE 后的平均交并比（mIoU）从 **44.10% 提升至 46.94%**。这 2.84 个百分点的提升表明，模型不仅能识别图中有什么，也能更准确地划分不同类别所在的区域。
 
-数据效率提高并不意味着每次推理都更便宜。在论文采用的典型 ViT 配置下，更新相位会增加约 20% 的浮点运算量。
+<table class="project-results">
+  <caption>表 2（节选）：使用 SETR-PUP 在 ADE20K 验证集上的结果。</caption>
+  <thead>
+    <tr><th scope="col">骨干网络</th><th scope="col">mIoU</th><th scope="col">像素准确率</th></tr>
+  </thead>
+  <tbody>
+    <tr><th scope="row">ViT-B</th><td>44.10%</td><td>81.58%</td></tr>
+    <tr><th scope="row">ViT-B + KoPE</th><td>46.94%</td><td>82.45%</td></tr>
+  </tbody>
+</table>
 
-[论文依据：图 2–3、表 2 和第 3 节](https://proceedings.mlr.press/v306/xiao26r.html)
+数据效率提高并不意味着每次推理都更便宜。在论文采用的典型 ViT 配置下，更新相位会增加约 20% 的浮点运算量。

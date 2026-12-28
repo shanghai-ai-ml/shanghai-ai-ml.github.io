@@ -15,7 +15,7 @@ The English and Chinese About pages share the office photo gallery in `_data/off
 
 The homepage research highlights use the publication year from the matching `project_id` record and display the newest first. Featured projects without a matching publication appear after the dated highlights.
 
-For a detailed project page, add a `contributions` list to the English and Chinese project front matter. The `research-project` layout displays it before the figure and renders the Markdown body below the figure. Include the method, experimental comparisons, interpretation, and links to the relevant paper sections.
+For a detailed project page, add a `contributions` list to the English and Chinese project front matter. The `research-project` layout displays it before the figure and renders the Markdown body below the figure. Present the method, experimental comparisons, and interpretation there. Embed experimental figures from the paper as local files with `research-illustration.html` and localized captions and alt text. Present selected numerical results in a `project-results` table with a caption and scoped headers. Record image sources and reuse terms below; the page header links to the paper.
 
 Use space-separated `areas` to classify a paper, `selected: true` to feature it in its topic, and `selected_areas` to feature it in additional areas. Use `project_id` to associate a local project and `code_url` when official code is available. The BCI page lists every paper tagged `bci`; the Brain-Inspired AI selection includes SNN papers and work coauthored by Dongqi Han. Use `selected_areas: ["ai-agents"]` for selected agent-learning, planning, tools, evaluation, and application work.
 
@@ -43,7 +43,13 @@ Install the optional image-generation dependency with `python -m pip install -r 
 
 Released under the [MIT License](license.md).
 
-KoPE, Synergizing Habits and Goals, and SAGE each use a crop of Figure 1 from their respective papers: [Xiao et al. (2026)](https://proceedings.mlr.press/v306/xiao26r.html), [Han et al. (2024)](https://www.nature.com/articles/s41467-024-48577-7#Fig1), and [Lu et al. (2026)](https://proceedings.mlr.press/v306/lu26l.html). These figures are licensed separately under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The CPG-PE highlight uses Figure 1 from [Lv et al. (2024)](https://openreview.net/pdf?id=kQMyiDWbOG).
+Project figure sources and license information are documented here rather than displayed in project headers. KoPE, Synergizing Habits and Goals, and SAGE each use a crop of Figure 1 from their respective papers: [Xiao et al. (2026)](https://proceedings.mlr.press/v306/xiao26r.html), [Han et al. (2024)](https://www.nature.com/articles/s41467-024-48577-7#Fig1), and [Lu et al. (2026)](https://proceedings.mlr.press/v306/lu26l.html). These figures are licensed separately under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The CPG-PE highlight uses Figure 1 from [Lv et al. (2024)](https://openreview.net/pdf?id=kQMyiDWbOG).
+
+The experimental figures below are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/):
+
+- **KoPE:** Figure 2(c) and Figure 3, cropped from the published PDF of [Xiao et al. (2026)](https://proceedings.mlr.press/v306/xiao26r.html).
+- **NeuroLM:** Figure 5, cropped from the ICLR 2025 conference PDF of [Jiang et al. (2025)](https://openreview.net/forum?id=Io9yFt7XH7).
+- **Synergizing Habits and Goals:** Figures 2 and 3 from [Han et al. (2024)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11525633/#Fig2), shown in full.
 
 The Navigate By Abstraction videos and posters are served directly from the [official project site](https://navigate-by-abstraction.github.io/nba-official-website/) and are not stored in this repository.
 
