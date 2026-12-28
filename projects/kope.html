@@ -6,4 +6,23 @@ project: kope
 lang: en
 permalink: /projects/kope/
 alternate_url: /zh/projects/kope/
+contributions:
+  - KoPE gives each image patch a changing phase alongside its visual features. Patches can synchronize as the network learns which ones belong together.
+  - The study separates the effect of synchronization from that of rotating attention vectors, and tests whether the gains extend from image classification to segmentation.
 ---
+
+## How it works
+
+A photo can show the same object across many patches. How can a Vision Transformer (ViT) learn to connect them? Kuramoto Oscillatory Phase Encoding (KoPE) borrows an idea from coupled oscillators: each patch adjusts its phase in response to other patches, with stronger interactions between related features.
+
+The model uses these phases to rotate the query and key vectors in self-attention. Their relative phase changes how strongly two patches attend to each other. Updating the phases across layers lets the grouping evolve with the image features.
+
+## Results and interpretation
+
+**Learning from fewer images.** On ImageNet-1K, with comparable training compute, KoPE reached similar accuracy to a standard ViT using about **20% less training data**. Rotation alone did not reproduce the gain when the researchers removed the Kuramoto dynamics. This comparison points to the evolving interactions as the important part of the method.
+
+**Grouping pixels into objects.** On ADE20K with the same SETR-PUP segmentation head, adding KoPE to ViT-B raised mean intersection over union (mIoU) from **44.10% to 46.94%**. The 2.84-point gain shows that the improvement extends to locating regions within an image, not just assigning the image a label.
+
+The data savings do not mean that each forward pass is cheaper. The phase update adds about 20% more floating-point operations in the paper's typical ViT configuration.
+
+[Paper: Figures 2–3, Table 2 and Section 3](https://proceedings.mlr.press/v306/xiao26r.html)

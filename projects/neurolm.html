@@ -6,4 +6,23 @@ project: neurolm
 lang: en
 permalink: /projects/neurolm/
 alternate_url: /zh/projects/neurolm/
+contributions:
+  - NeuroLM converts continuous EEG recordings into discrete tokens that a language model can process alongside text.
+  - One instruction-tuned model tackles six EEG classification tasks. Changing the question selects the task without loading a separately fine-tuned model.
 ---
+
+## How it works
+
+An EEG recording contains several channels measured at the same time. NeuroLM splits each channel into short windows and learns a codebook by predicting both the waveform and its frequency content. The tokenizer aligns the resulting representations with text embeddings and assigns each window a discrete code.
+
+With the tokenizer fixed, the model learns to predict the next set of EEG codes across channels. Pretraining uses about **25,000 hours of EEG**. During joint instruction tuning, each recording is paired with a question, such as which sleep stage it represents. The model learns to generate the answer as text.
+
+## Results and interpretation
+
+**One model, six tasks.** The evaluation covered abnormality detection, event classification, emotion recognition, sleep staging, workload classification and EEG slowing. On TUAB abnormality detection, NeuroLM-XL achieved **79.69% balanced accuracy**, compared with **81.40%** for LaBraM-Base trained specifically for that task.
+
+The gap depended on the task. On TUEV event classification, balanced accuracy was **46.79% versus 64.09%**, respectively. The shared model came much closer on abnormality detection. These results demonstrate the convenience of a single model across tasks, but also show where task-specific training still has an advantage.
+
+**Does the order of answers matter?** Shuffling multiple-choice options during tuning had little effect on TUEV and HMC but hurt performance on TUSL. With only 245 samples, TUSL provides limited evidence about robustness to different prompts.
+
+[Paper: Tables 1–2 and Figure 5](https://arxiv.org/html/2409.00101v3#S3)

@@ -15,6 +15,8 @@ The English and Chinese About pages share the office photo gallery in `_data/off
 
 The homepage research highlights use the publication year from the matching `project_id` record and display the newest first. Featured projects without a matching publication appear after the dated highlights.
 
+For a detailed project page, add a `contributions` list to the English and Chinese project front matter. The `research-project` layout displays it before the figure and renders the Markdown body below the figure. Include the method, experimental comparisons, interpretation, and links to the relevant paper sections.
+
 Use space-separated `areas` to classify a paper, `selected: true` to feature it in its topic, and `selected_areas` to feature it in additional areas. Use `project_id` to associate a local project and `code_url` when official code is available. The BCI page lists every paper tagged `bci`; the Brain-Inspired AI selection includes SNN papers and work coauthored by Dongqi Han. Use `selected_areas: ["ai-agents"]` for selected agent-learning, planning, tools, evaluation, and application work.
 
 The “Explore earlier and related work” links open paired Markdown pages in `related-work/` and `zh/related-work/` at each research area's `related-work/` subpath. Their shared layout links back to the research area and uses `legacy_en` and `legacy_zh` for the original overviews.

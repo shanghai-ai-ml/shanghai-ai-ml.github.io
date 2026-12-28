@@ -6,4 +6,21 @@ project: hugginggpt
 lang: en
 permalink: /projects/hugginggpt/
 alternate_url: /zh/projects/hugginggpt/
+contributions:
+  - HuggingGPT uses natural-language model descriptions to connect a language model to specialist models for images, audio, text and video.
+  - It makes task dependencies explicit and evaluates planning, model selection and final answers separately, so a plausible plan can be distinguished from a successful execution.
 ---
+
+## How it works
+
+Consider a request to draw a new character in the pose of a person in a photograph. A pose detector must first extract the skeleton. A pose-conditioned image generator can then use that skeleton and the user's description to create the new image.
+
+HuggingGPT handles this in four stages. The language model **plans** the subtasks and records which outputs each one needs. It **selects** a specialist for each step by reading model descriptions. The system **executes** independent tasks in parallel and passes intermediate results to dependent tasks. Finally, the language model **summarizes** the outputs for the user.
+
+## Results and interpretation
+
+**Can a usable plan still fail?** In a human evaluation of **130 requests**, the GPT-3.5 controller had a **91.22%** planning pass rate, while **63.08%** of requests were ultimately resolved. A plan that passes the planning check does not guarantee the right model, valid inputs or a useful final answer. The two rates alone cannot identify which later step caused a failure.
+
+**What helps the planner?** When the prompt examples covered 10 rather than 2 task types, GPT-3.5's planning F1 on graph-structured requests rose from **43.42 to 64.24**. The evaluation scored task types, not their arguments. It shows how varied examples help the planner identify required tools, not that every tool call will execute correctly.
+
+[Paper: Tables 7–8, ablation and human evaluation](https://arxiv.org/html/2303.17580v4#S4.SS4)

@@ -6,4 +6,23 @@ project: habit-goal-synergy
 lang: en
 permalink: /projects/habit-goal-synergy/
 alternate_url: /zh/projects/habit-goal-synergy/
+contributions:
+  - The framework treats a habit and a plan as two estimates of the same intention. Both can draw on the same learned motor skills.
+  - A single mechanism explains two effects of practice in simulation. Familiar decisions take less computation, but a well-established response becomes harder to change.
 ---
+
+## How it works
+
+Imagine reaching a familiar junction. Past experience suggests turning left, but today's destination may require a right turn. The habitual system forms a **prior** over intentions from what the agent sees and remembers. The goal-directed system infers a **posterior** by asking which intention would produce the desired future observation.
+
+The agent combines the two estimates, giving more weight to the more precise one. When the combined estimate is sufficiently certain, the agent stops planning. A shared policy translates the resulting intention into movement. During learning, a penalty for divergence between the two distributions helps familiar plans become habitual.
+
+## Results and interpretation
+
+**Practice reduces deliberation.** In a simulated T-maze, the left exit initially offered the larger reward. As the agent repeatedly found it, the habitual estimate became more precise. The agent needed fewer planning iterations before acting. This measures computation per decision, not just how many moves it took to reach the exit.
+
+**What happens when the reward disappears?** The researchers removed the left reward after **80,000, 160,000 or 320,000** training steps. The longer the agent had practiced, the longer it persisted with the old response before adapting to the right exit.
+
+The same confidence that saves computation on a familiar route can delay a change of course. These simulations offer a testable explanation of the trade-off; they do not directly establish how the brain implements it.
+
+[Paper: T-maze experiments, Figures 2–3](https://pmc.ncbi.nlm.nih.gov/articles/PMC11525633/#Fig2)

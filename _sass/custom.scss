@@ -177,6 +177,11 @@ a:focus-visible, button:focus-visible, summary:focus-visible, select:focus-visib
 .research-detail .research-hero, .research-project .research-hero { border-top: 4px solid var(--research-accent); }
 .research-project figure { margin: 2rem 0; }
 .research-project figure img { max-height: 28rem; object-fit: contain; }
+.project-details { max-width: 80ch; margin: 1.5rem auto; }
+.project-details h2 { line-height: 1.3; margin-bottom: .6rem; }
+.project-details ul { padding-inline-start: 1.4em; }
+.project-details li + li { margin-top: .5rem; }
+.project-details a { text-decoration: underline; }
 .news-list { list-style: none; padding: 0; }
 .news-list li { padding: .65rem 0; border-bottom: 1px solid #d5dfe8; }
 .news-list time { display: inline-block; min-width: 8rem; color: #395673; font-size: .9rem; }

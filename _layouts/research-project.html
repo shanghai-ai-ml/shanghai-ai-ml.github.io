@@ -22,6 +22,20 @@ layout: default
     </p>
     {% endif %}
   </header>
+  {% if page.contributions %}
+    <section class="project-details">
+      <h2>{% if page.lang == "zh-CN" %}主要贡献{% else %}Key contributions{% endif %}</h2>
+      <ul>
+        {% for contribution in page.contributions %}
+          <li>{{ contribution | escape }}</li>
+        {% endfor %}
+      </ul>
+    </section>
+  {% endif %}
   {% include project-image.html project=project lang=page.lang %}
+  {% assign details = content | strip %}
+  {% if details != empty %}
+    <div class="project-details">{{ details | markdownify }}</div>
+  {% endif %}
   <a href="{{ prefix }}/{{ area.id }}/">← {{ area[page.lang].title }}</a>
 </article>
