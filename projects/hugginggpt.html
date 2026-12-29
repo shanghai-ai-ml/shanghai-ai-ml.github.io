@@ -13,6 +13,8 @@ contributions:
 
 ## How it works
 
+Inspired by how the brain coordinates the body and uses tools to solve problems, HuggingGPT (NeurIPS 2023) was an early system that used a large language model to coordinate specialist models from a machine-learning community and automatically solve complex tasks.
+
 Consider a request to draw a new character in the pose of a person in a photograph. A pose detector must first extract the skeleton. A pose-conditioned image generator can then use that skeleton and the user's description to create the new image.
 
 HuggingGPT handles this in four stages. The language model **plans** the subtasks and records which outputs each one needs. It **selects** a specialist for each step by reading model descriptions. The system **executes** independent tasks in parallel and passes intermediate results to dependent tasks. Finally, the language model **summarizes** the outputs for the user.
@@ -47,8 +49,14 @@ HuggingGPT handles this in four stages. The language model **plans** the subtask
   </tbody>
 </table>
 
-## Media coverage and external recognition
+## Open source and recognition
 
-- **Medium:** Giuliano Liguori's [introduction to HuggingGPT](https://ingliguori.medium.com/hugginggpt-a-new-way-to-solve-complex-ai-tasks-with-language-602b6f5b263c) walks through its language-driven approach to coordinating specialist models.
-- **KDnuggets:** [HuggingGPT: The Secret Weapon to Solve Complex AI Tasks](https://www.kdnuggets.com/2023/05/hugginggpt-secret-weapon-solve-complex-ai-tasks.html) provides an independent overview of the system and its workflow.
-- **Paper Digest:** HuggingGPT is listed at **No. 12** in its [March 2026 Most Influential NIPS Papers ranking](https://resources.paperdigest.org/2026/03/most-influential-nips-papers-2026-03-version/). This is an independent citation-based ranking, not a NeurIPS conference award.
+- **JARVIS:** HuggingGPT was open-sourced on GitHub in March 2023 as [microsoft/JARVIS](https://github.com/microsoft/JARVIS). The repository had about **26,000 stars** and **2,300 forks** as of December 2026.
+- **Open100 (2022–2023):** BenchCouncil included HuggingGPT in its [Top 100 Open Source Achievements](https://www.benchcouncil.org/evaluation/opencs/annual.html).
+- **WAIC 2024:** The paper received the [Young Outstanding Paper Award](https://www.sheitc.sh.gov.cn/zxxx/20240618/23f50b2ba3d0422daf775915f43dfa61.html) at the World Artificial Intelligence Conference.
+- **Paper Digest:** HuggingGPT ranked **No. 9 (Top 10)** among NeurIPS 2023 papers in the [March 2025 edition](https://resources.paperdigest.org/2025/03/most-influential-nips-papers-2025-03-version/) of its Most Influential NIPS Papers list, and **No. 12** in the [March 2026 edition](https://resources.paperdigest.org/2026/03/most-influential-nips-papers-2026-03-version/). These are independent citation-based rankings, not NeurIPS awards.
+
+## Media coverage
+
+- **English:** [The Economist](https://www.economist.com/science-and-technology/2023/04/19/large-language-models-ability-to-generate-text-also-lets-them-plan-and-reason), [Forbes](https://www.forbes.com/sites/lanceeliot/2023/04/04/using-chatgpt-to-control-and-leverage-other-ai-apps-such-as-hugging-face-gets-you-hugginggpt-prompting-eyebrow-raising-by-ai-ethics-and-ai-law/), and [The Generator on Medium](https://medium.com/the-generator/hugginggpt-is-a-messy-beautiful-stumble-towards-artificial-general-intelligence-502056a5093).
+- **Chinese:** [AI Era (新智元)](https://mp.weixin.qq.com/s/iVlc_MKSB7LFtGT-9K2hcA), [Synced (机器之心)](https://www.jiqizhixin.com/articles/2023-04-03-2), and [QbitAI (量子位)](https://www.qbitai.com/2023/04/43390.html).

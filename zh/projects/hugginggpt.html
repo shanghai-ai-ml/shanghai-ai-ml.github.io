@@ -13,6 +13,8 @@ contributions:
 
 ## 方法简介
 
+受人脑协调身体动作、使用工具解决问题的启发，HuggingGPT（NeurIPS 2023）较早提出并实现了以大语言模型为控制器、调度机器学习社区中的专家模型来自动完成复杂任务的系统。
+
 假设用户上传一张人物照片，要求画一个新角色，姿势与照片中的人物一致。系统需要先用姿态检测模型提取人体骨架，再把骨架和用户对新角色的描述交给支持姿态控制的图像生成模型。
 
 HuggingGPT 将这个过程分成四步。首先，大语言模型**规划任务**，标明每一步需要哪些上游结果；然后阅读模型说明，为每一步**选择模型**。系统再**执行任务**，并行处理彼此独立的步骤，把中间结果传给依赖它们的后续步骤。最后，大语言模型根据实际输出**汇总回答**。
@@ -47,8 +49,14 @@ HuggingGPT 将这个过程分成四步。首先，大语言模型**规划任务*
   </tbody>
 </table>
 
-## 媒体报道与外部认可
+## 开源与荣誉
 
-- **Medium：** Giuliano Liguori 的 [HuggingGPT 介绍文章](https://ingliguori.medium.com/hugginggpt-a-new-way-to-solve-complex-ai-tasks-with-language-602b6f5b263c)介绍了如何通过语言模型协调专业模型完成复杂任务。
-- **KDnuggets：** [HuggingGPT: The Secret Weapon to Solve Complex AI Tasks](https://www.kdnuggets.com/2023/05/hugginggpt-secret-weapon-solve-complex-ai-tasks.html)从外部视角介绍了该系统及其工作流程。
-- **Paper Digest：** HuggingGPT 在其 [2026 年 3 月发布的 NIPS 最具影响力论文排名](https://resources.paperdigest.org/2026/03/most-influential-nips-papers-2026-03-version/)中列第 **12** 位。这是基于引用数据的第三方排名，并非 NeurIPS 官方奖项。
+- **JARVIS：** HuggingGPT 于 2023 年 3 月以 [microsoft/JARVIS](https://github.com/microsoft/JARVIS) 的名称在 GitHub 开源。截至 2026 年 12 月，仓库约有 **2.6 万个星标**和 **2,300 次派生（fork）**。
+- **Open100（2022–2023）：** HuggingGPT 入选 BenchCouncil 的 [Open100 开源系统杰出成果](https://www.benchcouncil.org/evaluation/opencs/cn/annual.html)。
+- **WAIC 2024：** 论文获得[世界人工智能大会青年优秀论文奖](https://www.sheitc.sh.gov.cn/zxxx/20240618/23f50b2ba3d0422daf775915f43dfa61.html)。
+- **Paper Digest：** 在 [2025 年 3 月版](https://resources.paperdigest.org/2025/03/most-influential-nips-papers-2025-03-version/)最具影响力论文榜单中，HuggingGPT 位列 NeurIPS 2023 论文**第 9 名（前十）**；在 [2026 年 3 月版](https://resources.paperdigest.org/2026/03/most-influential-nips-papers-2026-03-version/)中位列**第 12 名**。这是基于引用数据的第三方排名，并非 NeurIPS 官方奖项。
+
+## 媒体报道
+
+- **英文媒体：** [《经济学人》](https://www.economist.com/science-and-technology/2023/04/19/large-language-models-ability-to-generate-text-also-lets-them-plan-and-reason)、[《福布斯》](https://www.forbes.com/sites/lanceeliot/2023/04/04/using-chatgpt-to-control-and-leverage-other-ai-apps-such-as-hugging-face-gets-you-hugginggpt-prompting-eyebrow-raising-by-ai-ethics-and-ai-law/)、[Medium（The Generator）](https://medium.com/the-generator/hugginggpt-is-a-messy-beautiful-stumble-towards-artificial-general-intelligence-502056a5093)。
+- **中文媒体：** [新智元](https://mp.weixin.qq.com/s/iVlc_MKSB7LFtGT-9K2hcA)、[机器之心](https://www.jiqizhixin.com/articles/2023-04-03-2)、[量子位](https://www.qbitai.com/2023/04/43390.html)。
